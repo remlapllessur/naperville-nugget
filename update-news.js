@@ -6,10 +6,10 @@ const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 // Curated RSS Sources (Safe, public feeds)
 const FEEDS = {
-  local: [
+local: [
     'https://patch.com/feeds/aol/illinois/naperville',
-    'https://www.dailyherald.com/rss/feed/?feed=news_dupage',
-    'https://www.naperville.il.us/rss/'
+    'https://www.positivelynaperville.com/feed/',
+    'https://www.naperville.il.us/Rss.aspx'
   ],
   regional: [
     'https://www.wbez.org/rss',
