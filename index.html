@@ -44,7 +44,7 @@
       padding: 18px 20px;
     }
     .container {
-      max-width: 1040px;
+      max-width: 1060px;
       margin: 0 auto;
     }
     .masthead-inner {
@@ -102,13 +102,14 @@
     .dashboard-wrap {
       padding: 18px 20px 6px;
     }
-    .dashboard-grid {
+    .dashboard-top {
       display: grid;
-      grid-template-columns: 1.1fr 1fr 1.6fr;
+      grid-template-columns: 1.15fr 1fr;
       gap: 14px;
+      margin-bottom: 14px;
     }
-    @media (max-width: 860px) {
-      .dashboard-grid { grid-template-columns: 1fr; }
+    @media (max-width: 760px) {
+      .dashboard-top { grid-template-columns: 1fr; }
     }
     .dash-card {
       background: var(--surface);
@@ -183,26 +184,29 @@
     /* Sports */
     .sports-list {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-      gap: 8px;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 10px;
     }
     .team-chip {
       border: 1px solid var(--border);
       background: var(--surface-alt);
       border-radius: 8px;
-      padding: 7px 10px;
+      padding: 9px 11px;
       font-size: 0.8rem;
     }
     .team-head {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       font-weight: 700;
       color: var(--text);
-      margin-bottom: 2px;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
     }
     .team-badge {
-      font-size: 0.68rem;
-      padding: 1px 5px;
+      font-size: 0.66rem;
+      padding: 1px 6px;
       border-radius: 4px;
       background: var(--surface);
       color: var(--text-muted);
@@ -213,13 +217,20 @@
       color: var(--alert-red);
       border-color: #fecaca;
     }
-    .team-detail {
+    .team-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 0.77rem;
       color: var(--text-muted);
-      font-size: 0.78rem;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      margin-top: 3px;
     }
+    .team-line strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .win-tag { color: var(--ok-green); font-weight: 700; }
+    .loss-tag { color: var(--alert-red); font-weight: 700; }
 
     /* Sponsor / Ad Slots */
     .main-wrap {
@@ -447,39 +458,41 @@
   </header>
 
   <section class="dashboard-wrap" aria-label="Live Naperville Dashboard">
-    <div class="container dashboard-grid">
-      <!-- Weather -->
-      <div class="dash-card">
-        <div class="dash-label">
-          <span>Naperville Weather (60564)</span>
-          <span class="live-pill">LIVE • NWS</span>
+    <div class="container">
+      <div class="dashboard-top">
+        <!-- Weather -->
+        <div class="dash-card">
+          <div class="dash-label">
+            <span>Naperville Weather (60564)</span>
+            <span class="live-pill">LIVE • NWS</span>
+          </div>
+          <div id="weatherContent">
+            <div class="weather-sub">Loading National Weather Service forecast…</div>
+          </div>
         </div>
-        <div id="weatherContent">
-          <div class="weather-sub">Loading National Weather Service forecast…</div>
-        </div>
-      </div>
 
-      <!-- Metra BNSF -->
-      <div class="dash-card">
-        <div class="dash-label">
-          <span>Metra BNSF Commuter Line</span>
-          <span class="live-pill">STATUS</span>
-        </div>
-        <div class="bnsf-status">
-          <span>●</span>
-          <span>Check live BNSF train tracker &amp; service advisories before boarding at Naperville or Route 59.</span>
-        </div>
-        <div class="bnsf-links">
-          <a href="https://www.metra.com/schedules/bnsf" target="_blank" rel="noopener noreferrer">BNSF Schedule &amp; Live Alerts ↗</a>
-          <a href="https://metratracker.com/" target="_blank" rel="noopener noreferrer">Live Train Map ↗</a>
+        <!-- Metra BNSF -->
+        <div class="dash-card">
+          <div class="dash-label">
+            <span>Metra BNSF Commuter Line</span>
+            <span class="live-pill">STATUS</span>
+          </div>
+          <div class="bnsf-status">
+            <span>●</span>
+            <span>Check live BNSF train tracker &amp; service advisories before boarding at Naperville or Route 59.</span>
+          </div>
+          <div class="bnsf-links">
+            <a href="https://www.metra.com/schedules/bnsf" target="_blank" rel="noopener noreferrer">BNSF Schedule &amp; Live Alerts ↗</a>
+            <a href="https://metratracker.com/" target="_blank" rel="noopener noreferrer">Live Train Map ↗</a>
+          </div>
         </div>
       </div>
 
       <!-- Chicago Sports -->
       <div class="dash-card">
         <div class="dash-label">
-          <span>Chicago Sports (In-Season Only)</span>
-          <span class="live-pill">LIVE • 14-DAY WINDOW</span>
+          <span>Chicago Sports (Last Result + Next / Live Game • 14-Day Window)</span>
+          <span class="live-pill">LIVE</span>
         </div>
         <div id="sportsContent" class="sports-list">
           <div class="weather-sub">Checking Bears, Blackhawks, Bulls, Cubs, White Sox, Fire &amp; Sky…</div>
@@ -531,7 +544,7 @@
     <div class="modal-body">
       <p><strong>The Naperville Nugget</strong> is a fast, read-only morning briefing built specifically for residents of Naperville, Illinois (60540, 60563, 60564, 60565).</p>
       <p>Every morning at <strong>6:00 AM Central Time</strong>, our automated briefing compiles top local Naperville stories, Illinois state/regional updates, and major national headlines with concise 2-sentence summaries and direct links to the original publishers.</p>
-      <p>Our top dashboard refreshes continuously throughout the day with live National Weather Service forecasts for Naperville, Metra BNSF commuter links, and live scores or upcoming matchups for active Chicago sports teams.</p>
+      <p>Our top dashboard refreshes continuously throughout the day with live National Weather Service forecasts for Naperville, Metra BNSF commuter links, and live scores, previous results, and upcoming matchups for active Chicago sports teams.</p>
     </div>
   </dialog>
 
@@ -616,7 +629,7 @@
       }
     }
 
-    // 2. LIVE 7-TEAM CHICAGO SPORTS (14-Day Active Window)
+    // 2. LIVE 7-TEAM CHICAGO SPORTS (Shows BOTH Previous Game + Live/Next Game)
     const TEAMS = [
       { name: 'Bears', sport: 'football', league: 'nfl', abbr: 'CHI' },
       { name: 'Blackhawks', sport: 'hockey', league: 'nhl', abbr: 'CHI' },
@@ -626,6 +639,51 @@
       { name: 'Fire', sport: 'soccer', league: 'usa.1', abbr: 'CHI' },
       { name: 'Sky', sport: 'basketball', league: 'wnba', abbr: 'CHI' }
     ];
+
+    function formatGameLine(ev, teamAbbr, type) {
+      const comp = ev.competitions[0];
+      const state = comp.status.type.state;
+      const competitors = comp.competitors || [];
+      const chi = competitors.find(c => c.team?.abbreviation === teamAbbr) || competitors[0];
+      const opp = competitors.find(c => c.id !== chi.id) || competitors[1];
+      const prefix = chi.homeAway === 'home' ? 'vs' : '@';
+
+      if (type === 'post') {
+        const won = chi.winner;
+        const tagClass = won ? 'win-tag' : 'loss-tag';
+        const wl = won ? 'W' : 'L';
+        const cScore = chi.score?.displayValue ?? chi.score ?? '-';
+        const oScore = opp.score?.displayValue ?? opp.score ?? '-';
+        const d = new Date(ev.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Chicago' });
+        return `
+          <div class="team-line">
+            <span>Last (${d}):</span>
+            <strong><span class="${tagClass}">${wl}</span> ${cScore}-${oScore} ${prefix} ${opp.team.abbreviation}</strong>
+          </div>
+        `;
+      }
+
+      if (state === 'in') {
+        const cScore = chi.score?.displayValue ?? chi.score ?? '0';
+        const oScore = opp.score?.displayValue ?? opp.score ?? '0';
+        return `
+          <div class="team-line">
+            <span>Live:</span>
+            <strong>${teamAbbr} ${cScore}-${oScore} ${prefix} ${opp.team.abbreviation} (${comp.status.type.shortDetail})</strong>
+          </div>
+        `;
+      }
+
+      const d = new Date(ev.date);
+      const dayStr = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/Chicago' });
+      const timeStr = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago' });
+      return `
+        <div class="team-line">
+          <span>Next:</span>
+          <strong>${prefix} ${opp.team.abbreviation} • ${dayStr} ${timeStr}</strong>
+        </div>
+      `;
+    }
 
     async function loadSports() {
       const container = document.getElementById('sportsContent');
@@ -638,61 +696,38 @@
           const res = await fetch(url);
           if (!res.ok) return null;
           const data = await res.json();
-          const events = data.events || [];
+          const events = (data.events || []).sort((a, b) => new Date(a.date) - new Date(b.date));
           if (!events.length) return null;
 
           let lastGame = null;
-          let nextGame = null;
+          let liveOrNextGame = null;
 
           for (const ev of events) {
             const evTime = new Date(ev.date).getTime();
-            const statusState = ev.competitions?.[0]?.status?.type?.state;
-            if (statusState === 'in') {
-              nextGame = ev;
-              break;
-            } else if (statusState === 'post' && (now - evTime) <= 7 * 24 * 60 * 60 * 1000) {
-              lastGame = ev;
-            } else if (statusState === 'pre' && !nextGame && (evTime - now) <= fourteenDaysMs) {
-              nextGame = ev;
+            const state = ev.competitions?.[0]?.status?.type?.state;
+            if (state === 'post' && (now - evTime) <= fourteenDaysMs) {
+              lastGame = ev; // Keeps updating to the most recent completed game
+            } else if (state === 'in' && !liveOrNextGame) {
+              liveOrNextGame = ev;
+            } else if (state === 'pre' && !liveOrNextGame && (evTime - now) <= fourteenDaysMs) {
+              liveOrNextGame = ev;
             }
           }
 
-          if (!lastGame && !nextGame) return null;
+          if (!lastGame && !liveOrNextGame) return null;
 
-          const target = nextGame || lastGame;
-          const comp = target.competitions[0];
-          const state = comp.status.type.state;
-          const competitors = comp.competitors || [];
-          const chi = competitors.find(c => c.team?.abbreviation === team.abbr) || competitors[0];
-          const opp = competitors.find(c => c.id !== chi.id) || competitors[1];
-
-          let badge = 'NEXT';
-          let badgeClass = 'team-badge';
-          let detail = '';
-
-          if (state === 'in') {
-            badge = 'LIVE';
-            badgeClass = 'team-badge live';
-            detail = `${chi.team.abbreviation} ${chi.score?.displayValue || 0} - ${opp.team.abbreviation} ${opp.score?.displayValue || 0} (${comp.status.type.shortDetail})`;
-          } else if (state === 'post') {
-            badge = 'FINAL';
-            const won = chi.winner ? 'W' : 'L';
-            detail = `${won} ${chi.score?.displayValue || 0}-${opp.score?.displayValue || 0} vs ${opp.team.abbreviation}`;
-          } else {
-            const d = new Date(target.date);
-            const dayStr = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/Chicago' });
-            const timeStr = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago' });
-            const prefix = chi.homeAway === 'home' ? 'vs' : '@';
-            detail = `${prefix} ${opp.team.abbreviation} • ${dayStr} ${timeStr}`;
-          }
+          const isLive = liveOrNextGame?.competitions?.[0]?.status?.type?.state === 'in';
+          const badgeText = isLive ? 'LIVE' : 'IN SEASON';
+          const badgeClass = isLive ? 'team-badge live' : 'team-badge';
 
           return `
             <div class="team-chip">
               <div class="team-head">
                 <span>${team.name}</span>
-                <span class="${badgeClass}">${badge}</span>
+                <span class="${badgeClass}">${badgeText}</span>
               </div>
-              <div class="team-detail" title="${detail}">${detail}</div>
+              ${lastGame ? formatGameLine(lastGame, team.abbr, 'post') : ''}
+              ${liveOrNextGame ? formatGameLine(liveOrNextGame, team.abbr, 'next') : ''}
             </div>
           `;
         } catch {
@@ -703,7 +738,7 @@
       const activeCards = results.filter(Boolean);
       container.innerHTML = activeCards.length
         ? activeCards.join('')
-        : '<div class="weather-sub">No Chicago teams scheduled within the next 14 days.</div>';
+        : '<div class="weather-sub">No Chicago teams active within the 14-day window.</div>';
     }
 
     // 3. DAILY NEWS BRIEFING & ROLLING 5-DAY ARCHIVE (Reads news-data.json)
@@ -769,10 +804,9 @@
           return;
         }
 
-        // Render newest 5 editions on homepage
         const recentFive = allEditions.slice(0, 5);
         feedEl.innerHTML = recentFive.map((ed, idx) => renderEditionCard(ed, idx)).join('');
-      } catch (err) {
+      } catch {
         feedEl.innerHTML = '<div class="dash-card">Unable to load daily briefing data right now. Please refresh shortly.</div>';
       }
     }
@@ -817,7 +851,6 @@
       }
     }
 
-    // Initialize live feeds + refresh weather/sports every 15 minutes
     loadWeather();
     loadSports();
     loadNews();
