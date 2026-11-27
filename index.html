@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Naperville Nugget — Daily 6:00 AM Local Briefing</title>
+  <meta name="description" content="Your daily 6:00 AM Naperville, IL briefing: local, regional, and national news summaries, live Naperville weather, Metra BNSF alerts, and Chicago sports." />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-alt: #f0f3f7;
+      --border: #dfe4ec;
+      --text: #141c24;
+      --text-muted: #526071;
+      --accent: #1b4d3e;
+      --accent-light: #e7f1ee;
+      --accent-hover: #13382d;
+      --gold: #b4690e;
+      --gold-bg: #fef7ec;
+      --alert-red: #b91c1c;
+      --alert-bg: #fef2f2;
+      --ok-green: #15803d;
+      --ok-bg: #f0fdf4;
+      --radius: 10px;
+      --shadow: 0 1px 3px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Masthead */
+    header.masthead {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 20px;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    .masthead-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+    }
+    .brand .tagline {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .nav-links button {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font: inherit;
+      cursor: pointer;
+      padding: 4px 6px;
+      border-radius: 6px;
+    }
+    .nav-links button:hover {
+      color: var(--accent);
+      background: var(--surface-alt);
+    }
+    .nav-links .archive-btn {
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 6px 12px;
+    }
+
+    /* Live Dashboard Bar */
+    .dashboard-wrap {
+      padding: 18px 20px 6px;
+    }
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr 1.6fr;
+      gap: 14px;
+    }
+    @media (max-width: 860px) {
+      .dashboard-grid { grid-template-columns: 1fr; }
+    }
+    .dash-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+    }
+    .dash-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .live-pill {
+      font-size: 0.68rem;
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    /* Weather */
+    .weather-main {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .weather-temp {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.1;
+    }
+    .weather-desc {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .weather-sub {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Metra BNSF */
+    .bnsf-status {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: var(--ok-bg);
+      color: var(--ok-green);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .bnsf-links {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Sports */
+    .sports-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 8px;
+    }
+    .team-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.8rem;
+    }
+    .team-head {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+    .team-badge {
+      font-size: 0.68rem;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+    .team-badge.live {
+      background: var(--alert-bg);
+      color: var(--alert-red);
+      border-color: #fecaca;
+    }
+    .team-detail {
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Sponsor / Ad Slots */
+    .main-wrap {
+      padding: 14px 20px 50px;
+    }
+    .sponsor-bar {
+      background: var(--gold-bg);
+      border: 1px solid #f5deb3;
+      border-radius: var(--radius);
+      padding: 11px 16px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+    }
+    .sponsor-tag {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--gold);
+      background: #fff;
+      border: 1px solid #f5deb3;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-right: 8px;
+    }
+    .ad-slot {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      margin: 22px 0;
+    }
+
+    /* Edition Cards */
+    .edition-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+    .edition-header {
+      padding: 16px 20px;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      cursor: pointer;
+    }
+    .edition-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    .edition-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .edition-body {
+      padding: 20px;
+    }
+    .edition-body.collapsed {
+      display: none;
+    }
+
+    .cat-section {
+      margin-bottom: 24px;
+    }
+    .cat-section:last-child {
+      margin-bottom: 0;
+    }
+    .cat-heading {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent-light);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+    .story-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+    .story-item {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--surface-alt);
+    }
+    .story-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .story-link {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      display: inline-block;
+      margin-bottom: 3px;
+    }
+    .story-link:hover {
+      color: var(--accent);
+    }
+    .story-source {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-left: 6px;
+    }
+    .story-summary {
+      font-size: 0.92rem;
+      color: #334155;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 24px 20px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    /* Modals */
+    dialog {
+      border: none;
+      border-radius: 12px;
+      padding: 0;
+      max-width: 680px;
+      width: calc(100% - 32px);
+      margin: auto;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+      color: var(--text);
+    }
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.55);
+    }
+    .modal-head {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface-alt);
+    }
+    .modal-head h2 {
+      font-size: 1.1rem;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--text-muted);
+      line-height: 1;
+    }
+    .modal-body {
+      padding: 20px;
+      max-height: 75vh;
+      overflow-y: auto;
+      font-size: 0.92rem;
+    }
+    .modal-body p { margin-bottom: 12px; }
+    .archive-row {
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand">
+        <h1>The Naperville Nugget</h1>
+        <span class="tagline">Naperville, IL • Refreshed Daily at 6:00 AM CT</span>
+      </div>
+      <nav class="nav-links" aria-label="Site Navigation">
+        <button type="button" class="archive-btn" onclick="openArchiveModal()">Full Archive</button>
+        <button type="button" onclick="openModal('aboutModal')">About</button>
+        <button type="button" onclick="openModal('sponsorModal')">Sponsor</button>
+        <button type="button" onclick="openModal('privacyModal')">Privacy &amp; Ads</button>
+        <button type="button" onclick="openModal('contactModal')">Contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="dashboard-wrap" aria-label="Live Naperville Dashboard">
+    <div class="container dashboard-grid">
+      <!-- Weather -->
+      <div class="dash-card">
+        <div class="dash-label">
+          <span>Naperville Weather (60564)</span>
+          <span class="live-pill">LIVE • NWS</span>
+        </div>
+        <div id="weatherContent">
+          <div class="weather-sub">Loading National Weather Service forecast…</div>
+        </div>
+      </div>
+
+      <!-- Metra BNSF -->
+      <div class="dash-card">
+        <div class="dash-label">
+          <span>Metra BNSF Commuter Line</span>
+          <span class="live-pill">STATUS</span>
+        </div>
+        <div class="bnsf-status">
+          <span>●</span>
+          <span>Check live BNSF train tracker &amp; service advisories before boarding at Naperville or Route 59.</span>
+        </div>
+        <div class="bnsf-links">
+          <a href="https://www.metra.com/schedules/bnsf" target="_blank" rel="noopener noreferrer">BNSF Schedule &amp; Live Alerts ↗</a>
+          <a href="https://metratracker.com/" target="_blank" rel="noopener noreferrer">Live Train Map ↗</a>
+        </div>
+      </div>
+
+      <!-- Chicago Sports -->
+      <div class="dash-card">
+        <div class="dash-label">
+          <span>Chicago Sports (In-Season Only)</span>
+          <span class="live-pill">LIVE • 14-DAY WINDOW</span>
+        </div>
+        <div id="sportsContent" class="sports-list">
+          <div class="weather-sub">Checking Bears, Blackhawks, Bulls, Cubs, White Sox, Fire &amp; Sky…</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-wrap">
+    <div class="container">
+      <!-- Local Sponsor Slot -->
+      <div class="sponsor-bar">
+        <div>
+          <span class="sponsor-tag">Morning Sponsor</span>
+          <strong>Support local Naperville journalism:</strong> Reach Naperville commuters and residents every morning at 6:00 AM.
+        </div>
+        <button type="button" class="btn-primary" onclick="openModal('sponsorModal')">Reserve This Spot</button>
+      </div>
+
+      <!-- Rolling 5-Day Feed -->
+      <div id="feedContainer">
+        <div class="dash-card">Loading today's 6:00 AM Naperville briefing…</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="yearSpan"></span> The Naperville Nugget • Independent Naperville, IL Morning Briefing.</div>
+      <div>Headlines link directly to original reporting. Summaries generated for quick morning reading.</div>
+    </div>
+  </footer>
+
+  <!-- Full Archive Modal -->
+  <dialog id="archiveModal">
+    <div class="modal-head">
+      <h2>Past Morning Editions Archive</h2>
+      <button type="button" class="modal-close" onclick="closeModal('archiveModal')" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body" id="archiveList"></div>
+  </dialog>
+
+  <!-- About Modal -->
+  <dialog id="aboutModal">
+    <div class="modal-head">
+      <h2>About The Naperville Nugget</h2>
+      <button type="button" class="modal-close" onclick="closeModal('aboutModal')" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body">
+      <p><strong>The Naperville Nugget</strong> is a fast, read-only morning briefing built specifically for residents of Naperville, Illinois (60540, 60563, 60564, 60565).</p>
+      <p>Every morning at <strong>6:00 AM Central Time</strong>, our automated briefing compiles top local Naperville stories, Illinois state/regional updates, and major national headlines with concise 2-sentence summaries and direct links to the original publishers.</p>
+      <p>Our top dashboard refreshes continuously throughout the day with live National Weather Service forecasts for Naperville, Metra BNSF commuter links, and live scores or upcoming matchups for active Chicago sports teams.</p>
+    </div>
+  </dialog>
+
+  <!-- Sponsor Modal -->
+  <dialog id="sponsorModal">
+    <div class="modal-head">
+      <h2>Sponsor The Naperville Nugget</h2>
+      <button type="button" class="modal-close" onclick="closeModal('sponsorModal')" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Put your Naperville business in front of local readers every morning.</strong></p>
+      <p>We offer a single, uncluttered <em>Morning Sponsor</em> placement above the daily briefing—no pop-ups, no autoplay video, and no competing banner clutter.</p>
+      <p>Ideal for Naperville restaurants, coffee shops, real estate professionals, home services, and community events. Reach out via our Contact page to check weekly and monthly availability.</p>
+    </div>
+  </dialog>
+
+  <!-- Privacy & Ads Modal -->
+  <dialog id="privacyModal">
+    <div class="modal-head">
+      <h2>Privacy &amp; Editorial Policy</h2>
+      <button type="button" class="modal-close" onclick="closeModal('privacyModal')" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Privacy &amp; Analytics:</strong> The Naperville Nugget does not require user accounts and does not sell personal information. We use privacy-first aggregate analytics to measure overall page views.</p>
+      <p><strong>Advertising &amp; Sponsorships:</strong> Sponsored placements and display advertisements are clearly labeled and separated from editorial news summaries. Third-party ad networks (such as Google AdSense) may use cookies to serve relevant ads based on prior visits.</p>
+      <p><strong>Editorial Attribution:</strong> News summaries are original condensed takeaways created from public RSS feeds. Every item links directly to the originating news outlet for full coverage.</p>
+    </div>
+  </dialog>
+
+  <!-- Contact Modal -->
+  <dialog id="contactModal">
+    <div class="modal-head">
+      <h2>Contact &amp; News Tips</h2>
+      <button type="button" class="modal-close" onclick="closeModal('contactModal')" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body">
+      <p>Have a Naperville community news tip, correction, RSS feed suggestion, or sponsorship inquiry?</p>
+      <p>Email us anytime at: <strong>editor@napervillenugget.com</strong></p>
+    </div>
+  </dialog>
+
+  <script>
+    document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+    function openModal(id) {
+      document.getElementById(id).showModal();
+    }
+    function closeModal(id) {
+      document.getElementById(id).close();
+    }
+    document.querySelectorAll('dialog').forEach(dlg => {
+      dlg.addEventListener('click', (e) => {
+        if (e.target === dlg) dlg.close();
+      });
+    });
+
+    // 1. LIVE NAPERVILLE WEATHER (NWS Grid LOT/62,70)
+    async function loadWeather() {
+      const box = document.getElementById('weatherContent');
+      try {
+        const res = await fetch('https://api.weather.gov/gridpoints/LOT/62,70/forecast', {
+          headers: { 'User-Agent': 'NapervilleNugget/1.0' }
+        });
+        if (!res.ok) throw new Error('NWS unavailable');
+        const data = await res.json();
+        const periods = data.properties?.periods || [];
+        const current = periods[0];
+        const next = periods[1];
+        if (!current) throw new Error('No forecast periods');
+
+        box.innerHTML = `
+          <div class="weather-main">
+            <div class="weather-temp">${current.temperature}°${current.temperatureUnit}</div>
+            <div>
+              <div class="weather-desc">${current.name}: ${current.shortForecast}</div>
+              <div class="weather-sub">Wind ${current.windSpeed} ${current.windDirection}${next ? ` • ${next.name}: ${next.temperature}°${next.temperatureUnit}, ${next.shortForecast}` : ''}</div>
+            </div>
+          </div>
+        `;
+      } catch {
+        box.innerHTML = `<div class="weather-sub">NWS forecast temporarily unavailable. <a href="https://forecast.weather.gov/MapClick.php?lat=41.7508&lon=-88.1535" target="_blank" rel="noopener noreferrer">View Naperville NWS Forecast ↗</a></div>`;
+      }
+    }
+
+    // 2. LIVE 7-TEAM CHICAGO SPORTS (14-Day Active Window)
+    const TEAMS = [
+      { name: 'Bears', sport: 'football', league: 'nfl', abbr: 'CHI' },
+      { name: 'Blackhawks', sport: 'hockey', league: 'nhl', abbr: 'CHI' },
+      { name: 'Bulls', sport: 'basketball', league: 'nba', abbr: 'CHI' },
+      { name: 'Cubs', sport: 'baseball', league: 'mlb', abbr: 'CHC' },
+      { name: 'White Sox', sport: 'baseball', league: 'mlb', abbr: 'CHW' },
+      { name: 'Fire', sport: 'soccer', league: 'usa.1', abbr: 'CHI' },
+      { name: 'Sky', sport: 'basketball', league: 'wnba', abbr: 'CHI' }
+    ];
+
+    async function loadSports() {
+      const container = document.getElementById('sportsContent');
+      const now = Date.now();
+      const fourteenDaysMs = 14 * 24 * 60 * 60 * 1000;
+
+      const results = await Promise.all(TEAMS.map(async (team) => {
+        try {
+          const url = `https://site.api.espn.com/apis/site/v2/sports/${team.sport}/${team.league}/teams/${team.abbr.toLowerCase()}/schedule`;
+          const res = await fetch(url);
+          if (!res.ok) return null;
+          const data = await res.json();
+          const events = data.events || [];
+          if (!events.length) return null;
+
+          let lastGame = null;
+          let nextGame = null;
+
+          for (const ev of events) {
+            const evTime = new Date(ev.date).getTime();
+            const statusState = ev.competitions?.[0]?.status?.type?.state;
+            if (statusState === 'in') {
+              nextGame = ev;
+              break;
+            } else if (statusState === 'post' && (now - evTime) <= 7 * 24 * 60 * 60 * 1000) {
+              lastGame = ev;
+            } else if (statusState === 'pre' && !nextGame && (evTime - now) <= fourteenDaysMs) {
+              nextGame = ev;
+            }
+          }
+
+          if (!lastGame && !nextGame) return null;
+
+          const target = nextGame || lastGame;
+          const comp = target.competitions[0];
+          const state = comp.status.type.state;
+          const competitors = comp.competitors || [];
+          const chi = competitors.find(c => c.team?.abbreviation === team.abbr) || competitors[0];
+          const opp = competitors.find(c => c.id !== chi.id) || competitors[1];
+
+          let badge = 'NEXT';
+          let badgeClass = 'team-badge';
+          let detail = '';
+
+          if (state === 'in') {
+            badge = 'LIVE';
+            badgeClass = 'team-badge live';
+            detail = `${chi.team.abbreviation} ${chi.score?.displayValue || 0} - ${opp.team.abbreviation} ${opp.score?.displayValue || 0} (${comp.status.type.shortDetail})`;
+          } else if (state === 'post') {
+            badge = 'FINAL';
+            const won = chi.winner ? 'W' : 'L';
+            detail = `${won} ${chi.score?.displayValue || 0}-${opp.score?.displayValue || 0} vs ${opp.team.abbreviation}`;
+          } else {
+            const d = new Date(target.date);
+            const dayStr = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/Chicago' });
+            const timeStr = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago' });
+            const prefix = chi.homeAway === 'home' ? 'vs' : '@';
+            detail = `${prefix} ${opp.team.abbreviation} • ${dayStr} ${timeStr}`;
+          }
+
+          return `
+            <div class="team-chip">
+              <div class="team-head">
+                <span>${team.name}</span>
+                <span class="${badgeClass}">${badge}</span>
+              </div>
+              <div class="team-detail" title="${detail}">${detail}</div>
+            </div>
+          `;
+        } catch {
+          return null;
+        }
+      }));
+
+      const activeCards = results.filter(Boolean);
+      container.innerHTML = activeCards.length
+        ? activeCards.join('')
+        : '<div class="weather-sub">No Chicago teams scheduled within the next 14 days.</div>';
+    }
+
+    // 3. DAILY NEWS BRIEFING & ROLLING 5-DAY ARCHIVE (Reads news-data.json)
+    let allEditions = [];
+
+    function renderCategory(label, stories) {
+      if (!stories || !stories.length) return '';
+      const items = stories.map(s => `
+        <li class="story-item">
+          <div>
+            <a class="story-link" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title}</a>
+            <span class="story-source">(${s.source})</span>
+          </div>
+          <p class="story-summary">${s.summary}</p>
+        </li>
+      `).join('');
+
+      return `
+        <section class="cat-section">
+          <h3 class="cat-heading">${label}</h3>
+          <ul class="story-list">${items}</ul>
+        </section>
+      `;
+    }
+
+    function renderEditionCard(ed, index, forceOpen = false) {
+      const isExpanded = forceOpen || index === 0;
+      const bodyId = `ed-body-${ed.id}`;
+      return `
+        <article class="edition-block" id="edition-${ed.id}">
+          <div class="edition-header" onclick="toggleEdition('${bodyId}')">
+            <h2 class="edition-title">${ed.dateLabel}</h2>
+            <div class="edition-meta">
+              <span>${ed.publishedAt || '6:00 AM CT'}</span>
+              <span>${isExpanded ? '▾' : '▸'}</span>
+            </div>
+          </div>
+          <div class="edition-body ${isExpanded ? '' : 'collapsed'}" id="${bodyId}">
+            ${renderCategory('Local Naperville', ed.local)}
+            ${index === 0 ? '<div class="ad-slot">Advertisement • Google AdSense Responsive Display Slot</div>' : ''}
+            ${renderCategory('Regional & Illinois State', ed.regional)}
+            ${renderCategory('National & Global', ed.national)}
+          </div>
+        </article>
+      `;
+    }
+
+    function toggleEdition(bodyId) {
+      const el = document.getElementById(bodyId);
+      if (el) el.classList.toggle('collapsed');
+    }
+
+    async function loadNews() {
+      const feedEl = document.getElementById('feedContainer');
+      try {
+        const res = await fetch(`./news-data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error('news-data.json not found');
+        const data = await res.json();
+        allEditions = data.editions || [];
+
+        if (!allEditions.length) {
+          feedEl.innerHTML = '<div class="dash-card">No briefing editions published yet. Run the 6:00 AM GitHub Action to populate today’s news.</div>';
+          return;
+        }
+
+        // Render newest 5 editions on homepage
+        const recentFive = allEditions.slice(0, 5);
+        feedEl.innerHTML = recentFive.map((ed, idx) => renderEditionCard(ed, idx)).join('');
+      } catch (err) {
+        feedEl.innerHTML = '<div class="dash-card">Unable to load daily briefing data right now. Please refresh shortly.</div>';
+      }
+    }
+
+    function openArchiveModal() {
+      const listEl = document.getElementById('archiveList');
+      if (!allEditions.length) {
+        listEl.innerHTML = '<p>No archived editions available yet.</p>';
+      } else {
+        listEl.innerHTML = allEditions.map((ed, idx) => `
+          <div class="archive-row">
+            <div>
+              <strong>${ed.dateLabel}</strong>
+              <div style="font-size:0.78rem; color:var(--text-muted);">
+                ${(ed.local?.length || 0) + (ed.regional?.length || 0) + (ed.national?.length || 0)} stories • ${ed.publishedAt || '6:00 AM CT'}
+              </div>
+            </div>
+            <button type="button" class="btn-primary" onclick="viewArchivedEdition('${ed.id}', ${idx})">Read Edition</button>
+          </div>
+        `).join('');
+      }
+      openModal('archiveModal');
+    }
+
+    function viewArchivedEdition(id, idx) {
+      closeModal('archiveModal');
+      const feedEl = document.getElementById('feedContainer');
+      const ed = allEditions.find(e => e.id === id);
+      if (!ed) return;
+
+      if (idx >= 5) {
+        feedEl.innerHTML = `
+          <div style="margin-bottom:12px;">
+            <button type="button" class="btn-primary" onclick="loadNews()">← Back to Latest 5 Days</button>
+          </div>
+          ${renderEditionCard(ed, 0, true)}
+        `;
+      } else {
+        const body = document.getElementById(`ed-body-${id}`);
+        if (body) body.classList.remove('collapsed');
+        document.getElementById(`edition-${id}`)?.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // Initialize live feeds + refresh weather/sports every 15 minutes
+    loadWeather();
+    loadSports();
+    loadNews();
+    setInterval(() => {
+      loadWeather();
+      loadSports();
+    }, 15 * 60 * 1000);
+  </script>
+</body>
+</html>
