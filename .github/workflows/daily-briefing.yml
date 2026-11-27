@@ -1,0 +1,38 @@
+name: 6AM Naperville Briefing Update
+
+on:
+  schedule:
+    # Runs at 11:50 UTC daily (5:50 AM CST / 6:50 AM CDT)
+    - cron: '50 11 * * *'
+  workflow_dispatch: # Allows you to click "Run workflow" manually anytime to test
+
+permissions:
+  contents: write
+
+jobs:
+  build-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Fetch RSS & Summarize News
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node update-news.js
+
+      - name: Commit updated briefing
+        run: |
+          git config user.name "Naperville Nugget Bot"
+          git config user.email "bot@napervillenugget.com"
+          git add news-data.json
+          git commit -m "Daily 6:00 AM Briefing Update" || exit 0
+          git push
