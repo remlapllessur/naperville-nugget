@@ -1,0 +1,7 @@
+{
+  "name": "naperville-nugget-bot",
+  "type": "module",
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}
