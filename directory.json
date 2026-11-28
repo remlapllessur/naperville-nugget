@@ -1,0 +1,69 @@
+{
+  "featured": [
+    {
+      "name": "Your Naperville Business Here",
+      "category": "Featured Partner",
+      "neighborhood": "Downtown Naperville / Route 59",
+      "description": "Highlight your Naperville storefront, restaurant, or local service to thousands of morning readers.",
+      "url": "#sponsor"
+    }
+  ],
+  "listings": [
+    {
+      "name": "City of Naperville Municipal Center",
+      "category": "Civic & Utilities",
+      "neighborhood": "400 S. Eagle St.",
+      "description": "Main city services, electric/water utility billing, permits, and Groot refuse info: (630) 420-6111.",
+      "url": "https://www.naperville.il.us/"
+    },
+    {
+      "name": "Naperville Public Library — Nichols Library",
+      "category": "Civic & Utilities",
+      "neighborhood": "200 W. Jefferson Ave.",
+      "description": "Downtown branch offering community rooms, events, digital media, and study spaces.",
+      "url": "https://www.naperville-lib.org/"
+    },
+    {
+      "name": "Naperville Public Library — 95th Street Library",
+      "category": "Civic & Utilities",
+      "neighborhood": "3015 Cedar Glade Dr.",
+      "description": "South Naperville branch with makerspace labs, youth programming, and meeting rooms.",
+      "url": "https://www.naperville-lib.org/"
+    },
+    {
+      "name": "Sparrow Coffee",
+      "category": "Coffee & Breakfast",
+      "neighborhood": "120 Water St. (Downtown)",
+      "description": "Specialty coffee roaster and cafe along the DuPage Riverwalk.",
+      "url": "https://www.sparrowcoffee.com/"
+    },
+    {
+      "name": "Egg Harbor Cafe",
+      "category": "Coffee & Breakfast",
+      "neighborhood": "175 W. Jackson Ave.",
+      "description": "Neighborhood breakfast and brunch staple steps from the Riverwalk.",
+      "url": "https://eggharborcafe.com/"
+    },
+    {
+      "name": "Lou Malnati's Pizzeria",
+      "category": "Dining & Pizza",
+      "neighborhood": "131 W. Jefferson Ave. / 95th St.",
+      "description": "Classic Chicago deep-dish and thin-crust pizza with dine-in and carryout.",
+      "url": "https://www.loumalnatis.com/"
+    },
+    {
+      "name": "Quiubo",
+      "category": "Dining & Pizza",
+      "neighborhood": "120 Water St. (Downtown)",
+      "description": "Modern Mexican kitchen and agave bar in the Water Street District.",
+      "url": "https://www.quiubomexico.com/"
+    },
+    {
+      "name": "Centennial Beach & Riverwalk",
+      "category": "Community & Parks",
+      "neighborhood": "500 W. Jackson Ave.",
+      "description": "Historic quarry swimming facility, Riverwalk paths, and Naperville Park District hub.",
+      "url": "https://www.napervilleparks.org/"
+    }
+  ]
+}
