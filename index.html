@@ -763,26 +763,53 @@
       }
     }
 
-    // 1. LIVE NAPERVILLE WEATHER (NWS Grid LOT/62,70)
+    // 1. LIVE NAPERVILLE WEATHER (Current KDPA Temp + NWS High/Low Forecast)
     async function loadWeather() {
       const box = document.getElementById('weatherContent');
+      const headers = { 'User-Agent': 'NapervilleNugget/1.0' };
       try {
-        const res = await fetch('https://api.weather.gov/gridpoints/LOT/62,70/forecast', {
-          headers: { 'User-Agent': 'NapervilleNugget/1.0' }
-        });
-        if (!res.ok) throw new Error('NWS unavailable');
-        const data = await res.json();
-        const periods = data.properties?.periods || [];
-        const current = periods[0];
-        const next = periods[1];
-        if (!current) throw new Error('No forecast periods');
+        const [forecastRes, obsRes] = await Promise.all([
+          fetch('https://api.weather.gov/gridpoints/LOT/62,70/forecast', { headers }),
+          fetch('https://api.weather.gov/stations/KDPA/observations/latest', { headers }).catch(() => null)
+        ]);
+        if (!forecastRes.ok) throw new Error('NWS unavailable');
+
+        const forecastData = await forecastRes.json();
+        const periods = forecastData.properties?.periods || [];
+        if (!periods.length) throw new Error('No forecast periods');
+
+        // Extract daytime High and nighttime Low from the first two forecast periods
+        const dayPeriod = periods.find(p => p.isDaytime) || periods[0];
+        const nightPeriod = periods.find(p => !p.isDaytime) || periods[1];
+        const highTemp = dayPeriod ? `${dayPeriod.temperature}°${dayPeriod.temperatureUnit}` : '--';
+        const lowTemp = nightPeriod ? `${nightPeriod.temperature}°${nightPeriod.temperatureUnit}` : '--';
+
+        // Extract live current temperature in Fahrenheit from KDPA station
+        let currentTemp = null;
+        let currentCondition = periods[0].shortForecast;
+        if (obsRes && obsRes.ok) {
+          const obsData = await obsRes.json();
+          const tempC = obsData.properties?.temperature?.value;
+          if (typeof tempC === 'number') {
+            currentTemp = `${Math.round((tempC * 9) / 5 + 32)}°F`;
+          }
+          if (obsData.properties?.textDescription) {
+            currentCondition = obsData.properties.textDescription;
+          }
+        }
+
+        const mainTemp = currentTemp || highTemp;
+        const mainLabel = currentTemp ? 'Now' : dayPeriod.name;
 
         box.innerHTML = `
           <div class="weather-main">
-            <div class="weather-temp">${current.temperature}°${current.temperatureUnit}</div>
             <div>
-              <div class="weather-desc">${current.name}: ${current.shortForecast}</div>
-              <div class="weather-sub">Wind ${current.windSpeed} ${current.windDirection}${next ? ` • ${next.name}: ${next.temperature}°${next.temperatureUnit}, ${next.shortForecast}` : ''}</div>
+              <div class="weather-temp">${mainTemp}</div>
+              <div style="font-size:0.72rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.04em;">${mainLabel}</div>
+            </div>
+            <div>
+              <div class="weather-desc">${currentCondition}</div>
+              <div class="weather-sub"><strong>High: ${highTemp}</strong> • <strong>Low: ${lowTemp}</strong> • Wind ${periods[0].windSpeed} ${periods[0].windDirection}</div>
             </div>
           </div>
         `;
