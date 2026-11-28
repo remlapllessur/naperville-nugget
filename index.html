@@ -79,7 +79,8 @@
       font-size: 0.88rem;
       font-weight: 600;
     }
-    .nav-links button {
+    .nav-links button,
+    .nav-links a.nav-tab {
       background: none;
       border: none;
       color: var(--text-muted);
@@ -87,10 +88,14 @@
       cursor: pointer;
       padding: 5px 8px;
       border-radius: 6px;
+      text-decoration: none;
+      display: inline-block;
     }
-    .nav-links button:hover {
+    .nav-links button:hover,
+    .nav-links a.nav-tab:hover {
       color: var(--accent);
       background: var(--surface-alt);
+      text-decoration: none;
     }
     .nav-links .pill-btn {
       background: var(--accent-light);
@@ -538,6 +543,7 @@
         <button type="button" onclick="openModal('sponsorModal')">Sponsor</button>
         <button type="button" onclick="openModal('privacyModal')">Privacy &amp; Ads</button>
         <button type="button" onclick="openModal('contactModal')">Contact</button>
+        <a href="https://ogden59.napervillenugget.com/" class="nav-tab" target="_blank" rel="noopener noreferrer">Game</a>
       </nav>
     </div>
   </header>
@@ -551,7 +557,7 @@
         <!-- Weather -->
         <div class="dash-card">
           <div class="dash-label">
-            <span>Naperville Weather (60564)</span>
+            <span>Naperville Weather</span>
             <span class="live-pill">LIVE • NWS</span>
           </div>
           <div id="weatherContent">
@@ -642,7 +648,7 @@
       <button type="button" class="modal-close" onclick="closeModal('aboutModal')" aria-label="Close">×</button>
     </div>
     <div class="modal-body">
-      <p><strong>The Naperville Nugget</strong> is a fast, read-only morning briefing built specifically for residents of Naperville, Illinois (60540, 60563, 60564, 60565).</p>
+      <p><strong>The Naperville Nugget</strong> is a fast, read-only morning briefing built specifically for residents of Naperville, Illinois.</p>
       <p>Every morning at <strong>6:00 AM Central Time</strong>, our automated briefing compiles top local Naperville stories, upcoming 7-day community events, Illinois state/regional updates, and major national headlines with concise summaries and direct links to the original publishers.</p>
       <p>Our top dashboard refreshes continuously throughout the day with live National Weather Service forecasts for Naperville, holiday trash pickup alerts, Metra BNSF commuter links, and live scores, previous results, and upcoming matchups for active Chicago sports teams.</p>
     </div>
