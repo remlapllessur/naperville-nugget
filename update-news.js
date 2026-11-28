@@ -26,10 +26,14 @@ const FEEDS = {
     'https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml',
     'https://www.cbsnews.com/latest/rss/main',
     'https://feeds.abcnews.com/abcnews/topstories'
+  ],
+  events: [
+    'https://www.positivelynaperville.com/category/events/feed/',
+    'https://patch.com/feeds/aol/illinois/naperville/calendar',
+    'https://news.google.com/rss/search?q=Naperville+events+this+week+OR+weekend&hl=en-US&gl=US&ceid=US:en'
   ]
 };
 
-// Hard-timed RSS fetch so a dead server can never hang the script
 async function parseFeedSafe(url) {
   const res = await fetch(url, {
     signal: AbortSignal.timeout(6000),
@@ -40,15 +44,14 @@ async function parseFeedSafe(url) {
   return parser.parseString(xml);
 }
 
-async function summarizeStory(title, snippet, source) {
+async function summarizeStory(title, snippet, source, isEvent = false) {
   const cleanSnippet = (snippet || '').replace(/<[^>]*>/g, '').trim();
-  const fallback = cleanSnippet ? cleanSnippet.slice(0, 180) + '...' : 'Click headline for full coverage.';
+  const fallback = cleanSnippet ? cleanSnippet.slice(0, 160) + '...' : 'Click headline for details.';
   if (!GEMINI_API_KEY) return fallback;
 
-  const prompt = `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.
-Source: ${source}
-Headline: ${title}
-Snippet: ${cleanSnippet.slice(0, 400)}`;
+  const prompt = isEvent
+    ? `Write a concise 1-sentence event preview (max 25 words) including date/location if mentioned. Do not copy phrasing verbatim.\nEvent: ${title}\nDetails: ${cleanSnippet.slice(0, 350)}`
+    : `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.\nSource: ${source}\nHeadline: ${title}\nSnippet: ${cleanSnippet.slice(0, 400)}`;
 
   try {
     const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
@@ -57,7 +60,7 @@ Snippet: ${cleanSnippet.slice(0, 400)}`;
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.3, maxOutputTokens: 90 }
+        generationConfig: { temperature: 0.3, maxOutputTokens: 85 }
       })
     });
     if (!res.ok) return fallback;
@@ -68,7 +71,7 @@ Snippet: ${cleanSnippet.slice(0, 400)}`;
   }
 }
 
-async function fetchCategory(urls, limit = 8) {
+async function fetchCategory(urls, limit = 8, isEvent = false) {
   const buckets = await Promise.all(urls.map(async (url) => {
     try {
       const feed = await parseFeedSafe(url);
@@ -111,7 +114,6 @@ async function fetchCategory(urls, limit = 8) {
     round++;
   }
 
-  // Process in small batches of 4 to avoid rate limits and finish fast
   const results = [];
   for (let i = 0; i < rawPicks.length; i += 4) {
     const batch = rawPicks.slice(i, i + 4);
@@ -119,7 +121,7 @@ async function fetchCategory(urls, limit = 8) {
       title: item.title,
       source: item.source,
       url: item.url,
-      summary: await summarizeStory(item.title, item.snippet, item.source)
+      summary: await summarizeStory(item.title, item.snippet, item.source, isEvent)
     })));
     results.push(...done);
   }
@@ -136,10 +138,11 @@ async function run() {
 
   console.log(`Building edition for ${displayDate} (${chicagoDate})...`);
 
-  const [local, regional, national] = await Promise.all([
-    fetchCategory(FEEDS.local, 8),
-    fetchCategory(FEEDS.regional, 8),
-    fetchCategory(FEEDS.national, 8)
+  const [local, regional, national, events] = await Promise.all([
+    fetchCategory(FEEDS.local, 8, false),
+    fetchCategory(FEEDS.regional, 8, false),
+    fetchCategory(FEEDS.national, 8, false),
+    fetchCategory(FEEDS.events, 6, true)
   ]);
 
   let db = { editions: [] };
@@ -154,7 +157,8 @@ async function run() {
     publishedAt: '6:00 AM CT',
     local,
     regional,
-    national
+    national,
+    events
   });
 
   db.editions = db.editions.slice(0, 365);
