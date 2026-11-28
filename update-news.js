@@ -1,43 +1,49 @@
 import fs from 'fs';
 import Parser from 'rss-parser';
 
+const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
 const parser = new Parser({
-  timeout: 5000,
-  headers: {
-    'User-Agent': 'Mozilla/5.0 (compatible; NapervilleNuggetBot/1.0; +https://napervillenugget.com)'
-  }
+  timeout: 6000,
+  headers: { 'User-Agent': BROWSER_UA }
 });
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 const FEEDS = {
   local: [
-    'https://patch.com/feeds/aol/illinois/naperville',
-    'https://www.positivelynaperville.com/feed/',
-    'https://news.google.com/rss/search?q=Naperville+IL+when:2d&hl=en-US&gl=US&ceid=US:en'
+    { url: 'https://www.nctv17.org/feed/', name: 'NCTV17' },
+    { url: 'https://www.positivelynaperville.com/feed/', name: 'Positively Naperville' },
+    { url: 'https://patch.com/feeds/aol/illinois/naperville', name: 'Naperville Patch' },
+    { url: 'https://wgntv.com/news/naperville/feed/', name: 'WGN-TV' },
+    { url: 'https://www.fox32chicago.com/tag/us/il/dupage-county/naperville/feed', name: 'FOX 32 Chicago' },
+    { url: 'https://www.dailyherald.com/rss/feed/?feed=community_naperville', name: 'Daily Herald' }
   ],
   regional: [
-    'https://www.wbez.org/rss',
-    'https://capitolnewsillinois.com/feed/',
-    'https://abc7chicago.com/feed/',
-    'https://wgntv.com/feed/'
+    { url: 'https://www.wbez.org/rss', name: 'WBEZ Chicago' },
+    { url: 'https://capitolnewsillinois.com/feed/', name: 'Capitol News Illinois' },
+    { url: 'https://abc7chicago.com/feed/', name: 'ABC7 Chicago' },
+    { url: 'https://wgntv.com/feed/', name: 'WGN-TV' }
   ],
   national: [
-    'https://feeds.npr.org/1001/rss.xml',
-    'https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml',
-    'https://www.cbsnews.com/latest/rss/main',
-    'https://feeds.abcnews.com/abcnews/topstories'
+    { url: 'https://feeds.npr.org/1001/rss.xml', name: 'NPR' },
+    { url: 'https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml', name: 'BBC News' },
+    { url: 'https://www.cbsnews.com/latest/rss/main', name: 'CBS News' },
+    { url: 'https://feeds.abcnews.com/abcnews/topstories', name: 'ABC News' }
   ],
   events: [
-    'https://www.positivelynaperville.com/category/events/feed/',
-    'https://patch.com/feeds/aol/illinois/naperville/calendar',
-    'https://news.google.com/rss/search?q=Naperville+events+this+week+OR+weekend&hl=en-US&gl=US&ceid=US:en'
+    { url: 'https://www.positivelynaperville.com/category/events/feed/', name: 'Positively Naperville' },
+    { url: 'https://www.nctv17.org/c/talk-events/feed/', name: 'NCTV17' },
+    { url: 'https://patch.com/feeds/aol/illinois/naperville/calendar', name: 'Naperville Patch' }
   ]
 };
 
 async function parseFeedSafe(url) {
   const res = await fetch(url, {
-    signal: AbortSignal.timeout(6000),
-    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NapervilleNuggetBot/1.0)' }
+    signal: AbortSignal.timeout(7000),
+    headers: {
+      'User-Agent': BROWSER_UA,
+      'Accept': 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8'
+    }
   });
   if (!res.ok) throw new Error(`Status ${res.status}`);
   const xml = await res.text();
@@ -71,37 +77,29 @@ async function summarizeStory(title, snippet, source, isEvent = false) {
   }
 }
 
-async function fetchCategory(urls, limit = 8, isEvent = false) {
-  const buckets = await Promise.all(urls.map(async (url) => {
+async function fetchCategory(feedList, limit = 8, isEvent = false) {
+  const MAX_PER_SOURCE = 3; // Prevents any single outlet from dominating a category
+
+  const buckets = await Promise.all(feedList.map(async (entry) => {
     try {
-      const feed = await parseFeedSafe(url);
-      const fallbackName = feed.title?.split('-')[0]?.split('|')[0]?.trim() || new URL(url).hostname.replace('www.', '');
-      return (feed.items || []).slice(0, 4).map(item => {
-        let title = item.title?.trim() || '';
-        let source = fallbackName;
-        if (url.includes('news.google.com') && title.includes(' - ')) {
-          const parts = title.split(' - ');
-          source = parts.pop().trim();
-          title = parts.join(' - ').trim();
-        }
-        return {
-          title,
-          source,
-          url: item.link,
-          snippet: item.contentSnippet || item.content || ''
-        };
-      });
+      const feed = await parseFeedSafe(entry.url);
+      console.log(`Loaded ${feed.items?.length || 0} items from ${entry.name}`);
+      return (feed.items || []).slice(0, MAX_PER_SOURCE).map(item => ({
+        title: item.title?.trim() || '',
+        source: entry.name,
+        url: item.link,
+        snippet: item.contentSnippet || item.content || ''
+      }));
     } catch (err) {
-      console.warn(`Skipped feed ${url}:`, err.message);
+      console.warn(`Skipped ${entry.name} (${entry.url}):`, err.message);
       return [];
     }
   }));
 
   const rawPicks = [];
   const seenTitles = new Set();
-  let round = 0;
 
-  while (rawPicks.length < limit && round < 4) {
+  for (let round = 0; round < MAX_PER_SOURCE && rawPicks.length < limit; round++) {
     for (const bucket of buckets) {
       const item = bucket[round];
       if (!item || !item.title) continue;
@@ -111,7 +109,6 @@ async function fetchCategory(urls, limit = 8, isEvent = false) {
       rawPicks.push(item);
       if (rawPicks.length >= limit) break;
     }
-    round++;
   }
 
   const results = [];
