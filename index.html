@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Naperville Nugget — Daily 6:00 AM Local Briefing</title>
-  <meta name="description" content="Your daily 6:00 AM Naperville, IL briefing: local, regional, and national news summaries, live Naperville weather, Metra BNSF alerts, and Chicago sports." />
+  <meta name="description" content="Your daily 6:00 AM Naperville, IL briefing: local, regional, and national news summaries, upcoming local events, Naperville directory, live weather, Metra BNSF alerts, and Chicago sports." />
   <style>
     :root {
       --bg: #f6f7f9;
@@ -73,7 +73,7 @@
     }
     .nav-links {
       display: flex;
-      gap: 16px;
+      gap: 12px;
       flex-wrap: wrap;
       align-items: center;
       font-size: 0.88rem;
@@ -85,14 +85,14 @@
       color: var(--text-muted);
       font: inherit;
       cursor: pointer;
-      padding: 4px 6px;
+      padding: 5px 8px;
       border-radius: 6px;
     }
     .nav-links button:hover {
       color: var(--accent);
       background: var(--surface-alt);
     }
-    .nav-links .archive-btn {
+    .nav-links .pill-btn {
       background: var(--accent-light);
       color: var(--accent);
       padding: 6px 12px;
@@ -101,6 +101,20 @@
     /* Live Dashboard Bar */
     .dashboard-wrap {
       padding: 18px 20px 6px;
+    }
+    .trash-banner {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      border-radius: var(--radius);
+      padding: 11px 16px;
+      margin-bottom: 14px;
+      font-size: 0.86rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
     }
     .dashboard-top {
       display: grid;
@@ -361,6 +375,76 @@
       color: #334155;
     }
 
+    /* Events Grid inside Daily Briefing */
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+    .event-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 13px;
+    }
+    .event-card a {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .event-card a:hover { color: var(--accent); }
+    .event-card p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Directory Modal Styling */
+    .dir-filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .dir-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .dir-chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .dir-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .dir-card.featured {
+      background: var(--gold-bg);
+      border-color: #f5deb3;
+    }
+    .dir-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .dir-meta {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
     /* Footer */
     footer {
       background: var(--surface);
@@ -381,7 +465,7 @@
       border: none;
       border-radius: 12px;
       padding: 0;
-      max-width: 680px;
+      max-width: 720px;
       width: calc(100% - 32px);
       margin: auto;
       box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
@@ -448,7 +532,8 @@
         <span class="tagline">Naperville, IL • Refreshed Daily at 6:00 AM CT</span>
       </div>
       <nav class="nav-links" aria-label="Site Navigation">
-        <button type="button" class="archive-btn" onclick="openArchiveModal()">Full Archive</button>
+        <button type="button" class="pill-btn" onclick="openDirectoryModal()">Local Directory</button>
+        <button type="button" class="pill-btn" onclick="openArchiveModal()">Full Archive</button>
         <button type="button" onclick="openModal('aboutModal')">About</button>
         <button type="button" onclick="openModal('sponsorModal')">Sponsor</button>
         <button type="button" onclick="openModal('privacyModal')">Privacy &amp; Ads</button>
@@ -459,11 +544,14 @@
 
   <section class="dashboard-wrap" aria-label="Live Naperville Dashboard">
     <div class="container">
+      <!-- Conditional Holiday Trash Delay Banner -->
+      <div id="trashBanner" class="trash-banner" style="display:none;"></div>
+
       <div class="dashboard-top">
         <!-- Weather -->
         <div class="dash-card">
           <div class="dash-label">
-            <span>Naperville Weather </span>
+            <span>Naperville Weather (60564)</span>
             <span class="live-pill">LIVE • NWS</span>
           </div>
           <div id="weatherContent">
@@ -526,6 +614,18 @@
     </div>
   </footer>
 
+  <!-- Local Directory Modal -->
+  <dialog id="directoryModal">
+    <div class="modal-head">
+      <h2>Naperville Local Directory</h2>
+      <button type="button" class="modal-close" onclick="closeModal('directoryModal')" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="dir-filters" id="dirFilters"></div>
+      <div id="dirListings"></div>
+    </div>
+  </dialog>
+
   <!-- Full Archive Modal -->
   <dialog id="archiveModal">
     <div class="modal-head">
@@ -542,9 +642,9 @@
       <button type="button" class="modal-close" onclick="closeModal('aboutModal')" aria-label="Close">×</button>
     </div>
     <div class="modal-body">
-      <p><strong>The Naperville Nugget</strong> is a fast, read-only morning briefing built specifically for residents of Naperville, Illinois. </p>
-      <p>Every morning at <strong>6:00 AM Central Time</strong>, our automated briefing compiles top local Naperville stories, Illinois state/regional updates, and major national headlines with concise 2-sentence summaries and direct links to the original publishers.</p>
-      <p>Our top dashboard refreshes continuously throughout the day with live National Weather Service forecasts for Naperville, Metra BNSF commuter links, and live scores, previous results, and upcoming matchups for active Chicago sports teams.</p>
+      <p><strong>The Naperville Nugget</strong> is a fast, read-only morning briefing built specifically for residents of Naperville, Illinois (60540, 60563, 60564, 60565).</p>
+      <p>Every morning at <strong>6:00 AM Central Time</strong>, our automated briefing compiles top local Naperville stories, upcoming 7-day community events, Illinois state/regional updates, and major national headlines with concise summaries and direct links to the original publishers.</p>
+      <p>Our top dashboard refreshes continuously throughout the day with live National Weather Service forecasts for Naperville, holiday trash pickup alerts, Metra BNSF commuter links, and live scores, previous results, and upcoming matchups for active Chicago sports teams.</p>
     </div>
   </dialog>
 
@@ -556,7 +656,7 @@
     </div>
     <div class="modal-body">
       <p><strong>Put your Naperville business in front of local readers every morning.</strong></p>
-      <p>We offer a single, uncluttered <em>Morning Sponsor</em> placement above the daily briefing—no pop-ups, no autoplay video, and no competing banner clutter.</p>
+      <p>We offer a single, uncluttered <em>Morning Sponsor</em> placement above the daily briefing—plus a Featured Partner listing in our Naperville Local Directory—with zero pop-ups or autoplay clutter.</p>
       <p>Ideal for Naperville restaurants, coffee shops, real estate professionals, home services, and community events. Reach out via our Contact page to check weekly and monthly availability.</p>
     </div>
   </dialog>
@@ -569,7 +669,7 @@
     </div>
     <div class="modal-body">
       <p><strong>Privacy &amp; Analytics:</strong> The Naperville Nugget does not require user accounts and does not sell personal information. We use privacy-first aggregate analytics to measure overall page views.</p>
-      <p><strong>Advertising &amp; Sponsorships:</strong> Sponsored placements and display advertisements are clearly labeled and separated from editorial news summaries. Third-party ad networks (such as Google AdSense) may use cookies to serve relevant ads based on prior visits.</p>
+      <p><strong>Advertising &amp; Sponsorships:</strong> Sponsored placements, featured directory partners, and display advertisements are clearly labeled and separated from editorial news summaries. Third-party ad networks (such as Google AdSense) may use cookies to serve relevant ads based on prior visits.</p>
       <p><strong>Editorial Attribution:</strong> News summaries are original condensed takeaways created from public RSS feeds. Every item links directly to the originating news outlet for full coverage.</p>
     </div>
   </dialog>
@@ -581,7 +681,7 @@
       <button type="button" class="modal-close" onclick="closeModal('contactModal')" aria-label="Close">×</button>
     </div>
     <div class="modal-body">
-      <p>Have a Naperville community news tip, correction, RSS feed suggestion, or sponsorship inquiry?</p>
+      <p>Have a Naperville community news tip, directory listing suggestion, or sponsorship inquiry?</p>
       <p>Email us anytime at: <strong>editor@napervillenugget.com</strong></p>
     </div>
   </dialog>
@@ -600,6 +700,62 @@
         if (e.target === dlg) dlg.close();
       });
     });
+
+    // 0. NAPERVILLE GROOT TRASH HOLIDAY DELAY DETECTOR
+    // City of Naperville delays pickup 1 day for the rest of the week when these 6 holidays fall Mon-Fri
+    function checkTrashHoliday() {
+      const banner = document.getElementById('trashBanner');
+      const now = new Date();
+      const chicagoNow = new Date(now.toLocaleString('en-US', { timeZone: 'America/Chicago' }));
+      const year = chicagoNow.getFullYear();
+
+      const nthWeekdayOfMonth = (y, m, weekday, n) => {
+        const first = new Date(y, m, 1);
+        const offset = (weekday - first.getDay() + 7) % 7;
+        return new Date(y, m, 1 + offset + (n - 1) * 7);
+      };
+      const lastWeekdayOfMonth = (y, m, weekday) => {
+        const last = new Date(y, m + 1, 0);
+        const offset = (last.getDay() - weekday + 7) % 7;
+        return new Date(y, m + 1, -offset);
+      };
+
+      const holidays = [
+        { name: "New Year's Day", date: new Date(year, 0, 1) },
+        { name: "Memorial Day", date: lastWeekdayOfMonth(year, 4, 1) },
+        { name: "Independence Day", date: new Date(year, 6, 4) },
+        { name: "Labor Day", date: nthWeekdayOfMonth(year, 8, 1, 1) },
+        { name: "Thanksgiving Day", date: nthWeekdayOfMonth(year, 10, 4, 4) },
+        { name: "Christmas Day", date: new Date(year, 11, 25) }
+      ];
+
+      // Find Sunday-Saturday bounds of current week
+      const startOfWeek = new Date(chicagoNow);
+      startOfWeek.setHours(0, 0, 0, 0);
+      startOfWeek.setDate(chicagoNow.getDate() - chicagoNow.getDay());
+
+      const endOfWeek = new Date(startOfWeek);
+      endOfWeek.setDate(startOfWeek.getDate() + 6);
+      endOfWeek.setHours(23, 59, 59, 999);
+
+      const activeHoliday = holidays.find(h => {
+        const day = h.date.getDay();
+        return day >= 1 && day <= 5 && h.date >= startOfWeek && h.date <= endOfWeek;
+      });
+
+      if (activeHoliday) {
+        const dayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+        const holDayName = dayNames[activeHoliday.date.getDay()];
+        banner.style.display = 'flex';
+        banner.innerHTML = `
+          <div>
+            <strong>🗑️ Trash &amp; Recycling Holiday Schedule (${activeHoliday.name}):</strong>
+            Naperville Groot collection is delayed by <strong>1 day</strong> starting ${holDayName} through Saturday this week.
+          </div>
+          <a href="https://www.naperville.il.us/services/garbage-and-recycling/" target="_blank" rel="noopener noreferrer" style="font-weight:700; color:#92400e;">City Schedule ↗</a>
+        `;
+      }
+    }
 
     // 1. LIVE NAPERVILLE WEATHER (NWS Grid LOT/62,70)
     async function loadWeather() {
@@ -706,7 +862,7 @@
             const evTime = new Date(ev.date).getTime();
             const state = ev.competitions?.[0]?.status?.type?.state;
             if (state === 'post' && (now - evTime) <= fourteenDaysMs) {
-              lastGame = ev; // Keeps updating to the most recent completed game
+              lastGame = ev;
             } else if (state === 'in' && !liveOrNextGame) {
               liveOrNextGame = ev;
             } else if (state === 'pre' && !liveOrNextGame && (evTime - now) <= fourteenDaysMs) {
@@ -741,7 +897,7 @@
         : '<div class="weather-sub">No Chicago teams active within the 14-day window.</div>';
     }
 
-    // 3. DAILY NEWS BRIEFING & ROLLING 5-DAY ARCHIVE (Reads news-data.json)
+    // 3. DAILY NEWS BRIEFING, 7-DAY EVENTS & ROLLING 5-DAY ARCHIVE
     let allEditions = [];
 
     function renderCategory(label, stories) {
@@ -764,6 +920,23 @@
       `;
     }
 
+    function renderEventsSection(events) {
+      if (!events || !events.length) return '';
+      const cards = events.map(ev => `
+        <div class="event-card">
+          <a href="${ev.url}" target="_blank" rel="noopener noreferrer">${ev.title}</a>
+          <p>${ev.summary}</p>
+        </div>
+      `).join('');
+
+      return `
+        <section class="cat-section">
+          <h3 class="cat-heading">Upcoming Naperville Events (Next 7 Days)</h3>
+          <div class="events-grid">${cards}</div>
+        </section>
+      `;
+    }
+
     function renderEditionCard(ed, index, forceOpen = false) {
       const isExpanded = forceOpen || index === 0;
       const bodyId = `ed-body-${ed.id}`;
@@ -778,6 +951,7 @@
           </div>
           <div class="edition-body ${isExpanded ? '' : 'collapsed'}" id="${bodyId}">
             ${renderCategory('Local Naperville', ed.local)}
+            ${renderEventsSection(ed.events)}
             ${index === 0 ? '<div class="ad-slot">Advertisement • Google AdSense Responsive Display Slot</div>' : ''}
             ${renderCategory('Regional & Illinois State', ed.regional)}
             ${renderCategory('National & Global', ed.national)}
@@ -809,6 +983,68 @@
       } catch {
         feedEl.innerHTML = '<div class="dash-card">Unable to load daily briefing data right now. Please refresh shortly.</div>';
       }
+    }
+
+    // 4. LOCAL DIRECTORY MODAL
+    let directoryData = null;
+    let activeDirCategory = 'All';
+
+    async function openDirectoryModal() {
+      if (!directoryData) {
+        try {
+          const res = await fetch(`./directory.json?t=${Date.now()}`);
+          directoryData = await res.json();
+        } catch {
+          directoryData = { featured: [], listings: [] };
+        }
+      }
+      renderDirectory();
+      openModal('directoryModal');
+    }
+
+    function filterDirectory(cat) {
+      activeDirCategory = cat;
+      renderDirectory();
+    }
+
+    function renderDirectory() {
+      const filtersEl = document.getElementById('dirFilters');
+      const listEl = document.getElementById('dirListings');
+      const listings = directoryData.listings || [];
+      const categories = ['All', ...new Set(listings.map(l => l.category))];
+
+      filtersEl.innerHTML = categories.map(cat => `
+        <button type="button" class="dir-chip ${cat === activeDirCategory ? 'active' : ''}" onclick="filterDirectory('${cat}')">${cat}</button>
+      `).join('');
+
+      const featuredHtml = (directoryData.featured || []).map(f => `
+        <div class="dir-card featured">
+          <div class="dir-top">
+            <strong>⭐ ${f.name}</strong>
+            <span class="dir-meta">${f.category} • ${f.neighborhood}</span>
+          </div>
+          <p style="margin-bottom:6px;">${f.description}</p>
+          ${f.url === '#sponsor'
+            ? `<button type="button" class="btn-primary" onclick="closeModal('directoryModal'); openModal('sponsorModal');">Become a Featured Partner</button>`
+            : `<a href="${f.url}" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>`}
+        </div>
+      `).join('');
+
+      const filtered = activeDirCategory === 'All'
+        ? listings
+        : listings.filter(l => l.category === activeDirCategory);
+
+      const itemsHtml = filtered.map(item => `
+        <div class="dir-card">
+          <div class="dir-top">
+            <strong><a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.name} ↗</a></strong>
+            <span class="dir-meta">${item.category} • ${item.neighborhood}</span>
+          </div>
+          <p style="margin-bottom:0; color:var(--text-muted);">${item.description}</p>
+        </div>
+      `).join('');
+
+      listEl.innerHTML = featuredHtml + itemsHtml;
     }
 
     function openArchiveModal() {
@@ -851,6 +1087,8 @@
       }
     }
 
+    // Initialize everything
+    checkTrashHoliday();
     loadWeather();
     loadSports();
     loadNews();
