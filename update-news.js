@@ -2,7 +2,7 @@ import fs from 'fs';
 import Parser from 'rss-parser';
 
 const parser = new Parser({
-  timeout: 12000,
+  timeout: 5000,
   headers: {
     'User-Agent': 'Mozilla/5.0 (compatible; NapervilleNuggetBot/1.0; +https://napervillenugget.com)'
   }
@@ -64,7 +64,6 @@ async function fetchCategory(urls, limit = 8) {
       const feed = await parser.parseURL(url);
       const fallbackName = feed.title?.split('-')[0]?.split('|')[0]?.trim() || new URL(url).hostname.replace('www.', '');
       return (feed.items || []).slice(0, 4).map(item => {
-        // Google News RSS includes the real publisher at the end of the title ("Headline - Daily Herald")
         let title = item.title?.trim() || '';
         let source = fallbackName;
         if (url.includes('news.google.com') && title.includes(' - ')) {
@@ -102,17 +101,13 @@ async function fetchCategory(urls, limit = 8) {
     round++;
   }
 
-  const summarized = [];
-  for (const item of rawPicks) {
-    const summary = await summarizeStory(item.title, item.snippet, item.source);
-    summarized.push({
-      title: item.title,
-      source: item.source,
-      url: item.url,
-      summary
-    });
-  }
-  return summarized;
+  // Summarize all picked stories in parallel for maximum speed
+  return Promise.all(rawPicks.map(async (item) => ({
+    title: item.title,
+    source: item.source,
+    url: item.url,
+    summary: await summarizeStory(item.title, item.snippet, item.source)
+  })));
 }
 
 async function run() {
