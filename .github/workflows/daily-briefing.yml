@@ -3,7 +3,7 @@ name: 6AM Naperville Briefing Update
 on:
   schedule:
     # Runs at 11:50 UTC daily (5:50 AM CST / 6:50 AM CDT)
-    - cron: '50 11 * * *'
+    - cron: '25 11 * * *'
   workflow_dispatch: # Allows you to click "Run workflow" manually anytime to test
 
 permissions:
