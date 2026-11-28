@@ -9,18 +9,15 @@ const parser = new Parser({
 });
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
-// Diverse, public RSS feeds across Local, Regional/State, and National/Global
 const FEEDS = {
   local: [
     'https://patch.com/feeds/aol/illinois/naperville',
     'https://www.positivelynaperville.com/feed/',
-    'https://www.naperville.il.us/Rss.aspx',
     'https://news.google.com/rss/search?q=Naperville+IL+when:2d&hl=en-US&gl=US&ceid=US:en'
   ],
   regional: [
     'https://www.wbez.org/rss',
     'https://capitolnewsillinois.com/feed/',
-    'https://chicago.suntimes.com/rss/index.xml',
     'https://abc7chicago.com/feed/',
     'https://wgntv.com/feed/'
   ],
@@ -32,36 +29,49 @@ const FEEDS = {
   ]
 };
 
+// Hard-timed RSS fetch so a dead server can never hang the script
+async function parseFeedSafe(url) {
+  const res = await fetch(url, {
+    signal: AbortSignal.timeout(6000),
+    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NapervilleNuggetBot/1.0)' }
+  });
+  if (!res.ok) throw new Error(`Status ${res.status}`);
+  const xml = await res.text();
+  return parser.parseString(xml);
+}
+
 async function summarizeStory(title, snippet, source) {
   const cleanSnippet = (snippet || '').replace(/<[^>]*>/g, '').trim();
-  if (!GEMINI_API_KEY) return cleanSnippet.slice(0, 180) + '...' || 'Click headline for full coverage.';
+  const fallback = cleanSnippet ? cleanSnippet.slice(0, 180) + '...' : 'Click headline for full coverage.';
+  if (!GEMINI_API_KEY) return fallback;
 
   const prompt = `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.
 Source: ${source}
 Headline: ${title}
-Snippet: ${cleanSnippet}`;
+Snippet: ${cleanSnippet.slice(0, 400)}`;
 
   try {
     const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
       method: 'POST',
+      signal: AbortSignal.timeout(8000),
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: { temperature: 0.3, maxOutputTokens: 90 }
       })
     });
+    if (!res.ok) return fallback;
     const data = await res.json();
-    return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || cleanSnippet.slice(0, 180) + '...';
+    return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || fallback;
   } catch {
-    return cleanSnippet.slice(0, 180) + '...' || 'Click headline for full coverage.';
+    return fallback;
   }
 }
 
 async function fetchCategory(urls, limit = 8) {
-  // Fetch all feeds in parallel, then interleave them round-robin for source diversity
   const buckets = await Promise.all(urls.map(async (url) => {
     try {
-      const feed = await parser.parseURL(url);
+      const feed = await parseFeedSafe(url);
       const fallbackName = feed.title?.split('-')[0]?.split('|')[0]?.trim() || new URL(url).hostname.replace('www.', '');
       return (feed.items || []).slice(0, 4).map(item => {
         let title = item.title?.trim() || '';
@@ -101,13 +111,19 @@ async function fetchCategory(urls, limit = 8) {
     round++;
   }
 
-  // Summarize all picked stories in parallel for maximum speed
-  return Promise.all(rawPicks.map(async (item) => ({
-    title: item.title,
-    source: item.source,
-    url: item.url,
-    summary: await summarizeStory(item.title, item.snippet, item.source)
-  })));
+  // Process in small batches of 4 to avoid rate limits and finish fast
+  const results = [];
+  for (let i = 0; i < rawPicks.length; i += 4) {
+    const batch = rawPicks.slice(i, i + 4);
+    const done = await Promise.all(batch.map(async (item) => ({
+      title: item.title,
+      source: item.source,
+      url: item.url,
+      summary: await summarizeStory(item.title, item.snippet, item.source)
+    })));
+    results.push(...done);
+  }
+  return results;
 }
 
 async function run() {
@@ -146,6 +162,7 @@ async function run() {
 
   fs.writeFileSync('news-data.json', JSON.stringify(db, null, 2));
   console.log('Successfully updated news-data.json');
+  process.exit(0);
 }
 
 run();
