@@ -45,15 +45,36 @@
       "url": "https://eggharborcafe.com/"
     },
     {
+      "name": "Empire Burgers + Brew",
+      "category": "Dining",
+      "neighborhood": "48 W. Chicago Ave. (Downtown)",
+      "description": "Local craft burgers, sandwiches, and rotating Illinois tap list in the heart of downtown.",
+      "url": "https://empireburgerbar.com/"
+    },
+    {
+      "name": "Blue Sushi Sake Grill",
+      "category": "Dining",
+      "neighborhood": "123 Water St. (Downtown)",
+      "description": "Creative maki rolls, sashimi, and Japanese grill dishes along the Water Street District.",
+      "url": "https://bluesushisakegrill.com/"
+    },
+    {
+      "name": "Portillo's",
+      "category": "Dining",
+      "neighborhood": "1992 W. Jefferson Ave. (Route 59)",
+      "description": "Chicagoland staple for Italian beef, char-broiled burgers, Chicago-style hot dogs, and chocolate cake shakes.",
+      "url": "https://www.portillos.com/"
+    },
+    {
       "name": "Lou Malnati's Pizzeria",
-      "category": "Dining & Pizza",
+      "category": "Dining",
       "neighborhood": "131 W. Jefferson Ave. / 95th St.",
       "description": "Classic Chicago deep-dish and thin-crust pizza with dine-in and carryout.",
       "url": "https://www.loumalnatis.com/"
     },
     {
       "name": "Quiubo",
-      "category": "Dining & Pizza",
+      "category": "Dining",
       "neighborhood": "120 Water St. (Downtown)",
       "description": "Modern Mexican kitchen and agave bar in the Water Street District.",
       "url": "https://www.quiubomexico.com/"
