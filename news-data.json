@@ -1,6 +1,163 @@
 {
   "editions": [
     {
+      "id": "2026-11-28",
+      "dateLabel": "Saturday, November 28, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Send Patch Your Christmas Display For The 2026 Patch Tour O' Holiday Lights",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/oaklawn/send-patch-your-christmas-display-2026-patch-tour-o-holiday-lights?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "Do you have the best Christmas decorations on the block? Send us photos and a description for Patch's 2026 holiday tour o' lights...."
+        },
+        {
+          "title": "End Of November Brings Rain, Temps In The 40s To Chicago Area",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/end-november-brings-rain-temps-40s-chicago-area?utm_source=article-mostrecent&utm_medium=rss&utm_term=weather&utm_campaign=recirc&utm_content=aol",
+          "summary": "Also: December is usually a snowier month for Chicago. When will we see our first significant snow of the season?..."
+        },
+        {
+          "title": "Olympic Torch Relay Could Stop In Naperville In 2028",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/olympic-torch-relay-could-stop-naperville-2028?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "Naperville could be part of history when the Olympic Torch Relay stops in all 50 states for the first time in 2028...."
+        },
+        {
+          "title": "Drivers To See More Cops In Naperville For Thanksgiving Crackdown",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/drivers-see-more-cops-naperville-thanksgiving-crackdown?utm_source=article-mostrecent&utm_medium=rss&utm_term=traffic%20%26%20transit&utm_campaign=recirc&utm_content=aol",
+          "summary": "Police will increase patrols as part of a statewide effort to curb drunk driving during the Thanksgiving holiday...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Grammy nominee Lil’ Ed Williams is carrying the Chicago blues tradition forward",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/music/2026/11/27/grammy-awards-lil-ed-williams-blues-imperials-slideways-alligator-records",
+          "summary": "When the 2027 Grammy nominations were announced earlier this month, several Chicagoans were on the list. But perhaps most underrated is local blues artist Lil’ ..."
+        },
+        {
+          "title": "‘A chance to get out and stay out’",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/a-chance-to-get-out-and-stay-out/",
+          "summary": "Supporters are advocating for a vote on the bill during the current veto session...."
+        },
+        {
+          "title": "Postponed NYC Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+          "source": "ABC7 RSS Feed",
+          "url": "https://abc7chicago.com/post/postponed-new-york-city-macys-100th-thanksgiving-day-parade-gets-do-saturday-100-balloons-1000-clowns/20094633/\n      ",
+          "summary": "What's 48 hours? Macy's milestone 100th Thanksgiving Day parade is getting a do-over, long after most of the turkey leftovers have been repurposed into sandwich..."
+        },
+        {
+          "title": "Fire breaks out inside Skokie auto body shop",
+          "source": "WGN",
+          "url": "https://wgntv.com/news/skokie/fire-breaks-out-inside-skokie-auto-body-shop/",
+          "summary": "While no workers, customers, or firefighters were injured, the smell of smoke was still noticeable Friday night, several hours after crews responded to Gerber C..."
+        },
+        {
+          "title": "Isaiah White prevails in close race in Downtown and Near North Side District 6a Chicago School Board",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/11/03/chicago-school-board-district-6a-results",
+          "summary": "District 6a neighborhoods: Near North Side, West Town\nThe candidate supported by a billionaire-backed political group and charter proponents won over two progre..."
+        },
+        {
+          "title": "No ill effects reported from Iowa lead detonation",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/no-ill-effects-from-iowa-lead-detonation-reported/",
+          "summary": "Illinois officials were prepared for any lead fallout that spread across the river...."
+        },
+        {
+          "title": "Small Business Saturday encouraging holiday shoppers to support local retailers in Chicago",
+          "source": "ABC7 RSS Feed",
+          "url": "https://abc7chicago.com/post/small-business-saturday-encouraging-holiday-shoppers-support-local-retailers-chicago-day-black-friday/20094679/\n      ",
+          "summary": "The holiday shopping rush is continuing Saturday with a focus on neighborhood businesses as communities across Chicago mark Small Business Saturday...."
+        },
+        {
+          "title": "Thousands raised to support Marching Illini through Macy's Thanksgiving Day Parade postponement",
+          "source": "WGN",
+          "url": "https://wgntv.com/news/illinois/thousands-raised-to-support-marching-illini-through-macys-thanksgiving-day-parade-postponement/",
+          "summary": "Despite the delay, the show went on, as the marching band captivated audiences in Times Square and on social media Wednesday – holding a pep rally despite their..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+          "source": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives...."
+        },
+        {
+          "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+          "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain...."
+        },
+        {
+          "title": "Spain's election could bring the far-right to power for 1st time in decades",
+          "source": "Home",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+          "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe...."
+        },
+        {
+          "title": "What to know about the weather-delayed 100th Macy's Thanksgiving Day Parade",
+          "source": "ABC News: Top Stories",
+          "url": "https://abcnews.com/GMA/Living/weather-delayed-100th-macys-thanksgiving-day-parade/story?id=138486032",
+          "summary": "The 100th annual Macy's Thanksgiving Day Parade will take place Saturday morning...."
+        },
+        {
+          "title": "New wave of Democratic attorneys general may reshape the justice system",
+          "source": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+          "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S...."
+        },
+        {
+          "title": "Marching bands scramble to cover NYC costs after parade rearranged",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
+          "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck...."
+        },
+        {
+          "title": "Iowa detonation did not increase levels of lead in water, EPA says",
+          "source": "Home",
+          "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/",
+          "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches...."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News: Top Stories",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": [
+        {
+          "title": "What’s happening in the Naperville area this week",
+          "source": "NCTV17",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYVlueUVERE5WSy1hRnBRS0pYdTNweGdhMHVxUGZDY0ZlcW83bzd0eV9PZUMxLVRLeWdyZXBDX2dFRmdRY2l0X25tbXgzTklpUlRoMW91Wl9WTHFfWGdZM015WnlOZ9IBa0FVX3lxTFB0NXNRZUFqLTBaX0J5Vk44U1hXZXNHSG1MTThqNUxDbmliS1BIdC13VTMtdmt0UjhDWFJjbXhWZjVJeGoyUU1xcHppOVpUSUR6ajd5REZJTTZEUFJJMVJEVEZ4TnA2c3JXbzVF?oc=5",
+          "summary": "What’s happening in the Naperville area this week  NCTV17..."
+        },
+        {
+          "title": "Best things to do with kids near Naperville and Aurora this weekend: Nov. 27-29",
+          "source": "Chicago Parent",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEl6R1RrZU1YSk5tUEd1TEs4Tlc5UVZqT2Z4NlRjTWhXcGR5Y1llMl9QekRJY1VFd090b0VnTlA5bW1uUU5lWHZ5NTVDS2pkSnJnRVNudTBrb01IUlpjemdCd1VoZ2UtaGlHWkZFZ1RHRzI4R0M2dDg1aE4xUEVVSzcxc2JMSWFoUFIwZU5BTXZaZ3dTYmFybUpZNWY?oc=5",
+          "summary": "Best things to do with kids near Naperville and Aurora this weekend: Nov. 27-29  Chicago Parent..."
+        },
+        {
+          "title": "Things To Do in Naperville This Weekend: Nov. 6–8",
+          "source": "Positively Naperville",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFh6ZE5WaUdWUDRtSmg2S1o4V2VXdkYydVVJMWF1ZnFueEZQT2tfUjExWTBsTmc2Ym5ZRURWVXlxRHVCcl9ocTZOeUIxcHB3QU41Rl9iY2hCa3JlblRUYkNhRnlxUG00b3gydHQzdUZIRFh4WWF0bVgza0xzRUxHSTg5Mi0xQmUzYld4bDRpNk1pMDBkZ0dVZ0xPYkFTSzRQcEc4Qw?oc=5",
+          "summary": "Things To Do in Naperville This Weekend: Nov. 6–8  Positively Naperville..."
+        },
+        {
+          "title": "20 Things to Do in Naperville With Kids",
+          "source": "Mommy Poppins",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vMjJFNVlyQWlVMDc2WngzQ3dMTThxTXJEUlpReW5WQTBoQkdMN1BDakhMWWktVzhqQW5uUHRwel9GU0J5a29xU2Y2Y0tRRUloNks3VnJPTmk0RlA0ZkRETmRiZlU2QmY3Q3FSU3EzSkJpQXBIQUJKeGdKWTg0NzQ?oc=5",
+          "summary": "20 Things to Do in Naperville With Kids  Mommy Poppins..."
+        }
+      ]
+    },
+    {
       "id": "2026-11-27",
       "dateLabel": "Friday, November 27, 2026",
       "publishedAt": "6:00 AM CT",
@@ -176,5 +333,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-28T02:34:40.026Z"
+  "lastUpdated": "2026-11-28T12:16:35.486Z"
 }
