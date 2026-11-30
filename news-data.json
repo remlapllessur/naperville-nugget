@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-11-30",
+      "dateLabel": "Monday, November 30, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Naperville Central teacher receives national social studies award",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-central-teacher-receives-national-social-studies-award/",
+          "summary": "Naperville Central High School social studies teacher Randall Smith will receive the Award for Global Understanding Given in Honor of\nThe post Naperville Centra..."
+        },
+        {
+          "title": "Naperville firefighters respond to structure fire on W. Franklin Avenue",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/11/29/naperville-firefighters-respond-to-structure-fire-on-w-franklin-avenue/162871",
+          "summary": "Nov. 29, 2026 / A structure fire in the 100 block of W. Franklin Avenue is under investigation with damages estimated at $1 million. No injuries reported. (PN f..."
+        },
+        {
+          "title": "Fire Causes $1M In Damage To Commercial Building In Naperville",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/fire-causes-1m-damage-commercial-building-naperville?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "The fire broke out Sunday afternoon in a commercial building on Franklin Avenue...."
+        },
+        {
+          "title": "Drivers face backups along I-88 after rollover semi crash in western suburbs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/western-suburbs/drivers-face-backups-along-i-88-after-rollover-semi-crash-in-aurora/",
+          "summary": "NAPERVILLE, Ill. — Drivers are facing some backups ahead of rush hour on Thursday morning following a rollover crash involving a semi in the western suburbs. Ac..."
+        },
+        {
+          "title": "Naperville Fire Department shares safety tips for holiday season",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-fire-department-shares-safety-tips-for-holiday-season/",
+          "summary": "Before residents deck the halls for holiday celebrations this year, the Naperville Fire Department is sharing tips to keep the\nThe post Naperville Fire Departme..."
+        },
+        {
+          "title": "Downtown Holiday Glow welcomes Santa on Nov. 27",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/11/27/downtown-holiday-glow-welcomes-santa-at-5pm-today-nov-27/162815",
+          "summary": "Take a trek along the Riverwalk to Jaycees Park where penquins welcome folks to step up for fun photos by day or evening. After dark, Naper Lights shine brightl..."
+        },
+        {
+          "title": "'Suspicious’ Fire At Shuttered Restaurant | Crematory Investigation | 2nd Oldest Bike Store: IL Business News",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/winnetka/suspicious-fire-shuttered-restaurant-crematory-investigation-2nd-oldest-bike-store?utm_source=article-mostrecent&utm_medium=rss&utm_term=business&utm_campaign=recirc&utm_content=aol",
+          "summary": "How America's second-oldest bike shop is prepping for the holidays and the investigation of a shuttered crematorium continues...."
+        },
+        {
+          "title": "DuPage Senior Citizens Council helps older adults thrive in their own homes",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/spotlight/dupage-senior-citizens-council-helps-older-adults-thrive-in-their-own-homes/",
+          "summary": "Established in 1975, the DuPage Senior Citizens Council is a not-for-profit, community-based volunteer-driven organization with an approximate $9-million dollar..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Chicago weighs future of Northerly Island concert venue after Live Nation deal scrutinized",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
+          "summary": "The Chicago Park District is weighing the future of a live entertainment venue on Northerly Island after a recent report raises questions about its decision to ..."
+        },
+        {
+          "title": "‘A chance to get out and stay out’",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/a-chance-to-get-out-and-stay-out/",
+          "summary": "Supporters are advocating for a vote on the bill during the current veto session...."
+        },
+        {
+          "title": "Bald eagle with lead poisoning euthanized at Pennsylvania state park",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/bald-eagle-lead-poisoning-euthanized-codorus-state-park-pennsylvania-raven-ridge-wildlife-center-says/20100178/\n      ",
+          "summary": "A bald eagle with lead poisoning was euthanized after officials said its levels exceeded what the testing machine could register...."
+        },
+        {
+          "title": "Report: Seiya Suzuki signs with the San Diego Padres",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/cubs/report-seiya-suzuki-signs-with-the-san-diego-padres/",
+          "summary": "CHICAGO (WGN) — A cornerstone bat of the 2026 Chicago Cubs is headed to the West Coast. According to The Athletic's Ken Rosenthal, outfielder Seiya Suzuki is in..."
+        },
+        {
+          "title": "Grammy nominee Lil’ Ed Williams is carrying the Chicago blues tradition forward",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/music/2026/11/27/grammy-awards-lil-ed-williams-blues-imperials-slideways-alligator-records",
+          "summary": "When the 2027 Grammy nominations were announced earlier this month, several Chicagoans were on the list. But perhaps most underrated is local blues artist Lil’ ..."
+        },
+        {
+          "title": "No ill effects reported from Iowa lead detonation",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/no-ill-effects-from-iowa-lead-detonation-reported/",
+          "summary": "Illinois officials were prepared for any lead fallout that spread across the river...."
+        },
+        {
+          "title": "American Airlines moves to end lawsuit against Chicago, United Airlines over O'Hare gates",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/american-airlines-moves-end-lawsuit-chicago-united-ohare-airport-gates/20102349/\n      ",
+          "summary": "American Airlines is moving to end its legal battle with the City of Chicago and United Airlines over gate space at O'Hare...."
+        },
+        {
+          "title": "Man killed in police-involved shooting in Lansing after allegedly trying to disarm officer",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/south-suburbs/man-killed-in-police-involved-shooting-in-lansing/",
+          "summary": "An investigation is underway Sunday after a man was shot and killed by police in Lansing...."
+        }
+      ],
+      "national": [
+        {
+          "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+          "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlik..."
+        },
+        {
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time...."
+        },
+        {
+          "title": "Politician's body exhumed, reopening 47-year-old cold case",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/robert-boulin-exhumed-cold-cold-case-reopened-france/",
+          "summary": "On October 30, 1979, the body of Robert Boulin, seen as a potential prime minister by some, was found in a pond west of Paris...."
+        },
+        {
+          "title": "Iran live updates: CENTCOM claims strike on Iranian minelaying drone",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28...."
+        },
+        {
+          "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+          "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go..."
+        },
+        {
+          "title": "Flights delayed across US on one of busiest travel days of the year",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+          "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays...."
+        },
+        {
+          "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+          "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family...."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-11-29",
       "dateLabel": "Sunday, November 29, 2026",
       "publishedAt": "6:00 AM CT",
@@ -482,5 +638,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-29T12:22:06.003Z"
+  "lastUpdated": "2026-11-30T12:10:59.313Z"
 }
