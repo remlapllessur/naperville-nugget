@@ -2,21 +2,21 @@ name: 6AM Naperville Briefing Update
 
 on:
   schedule:
-    # Runs at 11:50 UTC daily (5:50 AM CST / 6:50 AM CDT)
-    - cron: '25 11 * * *'
-  workflow_dispatch: # Allows you to click "Run workflow" manually anytime to test
+    - cron: '10 11 * * *' # 5:10 AM CST / 6:10 AM CDT (Primary)
+    - cron: '35 11 * * *' # 5:35 AM CST / 6:35 AM CDT (Backup if GitHub queue delays first run)
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-briefing:
+  update-briefing:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -29,10 +29,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node update-news.js
 
-      - name: Commit updated briefing
+      - name: Commit and push updated news-data.json
         run: |
-          git config user.name "Naperville Nugget Bot"
-          git config user.email "bot@napervillenugget.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news-data.json
-          git commit -m "Daily 6:00 AM Briefing Update" || exit 0
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Update daily 6AM Naperville briefing"
+            git push
+          else
+            echo "No changes to news-data.json"
+          fi
