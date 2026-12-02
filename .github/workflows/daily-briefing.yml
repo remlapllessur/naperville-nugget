@@ -2,8 +2,8 @@ name: 6AM Naperville Briefing Update
 
 on:
   schedule:
-    - cron: '10 11 * * *' # 5:10 AM CST / 6:10 AM CDT (Primary)
-    - cron: '35 11 * * *' # 5:35 AM CST / 6:35 AM CDT (Backup if GitHub queue delays first run)
+    - cron: '10 10 * * *' # 5:10 AM CST / 6:10 AM CDT (Primary)
+    - cron: '35 10 * * *' # 5:35 AM CST / 6:35 AM CDT (Backup if GitHub queue delays first run)
   workflow_dispatch:
 
 permissions:
