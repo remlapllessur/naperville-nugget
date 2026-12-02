@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-02",
+      "dateLabel": "Wednesday, December 2, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Naperville apartment building fire causes $120k in damages",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-apartment-building-fire-causes-120k-in-damages/",
+          "summary": "A fire at a Naperville apartment building caused an estimated $120,000 in damages on Nov. 30, according to a news\nThe post Naperville apartment building fire ca..."
+        },
+        {
+          "title": "Naperville Crime Stoppers: How to Report Anonymously",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/01/naperville-crime-stoppers/162689",
+          "summary": "Naperville Crime Stoppers has offered anonymous tips and rewards of up to $1,000 since 1982. Learn how the tip line works and how to share information...."
+        },
+        {
+          "title": "Electrical Fire Displaces Residents On Inland Circle In Naperville",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/electrical-fire-displaces-residents-inland-circle-naperville?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "A fire broke out Monday evening in the 700 block of Inland Circle...."
+        },
+        {
+          "title": "Drivers face backups along I-88 after rollover semi crash in western suburbs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/western-suburbs/drivers-face-backups-along-i-88-after-rollover-semi-crash-in-aurora/",
+          "summary": "NAPERVILLE, Ill. — Drivers are facing some backups ahead of rush hour on Thursday morning following a rollover crash involving a semi in the western suburbs. Ac..."
+        },
+        {
+          "title": "North Central College football falls to DePauw in playoff opener",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/community-sports/north-central-college-football-falls-to-depauw-in-playoff-opener/",
+          "summary": "For the first time since the 2018 season, North Central College football will not be playing in the Division III\nThe post North Central College football falls t..."
+        },
+        {
+          "title": "Naperville Firefighters Responds to Structure Fire in 700 Block of Inland Circle",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/01/naperville-firefighters-responds-to-structure-fire-in-700-block-of-inland-circle/163425",
+          "summary": "Around 5:26PM on Monday, November 30, 2026, the Naperville Emergency Communications Center (ECC) received an alarm board activation at a multi-family apartment ..."
+        },
+        {
+          "title": "Barbershop Chorus Returns For Christmas Concert In Wheaton",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/wheaton/barbershop-chorus-returns-christmas-concert-wheaton?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "The 50-person Northern Illinois Harmony Alliance chorus will perform two shows with traditional holiday tunes, carols and spiritual songs...."
+        },
+        {
+          "title": "Make mental healthcare a breeze with Tailwinds Psychology",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/business-profiles/make-mental-healthcare-a-breeze-with-tailwinds-psychology/",
+          "summary": "Tailwinds Psychology is a mental health practice that emphasizes efficiency and ease with no waitlists for testing, therapy, and psychiatry.\nThe post Make menta..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Chicago students get rare opportunity to learn Swahili at 2 elementary schools",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/02/chicago-students-get-rare-opportunity-to-learn-swahili-at-two-elementary-schools",
+          "summary": "Anayah Easter-Dunbar loves starting each morning in the gym of her small South Side school where students gather to sing and repeat the affirmation: “I am a bea..."
+        },
+        {
+          "title": "Former state employees identified conflict of interest with Rep. Carol Ammons",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/former-state-employees-identified-conflict-of-interest-with-rep-carol-ammons/",
+          "summary": "House investigating committee just beginning review of Ammons' actions...."
+        },
+        {
+          "title": "Transportation Secretary Duffy to testify on ground stop and $50B funding request",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/transportation-secretary-duffy-testify-ground-stop-50b-funding-request/20109974/\n      ",
+          "summary": "His testimony follows FAA Administrator Bedford's explanation of the cause...."
+        },
+        {
+          "title": "Final fall veto session begins for the Illinois General Assembly, can lawmakers pass a Bears stadium bill?",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/politics-3/final-fall-veto-session-begins-for-the-illinois-general-assembly-can-lawmakers-pass-a-bears-stadium-bill/",
+          "summary": "Lawmakers in the Illinois General Assembly entered their final three-day fall veto session on Tuesday to finalize legislation aimed at keeping the Chicago Bears..."
+        },
+        {
+          "title": "13 holiday shows to see in Chicago for kids and adults",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/things-to-do/2026/12/02/holiday-christmas-theater-performances-family-kids-adults-chicago-christmas-carol",
+          "summary": "With jingle bell season fast approaching, it’s time to plan your holiday show schedule. We assume you already know about “A Christmas Carol” at the Goodman, but..."
+        },
+        {
+          "title": "Woman who died six weeks ago in deadly Cahokia Heights massage parlor fire yet to be identified",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/woman-who-died-six-weeks-ago-in-deadly-cahokia-heights-massage-parlor-fire-yet-to-be-identified/",
+          "summary": "Hanks was charged with arson counts in connection to fires at two massage parlors in Cahokia Heights, including one that killed a woman...."
+        },
+        {
+          "title": "Missing women whose remains were found in a rural Michigan garage were homicide victims, police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/missing-women-remains-were-found-rural-michigan-garage-homicide-victims-police-say/20109927/\n      ",
+          "summary": "Michigan State Police say four women whose remains were found in a garbage bag in a rural garage are all homicide victims...."
+        },
+        {
+          "title": "Supreme Court to weigh constitutionality of Illinois assault weapons ban",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/politics-3/supreme-court-to-weigh-constitutionality-of-illinois-assault-weapons-ban/",
+          "summary": "In a case that could have wide-ranging implications, Illinois' assault weapons ban is heading to the U.S. Supreme Court...."
+        }
+      ],
+      "national": [
+        {
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after d..."
+        },
+        {
+          "title": "Warren Buffett: Not your average billionaire",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+          "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet...."
+        },
+        {
+          "title": "The Maternal Health Crisis: Why Women Are Still Dying in America",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/120226-the-maternal-health-crisis-why-women-are-still-dying-in-america-healthful/",
+          "summary": "Over 80% of maternal deaths are preventable, so why are women still dying during pregnancy and in the first year postpartum? On this week's Healthful, Norah O'D..."
+        },
+        {
+          "title": "Families of kids killed in massacres implore Supreme Court to uphold gun bans",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899",
+          "summary": "In a major test of the Second Amendment, the Supreme Court is deciding whether states can ban assault-style weapons like the AR-15...."
+        },
+        {
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijin..."
+        },
+        {
+          "title": "Watch: How Buffett became billionaire through investing",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+          "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing...."
+        },
+        {
+          "title": "Supreme Court weighs the \"most dangerous six-pack in history\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/",
+          "summary": "The case could recalibrate a national standard for what constitutes an excessive fine or property forfeiture...."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-01",
       "dateLabel": "Tuesday, December 1, 2026",
       "publishedAt": "6:00 AM CT",
@@ -794,5 +950,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-01T13:32:17.613Z"
+  "lastUpdated": "2026-12-02T12:15:44.281Z"
 }
