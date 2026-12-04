@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-04",
+      "dateLabel": "Friday, December 4, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Fourth suspect arrested in Bloomington mass shooting that killed North Central freshman",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/fourth-suspect-arrested-in-bloomington-mass-shooting-that-killed-north-central-freshman/",
+          "summary": "Bloomington police say a fourth suspect has been arrested in connection with the November 1, 2026, mass shooting that took\nThe post Fourth suspect arrested in B..."
+        },
+        {
+          "title": "Free Holiday Family Photos at McDowell Point’s Open House This Saturday",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/03/free-holiday-family-photos-at-mcdowell-points-open-house-this-saturday/163478",
+          "summary": "If the holiday card photo is still on your to-do list, McDowell Point may have you covered. The 55+ active adult community on Naperville’s north side is hosting..."
+        },
+        {
+          "title": "Highly Mutated COVID Variant Gains Ground: What To Know In IL",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/tinleypark/highly-mutated-covid-variant-gains-ground-what-know-il?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "Acute respiratory illnesses are increasing in Illinois, and health officials are warning of a new COVID-19 variant that's circulating...."
+        },
+        {
+          "title": "Drivers face backups along I-88 after rollover semi crash in western suburbs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/western-suburbs/drivers-face-backups-along-i-88-after-rollover-semi-crash-in-aurora/",
+          "summary": "NAPERVILLE, Ill. — Drivers are facing some backups ahead of rush hour on Thursday morning following a rollover crash involving a semi in the western suburbs. Ac..."
+        },
+        {
+          "title": "Fox Valley Mall The Children’s Place expected to close, part of national bankruptcy",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/fox-valley-mall-the-childrens-place-expected-to-close-part-of-national-bankruptcy/",
+          "summary": "The Fox Valley Mall location for The Children’s Place, a national children’s clothing chain, is expected to close according to\nThe post Fox Valley Mall The Chil..."
+        },
+        {
+          "title": "Things To Do in Naperville This Weekend: Dec. 4–6",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/03/things-to-do-in-naperville-this-weekend-dec-4-6/163476",
+          "summary": "Discover the best things to do in Naperville, Illinois, this weekend, as the holiday season settles in for good. Bundle up and sing along at TubaChristmas downt..."
+        },
+        {
+          "title": "Bears Stadium Bill Clears Legislature; Pritzker Touts Taxpayer Protections",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/arlingtonheights/illinois-senate-passes-bears-stadium-bill-sending-it-house?utm_source=article-mostrecent&utm_medium=rss&utm_term=politics%20%26%20government&utm_campaign=recirc&utm_content=aol",
+          "summary": "Gov. JB Pritzker praised the stadium framework as suburban officials sought protections for schools and local roads...."
+        },
+        {
+          "title": "Off Script with Hannah Lonergan",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/nctv17-blog/off-script-with-hannah-lonergan/",
+          "summary": "Hannah Lonergan is no stranger to journalism. She was part of her high school’s broadcast journalism program in Elmhurst and\nThe post Off Script with Hannah Lon..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "The Rundown: Illinois lawmakers debate school funding bill",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/03/the-rundown-illinois-lawmakers-debate-school-funding-bill",
+          "summary": "Good afternoon! It’s Thursday, and this is what my cats likely think humans need this holiday season. Here’s what you need to know today.\n1. Some Illinois lawma..."
+        },
+        {
+          "title": "Illinois has passed a stadium authority bill. Now, it’s up to the Bears",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinois-has-passed-a-stadium-authority-bill-now-its-up-to-the-bears/",
+          "summary": "Publicly owned stadium, special bond district would give team tax incentives without direct state funding..."
+        },
+        {
+          "title": "Canadian tourist injured in crocodile attack on Mexico beach",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/canadian-tourist-injured-crocodile-attack-mexico-beach/20116997/\n      ",
+          "summary": "The \"isolated\" incident occurred Tuesday afternoon near a resort in Cozumel, according to the island's civil protection department...."
+        },
+        {
+          "title": "Bears stadium bill passes Illinois House and Senate, heads to Gov. JB Pritzker's desk for signature",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/bears-stadium-bill-passes-illinois-senate-now-heads-to-house/",
+          "summary": "SPRINGFIELD, Ill. (WGN) — The Illinois Senate and House have approved a bill aimed at keeping the Chicago Bears from moving across state lines. Calling the plan..."
+        },
+        {
+          "title": "What to know about Illinois bill that could help more survivors of campus sexual assault graduate",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/03/what-to-know-about-illinois-legislation-that-could-help-more-survivors-of-campus-sexual-assault-graduate",
+          "summary": "Illinois lawmakers passed a bill Wednesday that strengthens support for survivors of campus sexual assault and could help more of them make it to graduation.\nTh..."
+        },
+        {
+          "title": "Saline County Sheriff’s Office suspends use of Flock system after deputy charged with alleged misuse",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/saline-county-sheriffs-office-suspends-use-of-flock-system-after-deputy-charged-with-alleged-misuse/",
+          "summary": "The Saline Count Sheriff's Office has suspended the use of the cameras...."
+        },
+        {
+          "title": "Chicago police issue alert of groper riding e-scooter in NW Side park",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-police-issue-alert-groper-riding-scooter-shabbona-park-nw-side/20117027/\n      ",
+          "summary": "Chicago police have released a warning this morning from about a man targeting women around Shabbona Park...."
+        },
+        {
+          "title": "Gompers Park fire reignites long-standing battle over Chicago homeless encampments",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/gompers-park-fire-reignites-long-standing-battle-over-chicago-homeless-encampments/",
+          "summary": "A fire at a homeless encampment in Chicago's Gompers Park has reignited a long-standing conflict between local residents and the Chicago Park District over publ..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+          "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen ani..."
+        },
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns...."
+        },
+        {
+          "title": "John Bolton, Trump aide-turned-critic, faces sentencing today",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+          "summary": "John Bolton, a former Trump national security adviser, will be sentenced Friday after pleading guilty to retaining classified information. Prosecutors are askin..."
+        },
+        {
+          "title": "Trump says he could 'very easily' change his mind on Jensen Huang",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085",
+          "summary": "President Donald Trump said Thursday he could \"very easily change [his] mind\" about standing by Nvidia CEO Jensen Huang...."
+        },
+        {
+          "title": "What has an AI company done now?! The quiz has the answer",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+          "summary": "Plus: deaths, airports, baseball and more!..."
+        },
+        {
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company...."
+        },
+        {
+          "title": "Would filling space with orbital data centers ruin the night sky?",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
+          "summary": "\"Data centers in space would be visible from everybody's backyard,\" one expert said of plans to vastly increase the number of low-orbit satellites...."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-03",
       "dateLabel": "Thursday, December 3, 2026",
       "publishedAt": "6:00 AM CT",
@@ -1105,5 +1261,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-03T12:54:15.869Z"
+  "lastUpdated": "2026-12-04T11:05:01.169Z"
 }
