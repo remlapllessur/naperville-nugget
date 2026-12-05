@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-05",
+      "dateLabel": "Saturday, December 5, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Benet Academy wrestling returns after nearly 60 years",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/benet-academy-wrestling-returns-after-nearly-60-years/",
+          "summary": "This winter, Benet Academy rolls out the mats as wrestling returns to the school after a nearly 60-year absence. The\nThe post Benet Academy wrestling returns af..."
+        },
+        {
+          "title": "What Naperville Saints Football Say About This Community",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/04/what-naperville-saints-football-say-about-this-community/162949",
+          "summary": "Outgoing Naperville Saints president Mike Lemons on how 800+ kids, volunteer coaches and sponsors keep youth tackle and flag football alive in Naperville...."
+        },
+        {
+          "title": "Thanksgiving Day Stabbing Outside Aurora Bar Lands Man In Jail Ahead Of Attempted Murder Trial: Mosser",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/aurora/thanksgiving-day-stabbing-outside-aurora-bar-lands-man-jail-ahead-attempted-murder?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "The Aurora man stabbed the victim 13 times outside a bar on Aurora's North Side, then fled the scene, prosecutors said...."
+        },
+        {
+          "title": "Drivers face backups along I-88 after rollover semi crash in western suburbs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/western-suburbs/drivers-face-backups-along-i-88-after-rollover-semi-crash-in-aurora/",
+          "summary": "NAPERVILLE, Ill. — Drivers are facing some backups ahead of rush hour on Thursday morning following a rollover crash involving a semi in the western suburbs. Ac..."
+        },
+        {
+          "title": "Metea Valley girls bowling tops Neuqua Valley to begin the DVC season",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/metea-valley-girls-bowling-tops-neuqua-valley-to-begin-the-dvc-season/",
+          "summary": "The girls’ bowling season is off and rolling along with the DVC slate, where Neuqua Valley hosts Metea Valley at\nThe post Metea Valley girls bowling tops Neuqua..."
+        },
+        {
+          "title": "Naperville Woman’s Club News: Santa’s Elves Are Busy in Naperville",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/04/naperville-womans-club-answers-letters-to-santa/162943",
+          "summary": "For a third year, Naperville Woman’s Club members answer more than 800 letters left in Santa’s mailbox at Main and Jefferson in downtown Naperville...."
+        },
+        {
+          "title": "'No Decisions Have Been Made': Arlington Heights Outlines Bears Stadium Next Steps",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/arlingtonheights/no-decisions-have-been-made-arlington-heights-outlines-bears-stadium-next?utm_source=article-mostrecent&utm_medium=rss&utm_term=politics%20%26%20government&utm_campaign=recirc&utm_content=aol",
+          "summary": "Mayor Jim Tinaglia promised public hearings and neighborhood meetings if the Bears pursue an Arlington Park stadium...."
+        },
+        {
+          "title": "Naperville Central girls bowling rolls over the Huskies",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-central-girls-bowling-rolls-over-the-huskies/",
+          "summary": "Bowling balls are out at Fox Bowl in Wheaton as Naperville Central and North collide for the girls’ bowling edition\nThe post Naperville Central girls bowling ro..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "CPS lays off 105 teachers, 26 APs as legislative session ends without more state funds for education",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
+          "summary": "Chicago Public Schools on Friday notified 283 staff, including 105 teachers and 26 assistant principals, that they would be laid off and their last day will be ..."
+        },
+        {
+          "title": "DeSoto man gets life in prison for child’s murder while mother rebuilds hers after brutal attack",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/desoto-man-gets-life-in-prison-for-childs-murder-while-mother-rebuilds-hers-after-brutal-attack/",
+          "summary": "Prosecutors said the man beat the 8-year-old boy and his mother with a softball bat a collective 117 times...."
+        },
+        {
+          "title": "Brooklyn chef Jacky Jie Cai Liang dies after vicious NYC subway platform attack, DA's office says",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/chef-assaulted-new-york-city-subway-platform-declared-dead-brooklyn-da/20118790/\n      ",
+          "summary": "The Chinese immigrant chef who was viciously assaulted on a Brooklyn subway platform last week was declared dead Friday, the Brooklyn District Attorney's office..."
+        },
+        {
+          "title": "'Wonderful things happened': Arlington Heights mayor reacts to Bears stadium bill",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/northwest-suburbs/wonderful-things-happened-arlington-heights-mayor-reacts-to-bears-stadium-bill/",
+          "summary": "ARLINGTON HEIGHTS, Ill. — The mayor of Arlington Heights, Jim Tinaglia, said the village is \"1,000 percent\" ready if the Bears choose to build there following t..."
+        },
+        {
+          "title": "The Rundown: A debate over dogs in restaurants",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/04/the-rundown-a-debate-over-dogs-in-restaurants",
+          "summary": "Good afternoon, and happy Friday! The season’s temperatures remain so mild, I’m struggling to wear most of my winter clothes. Here’s what you need to know today..."
+        },
+        {
+          "title": "Home for Good Act, which would assist those leaving prison, stalls in veto session",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/home-for-good-act-which-would-assist-those-leaving-prison-stalls-in-veto-session/",
+          "summary": "Bill that would provide housing, case management and reentry navigation may return in January...."
+        },
+        {
+          "title": "Trump says he's naming Mike Waltz as new White House press secretary",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7.com/post/president-donald-trump-says-hes-naming-ambassador-mike-waltz-new-white-house-press-secretary/20120264/\n      ",
+          "summary": "President Donald Trump announced he's naming U.N. Ambassador Mike Waltz as the new White House press secretary, just hours after teasing that Waltz might assume..."
+        },
+        {
+          "title": "Chicago Public Schools announces nearly 300 layoffs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/chicago-public-schools-announces-nearly-300-layoffs/",
+          "summary": "CHICAGO — Chicago Public Schools announced that they have laid off nearly 300 employees. The district announced that 283 full-time positions are being eliminate..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two doz..."
+        },
+        {
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony...."
+        },
+        {
+          "title": "26 people killed in tunnel road fire in China, state media reports",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+          "summary": "The incident, in which 26 people died, was the deadliest recorded road tunnel fire since 1999...."
+        },
+        {
+          "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086",
+          "summary": "The closed-door interview came two days before his public testimony...."
+        },
+        {
+          "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+          "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones...."
+        },
+        {
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat...."
+        },
+        {
+          "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+          "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sen..."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-04",
       "dateLabel": "Friday, December 4, 2026",
       "publishedAt": "6:00 AM CT",
@@ -1261,5 +1417,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-04T11:33:47.734Z"
+  "lastUpdated": "2026-12-05T10:59:55.702Z"
 }
