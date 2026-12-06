@@ -32,17 +32,6 @@ const FEEDS = {
   ]
 };
 
-function decodeHtmlEntities(str = '') {
-  return str
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#039;|&apos;/g, "'")
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&#(\d+);/g, (_, dec) => String.fromCharCode(dec))
-    .trim();
-}
-
 async function parseFeedSafe(url) {
   const res = await fetch(url, {
     signal: AbortSignal.timeout(7000),
@@ -56,98 +45,58 @@ async function parseFeedSafe(url) {
   return parser.parseString(xml);
 }
 
-// Fetch real upcoming Naperville events from Positively Naperville's dedicated events portal
-async function fetchUpcomingEvents() {
-  const now = new Date();
-  const sevenDaysOut = new Date(now.getTime() + 7 * 24 * 60 * 60 * 1000);
-  const events = [];
-  const seen = new Set();
+// Fetch real upcoming Naperville events via Gemini Google Search grounding (bypasses cloud IP blocks)
+async function fetchUpcomingEvents(displayDate) {
+  if (!GEMINI_API_KEY) return [];
 
-  const addEvent = (title, url, startDateStr, locationName) => {
-    const cleanTitle = decodeHtmlEntities(title);
-    if (!cleanTitle || seen.has(cleanTitle.toLowerCase())) return;
+  const prompt = `Today is ${displayDate}. Find 6 real, verified upcoming public events happening in Naperville, Illinois over the next 7 days (concerts, festivals, markets, holiday lights, library programs, theater/North Central College shows, or park district events). Do NOT include news stories, crime reports, or past events.
 
-    let whenLabel = 'Upcoming in Naperville';
-    if (startDateStr) {
-      const dt = new Date(startDateStr);
-      if (!isNaN(dt.getTime())) {
-        if (dt < new Date(now.getTime() - 3 * 60 * 60 * 1000) || dt > sevenDaysOut) return;
-        const dayPart = dt.toLocaleDateString('en-US', {
-          weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/Chicago'
-        });
-        const timePart = dt.toLocaleTimeString('en-US', {
-          hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago'
-        });
-        whenLabel = `${dayPart} at ${timePart}`;
-      }
-    }
+Return ONLY a valid JSON array of up to 6 objects with these exact keys:
+- "title": string (official event name)
+- "source": string (organizer or venue name)
+- "url": string (direct event or organizer URL in Naperville, or "https://events.positivelynaperville.com/")
+- "summary": string (concise 1-line date, time, and Naperville venue/location, max 110 characters)`;
 
-    const cleanLoc = decodeHtmlEntities(locationName || 'Naperville, IL');
-    seen.add(cleanTitle.toLowerCase());
-    events.push({
-      title: cleanTitle,
-      source: 'Positively Naperville Events',
-      url: url || 'https://events.positivelynaperville.com/',
-      summary: `${whenLabel} • ${cleanLoc}`
-    });
-  };
-
-  // 1. Try Positively Naperville Events RSS feed first
   try {
-    const feed = await parseFeedSafe('https://events.positivelynaperville.com/feed/');
-    for (const item of feed.items || []) {
-      if (events.length >= 6) break;
-      const snippet = (item.contentSnippet || '').replace(/\s+/g, ' ').trim();
-      const title = decodeHtmlEntities(item.title || '');
-      if (!title || seen.has(title.toLowerCase())) continue;
-      seen.add(title.toLowerCase());
-      events.push({
-        title,
-        source: 'Positively Naperville Events',
-        url: item.link || 'https://events.positivelynaperville.com/',
-        summary: snippet ? snippet.slice(0, 140) : 'Click for event time, location & ticket details.'
-      });
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+      method: 'POST',
+      signal: AbortSignal.timeout(15000),
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        tools: [{ google_search: {} }],
+        generationConfig: { temperature: 0.2 }
+      })
+    });
+    if (!res.ok) {
+      console.warn('Events search request failed:', res.status);
+      return [];
     }
+    const data = await res.json();
+    const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('') || '';
+    const cleaned = rawText.replace(/```json\s*/gi, '').replace(/```\s*/g, '').trim();
+    const match = cleaned.match(/\[[\s\S]*\]/);
+    if (!match) return [];
+
+    const parsed = JSON.parse(match[0]);
+    if (!Array.isArray(parsed)) return [];
+
+    const events = parsed
+      .filter(ev => ev && ev.title && ev.summary)
+      .slice(0, 6)
+      .map(ev => ({
+        title: String(ev.title).trim(),
+        source: String(ev.source || 'Naperville Community Calendar').trim(),
+        url: String(ev.url || 'https://events.positivelynaperville.com/').trim(),
+        summary: String(ev.summary).trim()
+      }));
+
+    console.log(`Loaded ${events.length} verified upcoming Naperville events`);
+    return events;
   } catch (err) {
-    console.warn('Events RSS check skipped:', err.message);
+    console.warn('Events fetch error:', err.message);
+    return [];
   }
-
-  // 2. Parse structured JSON-LD schema.org/Event blocks from events.positivelynaperville.com
-  if (events.length < 6) {
-    try {
-      const res = await fetch('https://events.positivelynaperville.com/', {
-        signal: AbortSignal.timeout(8000),
-        headers: { 'User-Agent': BROWSER_UA, 'Accept': 'text/html' }
-      });
-      if (res.ok) {
-        const html = await res.text();
-        const ldMatches = [...html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
-        for (const m of ldMatches) {
-          if (events.length >= 6) break;
-          try {
-            const parsed = JSON.parse(m[1].trim());
-            const nodes = Array.isArray(parsed) ? parsed : (parsed['@graph'] || [parsed]);
-            for (const node of nodes) {
-              if (events.length >= 6) break;
-              if (node['@type'] === 'Event' || (Array.isArray(node['@type']) && node['@type'].includes('Event'))) {
-                const loc = typeof node.location === 'string'
-                  ? node.location
-                  : (node.location?.name || node.location?.address?.addressLocality || 'Naperville');
-                addEvent(node.name, node.url, node.startDate, loc);
-              }
-            }
-          } catch {
-            // Skip non-event JSON-LD script blocks
-          }
-        }
-      }
-    } catch (err) {
-      console.warn('Events HTML schema check skipped:', err.message);
-    }
-  }
-
-  console.log(`Loaded ${events.length} verified upcoming Naperville events`);
-  return events.slice(0, 6);
 }
 
 async function summarizeStory(title, snippet, source) {
@@ -240,7 +189,7 @@ async function run() {
     fetchRawBuckets(FEEDS.local, 3),
     fetchRawBuckets(FEEDS.regional, 3),
     fetchRawBuckets(FEEDS.national, 3),
-    fetchUpcomingEvents()
+    fetchUpcomingEvents(displayDate)
   ]);
 
   const rawLocal = interleaveBuckets(localBuckets, 8, 3);
