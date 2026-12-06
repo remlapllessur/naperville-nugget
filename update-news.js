@@ -31,11 +31,14 @@ const FEEDS = {
     { url: 'https://feeds.abcnews.com/abcnews/topstories', name: 'ABC News' }
   ],
   events: [
+    { url: 'https://www.naperville-lib.org/feed/', name: 'Naperville Public Library' },
     { url: 'https://www.positivelynaperville.com/category/events/feed/', name: 'Positively Naperville' },
     { url: 'https://www.nctv17.org/c/talk-events/feed/', name: 'NCTV17' },
-    { url: 'https://patch.com/feeds/aol/illinois/naperville/calendar', name: 'Naperville Patch' }
+    { url: 'https://downtownnaperville.com/feed/', name: 'Downtown Naperville' }
   ]
 };
+
+const EVENT_KEYWORDS = /\b(event|festival|concert|parade|market|holiday|lights|walk|run|5k|workshop|exhibit|performance|show|gala|open house|celebration|storytime|program|tour|fair|fundraiser)\b/i;
 
 async function parseFeedSafe(url) {
   const res = await fetch(url, {
@@ -56,7 +59,7 @@ async function summarizeStory(title, snippet, source, isEvent = false) {
   if (!GEMINI_API_KEY) return fallback;
 
   const prompt = isEvent
-    ? `Write a concise 1-sentence event preview (max 25 words) including date/location if mentioned. Do not copy phrasing verbatim.\nEvent: ${title}\nDetails: ${cleanSnippet.slice(0, 350)}`
+    ? `Write a concise 1-sentence event preview (max 25 words) including date, time, or Naperville location if mentioned. Do not copy phrasing verbatim.\nEvent: ${title}\nDetails: ${cleanSnippet.slice(0, 350)}`
     : `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.\nSource: ${source}\nHeadline: ${title}\nSnippet: ${cleanSnippet.slice(0, 400)}`;
 
   try {
@@ -77,14 +80,12 @@ async function summarizeStory(title, snippet, source, isEvent = false) {
   }
 }
 
-async function fetchCategory(feedList, limit = 8, isEvent = false) {
-  const MAX_PER_SOURCE = 3; // Prevents any single outlet from dominating a category
-
-  const buckets = await Promise.all(feedList.map(async (entry) => {
+async function fetchRawBuckets(feedList, maxPerSource = 3) {
+  return Promise.all(feedList.map(async (entry) => {
     try {
       const feed = await parseFeedSafe(entry.url);
       console.log(`Loaded ${feed.items?.length || 0} items from ${entry.name}`);
-      return (feed.items || []).slice(0, MAX_PER_SOURCE).map(item => ({
+      return (feed.items || []).slice(0, maxPerSource).map(item => ({
         title: item.title?.trim() || '',
         source: entry.name,
         url: item.link,
@@ -95,22 +96,27 @@ async function fetchCategory(feedList, limit = 8, isEvent = false) {
       return [];
     }
   }));
+}
 
-  const rawPicks = [];
-  const seenTitles = new Set();
+function interleaveBuckets(buckets, limit, maxRounds = 3, excludeTitles = new Set()) {
+  const picks = [];
+  const seen = new Set(excludeTitles);
 
-  for (let round = 0; round < MAX_PER_SOURCE && rawPicks.length < limit; round++) {
+  for (let round = 0; round < maxRounds && picks.length < limit; round++) {
     for (const bucket of buckets) {
       const item = bucket[round];
       if (!item || !item.title) continue;
       const key = item.title.toLowerCase().slice(0, 55);
-      if (seenTitles.has(key)) continue;
-      seenTitles.add(key);
-      rawPicks.push(item);
-      if (rawPicks.length >= limit) break;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      picks.push(item);
+      if (picks.length >= limit) break;
     }
   }
+  return picks;
+}
 
+async function summarizeList(rawPicks, isEvent = false) {
   const results = [];
   for (let i = 0; i < rawPicks.length; i += 4) {
     const batch = rawPicks.slice(i, i + 4);
@@ -135,11 +141,41 @@ async function run() {
 
   console.log(`Building edition for ${displayDate} (${chicagoDate})...`);
 
+  const [localBuckets, regionalBuckets, nationalBuckets, eventBuckets] = await Promise.all([
+    fetchRawBuckets(FEEDS.local, 5),
+    fetchRawBuckets(FEEDS.regional, 3),
+    fetchRawBuckets(FEEDS.national, 3),
+    fetchRawBuckets(FEEDS.events, 3)
+  ]);
+
+  const rawLocal = interleaveBuckets(localBuckets, 8, 3);
+  const usedLocalKeys = new Set(rawLocal.map(i => i.title.toLowerCase().slice(0, 55)));
+
+  // Pull dedicated events first; if fewer than 4, backfill with event-related local items
+  const rawEvents = interleaveBuckets(eventBuckets, 6, 3, usedLocalKeys);
+  if (rawEvents.length < 4) {
+    const seenEventKeys = new Set([...usedLocalKeys, ...rawEvents.map(i => i.title.toLowerCase().slice(0, 55))]);
+    for (const bucket of localBuckets) {
+      for (const item of bucket) {
+        if (rawEvents.length >= 6) break;
+        const key = item.title.toLowerCase().slice(0, 55);
+        if (seenEventKeys.has(key)) continue;
+        if (EVENT_KEYWORDS.test(`${item.title} ${item.snippet}`)) {
+          seenEventKeys.add(key);
+          rawEvents.push(item);
+        }
+      }
+    }
+  }
+
+  const rawRegional = interleaveBuckets(regionalBuckets, 8, 3);
+  const rawNational = interleaveBuckets(nationalBuckets, 8, 3);
+
   const [local, regional, national, events] = await Promise.all([
-    fetchCategory(FEEDS.local, 8, false),
-    fetchCategory(FEEDS.regional, 8, false),
-    fetchCategory(FEEDS.national, 8, false),
-    fetchCategory(FEEDS.events, 6, true)
+    summarizeList(rawLocal, false),
+    summarizeList(rawRegional, false),
+    summarizeList(rawNational, false),
+    summarizeList(rawEvents, true)
   ]);
 
   let db = { editions: [] };
@@ -162,7 +198,7 @@ async function run() {
   db.lastUpdated = now.toISOString();
 
   fs.writeFileSync('news-data.json', JSON.stringify(db, null, 2));
-  console.log('Successfully updated news-data.json');
+  console.log(`Successfully updated news-data.json (local: ${local.length}, events: ${events.length})`);
   process.exit(0);
 }
 
