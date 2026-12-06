@@ -29,14 +29,19 @@ const FEEDS = {
     { url: 'https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml', name: 'BBC News' },
     { url: 'https://www.cbsnews.com/latest/rss/main', name: 'CBS News' },
     { url: 'https://feeds.abcnews.com/abcnews/topstories', name: 'ABC News' }
-  ],
-  events: [
-    { url: 'https://www.positivelynaperville.com/category/events/feed/', name: 'Positively Naperville' },
-    { url: 'https://www.nctv17.org/c/talk-events/feed/', name: 'NCTV17' },
-    { url: 'https://www.napervilleparks.org/rss', name: 'Naperville Park District' },
-    { url: 'https://www.naperville-lib.org/events/feed/', name: 'Naperville Public Library' }
   ]
 };
+
+function decodeHtmlEntities(str = '') {
+  return str
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#039;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&#(\d+);/g, (_, dec) => String.fromCharCode(dec))
+    .trim();
+}
 
 async function parseFeedSafe(url) {
   const res = await fetch(url, {
@@ -51,14 +56,106 @@ async function parseFeedSafe(url) {
   return parser.parseString(xml);
 }
 
-async function summarizeStory(title, snippet, source, isEvent = false) {
+// Fetch real upcoming Naperville events from Positively Naperville's dedicated events portal
+async function fetchUpcomingEvents() {
+  const now = new Date();
+  const sevenDaysOut = new Date(now.getTime() + 7 * 24 * 60 * 60 * 1000);
+  const events = [];
+  const seen = new Set();
+
+  const addEvent = (title, url, startDateStr, locationName) => {
+    const cleanTitle = decodeHtmlEntities(title);
+    if (!cleanTitle || seen.has(cleanTitle.toLowerCase())) return;
+
+    let whenLabel = 'Upcoming in Naperville';
+    if (startDateStr) {
+      const dt = new Date(startDateStr);
+      if (!isNaN(dt.getTime())) {
+        if (dt < new Date(now.getTime() - 3 * 60 * 60 * 1000) || dt > sevenDaysOut) return;
+        const dayPart = dt.toLocaleDateString('en-US', {
+          weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/Chicago'
+        });
+        const timePart = dt.toLocaleTimeString('en-US', {
+          hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago'
+        });
+        whenLabel = `${dayPart} at ${timePart}`;
+      }
+    }
+
+    const cleanLoc = decodeHtmlEntities(locationName || 'Naperville, IL');
+    seen.add(cleanTitle.toLowerCase());
+    events.push({
+      title: cleanTitle,
+      source: 'Positively Naperville Events',
+      url: url || 'https://events.positivelynaperville.com/',
+      summary: `${whenLabel} • ${cleanLoc}`
+    });
+  };
+
+  // 1. Try Positively Naperville Events RSS feed first
+  try {
+    const feed = await parseFeedSafe('https://events.positivelynaperville.com/feed/');
+    for (const item of feed.items || []) {
+      if (events.length >= 6) break;
+      const snippet = (item.contentSnippet || '').replace(/\s+/g, ' ').trim();
+      const title = decodeHtmlEntities(item.title || '');
+      if (!title || seen.has(title.toLowerCase())) continue;
+      seen.add(title.toLowerCase());
+      events.push({
+        title,
+        source: 'Positively Naperville Events',
+        url: item.link || 'https://events.positivelynaperville.com/',
+        summary: snippet ? snippet.slice(0, 140) : 'Click for event time, location & ticket details.'
+      });
+    }
+  } catch (err) {
+    console.warn('Events RSS check skipped:', err.message);
+  }
+
+  // 2. Parse structured JSON-LD schema.org/Event blocks from events.positivelynaperville.com
+  if (events.length < 6) {
+    try {
+      const res = await fetch('https://events.positivelynaperville.com/', {
+        signal: AbortSignal.timeout(8000),
+        headers: { 'User-Agent': BROWSER_UA, 'Accept': 'text/html' }
+      });
+      if (res.ok) {
+        const html = await res.text();
+        const ldMatches = [...html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+        for (const m of ldMatches) {
+          if (events.length >= 6) break;
+          try {
+            const parsed = JSON.parse(m[1].trim());
+            const nodes = Array.isArray(parsed) ? parsed : (parsed['@graph'] || [parsed]);
+            for (const node of nodes) {
+              if (events.length >= 6) break;
+              if (node['@type'] === 'Event' || (Array.isArray(node['@type']) && node['@type'].includes('Event'))) {
+                const loc = typeof node.location === 'string'
+                  ? node.location
+                  : (node.location?.name || node.location?.address?.addressLocality || 'Naperville');
+                addEvent(node.name, node.url, node.startDate, loc);
+              }
+            }
+          } catch {
+            // Skip non-event JSON-LD script blocks
+          }
+        }
+      }
+    } catch (err) {
+      console.warn('Events HTML schema check skipped:', err.message);
+    }
+  }
+
+  console.log(`Loaded ${events.length} verified upcoming Naperville events`);
+  return events.slice(0, 6);
+}
+
+async function summarizeStory(title, snippet, source) {
   const cleanSnippet = (snippet || '').replace(/<[^>]*>/g, '').trim();
   const fallback = cleanSnippet ? cleanSnippet.slice(0, 160) + '...' : 'Click headline for details.';
   if (!GEMINI_API_KEY) return fallback;
 
-  const prompt = isEvent
-    ? `Determine if this item is an actual upcoming public event, activity, concert, market, class, or community gathering (not a news article, crime report, policy story, or past recap). If it is NOT a real upcoming event, reply with exactly SKIP. Otherwise, write a concise 1-sentence event preview (max 25 words) with date, time, or Naperville venue if available.\nTitle: ${title}\nDetails: ${cleanSnippet.slice(0, 350)}`
-    : `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.\nSource: ${source}\nHeadline: ${title}\nSnippet: ${cleanSnippet.slice(0, 400)}`;
+  const prompt = `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.\nSource: ${source}\nHeadline: ${title}\nSnippet: ${cleanSnippet.slice(0, 400)}`;
 
   try {
     const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
@@ -67,14 +164,12 @@ async function summarizeStory(title, snippet, source, isEvent = false) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.2, maxOutputTokens: 85 }
+        generationConfig: { temperature: 0.3, maxOutputTokens: 85 }
       })
     });
     if (!res.ok) return fallback;
     const data = await res.json();
-    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || fallback;
-    if (isEvent && /^SKIP\b/i.test(text)) return null;
-    return text;
+    return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || fallback;
   } catch {
     return fallback;
   }
@@ -98,9 +193,9 @@ async function fetchRawBuckets(feedList, maxPerSource = 3) {
   }));
 }
 
-function interleaveBuckets(buckets, limit, maxRounds = 3, excludeTitles = new Set()) {
+function interleaveBuckets(buckets, limit, maxRounds = 3) {
   const picks = [];
-  const seen = new Set(excludeTitles);
+  const seen = new Set();
 
   for (let round = 0; round < maxRounds && picks.length < limit; round++) {
     for (const bucket of buckets) {
@@ -116,21 +211,17 @@ function interleaveBuckets(buckets, limit, maxRounds = 3, excludeTitles = new Se
   return picks;
 }
 
-async function summarizeList(rawPicks, isEvent = false) {
+async function summarizeList(rawPicks) {
   const results = [];
   for (let i = 0; i < rawPicks.length; i += 4) {
     const batch = rawPicks.slice(i, i + 4);
-    const done = await Promise.all(batch.map(async (item) => {
-      const summary = await summarizeStory(item.title, item.snippet, item.source, isEvent);
-      if (!summary) return null;
-      return {
-        title: item.title,
-        source: item.source,
-        url: item.url,
-        summary
-      };
-    }));
-    results.push(...done.filter(Boolean));
+    const done = await Promise.all(batch.map(async (item) => ({
+      title: item.title,
+      source: item.source,
+      url: item.url,
+      summary: await summarizeStory(item.title, item.snippet, item.source)
+    })));
+    results.push(...done);
   }
   return results;
 }
@@ -145,26 +236,21 @@ async function run() {
 
   console.log(`Building edition for ${displayDate} (${chicagoDate})...`);
 
-  const [localBuckets, regionalBuckets, nationalBuckets, eventBuckets] = await Promise.all([
+  const [localBuckets, regionalBuckets, nationalBuckets, events] = await Promise.all([
     fetchRawBuckets(FEEDS.local, 3),
     fetchRawBuckets(FEEDS.regional, 3),
     fetchRawBuckets(FEEDS.national, 3),
-    fetchRawBuckets(FEEDS.events, 4)
+    fetchUpcomingEvents()
   ]);
 
   const rawLocal = interleaveBuckets(localBuckets, 8, 3);
-  const usedLocalKeys = new Set(rawLocal.map(i => i.title.toLowerCase().slice(0, 55)));
-
-  // Only pull from dedicated event feeds and filter out non-event news items
-  const rawEvents = interleaveBuckets(eventBuckets, 8, 4, usedLocalKeys);
   const rawRegional = interleaveBuckets(regionalBuckets, 8, 3);
   const rawNational = interleaveBuckets(nationalBuckets, 8, 3);
 
-  const [local, regional, national, events] = await Promise.all([
-    summarizeList(rawLocal, false),
-    summarizeList(rawRegional, false),
-    summarizeList(rawNational, false),
-    summarizeList(rawEvents, true).then(list => list.slice(0, 6))
+  const [local, regional, national] = await Promise.all([
+    summarizeList(rawLocal),
+    summarizeList(rawRegional),
+    summarizeList(rawNational)
   ]);
 
   let db = { editions: [] };
