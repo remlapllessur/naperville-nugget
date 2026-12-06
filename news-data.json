@@ -154,38 +154,7 @@
           "summary": "24/7 coverage of breaking news and live events..."
         }
       ],
-      "events": [
-        {
-          "title": "‘Souper Bowl Stroll – 2025!",
-          "source": "Downtown Naperville",
-          "url": "https://downtownnaperville.com/souper-bowl-stroll-2025/",
-          "summary": "Taste, Team, Vote! Get ready for a flavorful showdown at Downtown Naperville’s Souper Bowl Stroll! Get your tickets now for...\nThe post ‘Souper Bowl Stroll – 20..."
-        },
-        {
-          "title": "Naperville couple’s post-cancer trolley tour return ‘feels like home’",
-          "source": "NCTV17",
-          "url": "https://www.nctv17.org/news/naperville-couples-post-cancer-trolley-tour-return-feels-like-home/",
-          "summary": "“Everything’s more fun on the Naperville trolley!” Annette Wehrli, owner and self-proclaimed “trolley chick” of Naperville Trolley and Tours, gets\nThe post Nape..."
-        },
-        {
-          "title": "Nutrition Knowledge – Finding That Sweet Spot: A Healthy Relationship With Sugar",
-          "source": "Positively Naperville",
-          "url": "https://www.positivelynaperville.com/2026/12/05/nutrition-knowledge-finding-that-sweet-spot-healthy-relationship-with-sugar/162955",
-          "summary": "Registered dietitian Patty Minta explains blood glucose, simple vs. complex carbs and insulin resistance, and how to enjoy holiday treats in balance...."
-        },
-        {
-          "title": "Santa and the Leprechaun Return to Quigley’s Irish Pub on Sunday",
-          "source": "Positively Naperville",
-          "url": "https://www.positivelynaperville.com/2026/12/05/santa-and-the-leprechaun-return-to-quigleys-irish-pub-on-sunday/163535",
-          "summary": "A North Pole legend and a fella from the Emerald Isle walk into a pub. No, really. It happens every December in downtown Naperville. Ask around the North Pole a..."
-        },
-        {
-          "title": "She Thought She Lost $5K Necklace, Then She Saw Her Daughter’s Gift [The Question]",
-          "source": "Naperville Patch",
-          "url": "http://patch.com/us/across-america/christmas-regifting-etiquette-when-ask-first-question?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
-          "summary": "Regifting is fine, but good manners require certain considerations — for example, don’t steal a gift from an ex and give it to someone else...."
-        }
-      ]
+      "events": []
     },
     {
       "id": "2026-12-05",
@@ -1604,5 +1573,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-06T12:50:06.394Z"
+  "lastUpdated": "2026-12-06T12:53:50.123Z"
 }
