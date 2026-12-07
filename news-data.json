@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-07",
+      "dateLabel": "Monday, December 7, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "College of DuPage wins historic sixth straight NJCAA football national championship",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/community-sports/college-of-dupage-wins-historic-sixth-straight-njcaa-football-national-championship/",
+          "summary": "The College of DuPage football team did more than win the NJCAA Division III national championship on Saturday; the Chaparrals\nThe post College of DuPage wins h..."
+        },
+        {
+          "title": "Naperville Last Week in Review: Nov. 29–Dec. 5, 2026",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/06/naperville-last-week-in-review-nov-29-dec-5-2026/163598",
+          "summary": "About 100 tubas filled downtown with holiday music, NaperLights lit up the Riverwalk, and local nonprofits rallied neighbors to give back. Here’s the news that ..."
+        },
+        {
+          "title": "Beloved Businesses Close | Coffee Shop Sold After 30 Years | New Trader Joe's Opens: IL Business News",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/winnetka/beloved-businesses-close-coffee-shop-sold-after-30-years-new-trader-joes-opens-il?utm_source=article-mostrecent&utm_medium=rss&utm_term=business&utm_campaign=recirc&utm_content=aol",
+          "summary": "Several longtime businesses are closing up shop and an inside peek at the newest Trader Joe's in the Chicagoland...."
+        },
+        {
+          "title": "Drivers face backups along I-88 after rollover semi crash in western suburbs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/western-suburbs/drivers-face-backups-along-i-88-after-rollover-semi-crash-in-aurora/",
+          "summary": "NAPERVILLE, Ill. — Drivers are facing some backups ahead of rush hour on Thursday morning following a rollover crash involving a semi in the western suburbs. Ac..."
+        },
+        {
+          "title": "Will County’s first Black countywide elected officials sworn in",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/will-countys-first-black-countywide-elected-officials-sworn-in/",
+          "summary": "Will County made history Tuesday when its first-ever Black countywide elected officials were sworn into office at the Will County\nThe post Will County’s first B..."
+        },
+        {
+          "title": "Flamenco, Flowers and a Little Something Extra: What’s Coming Up at Mesón Sabika",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/05/flamenco-flowers-and-a-little-something-extra-whats-coming-up-at-meson-sabika/163577",
+          "summary": "For a lot of Naperville families, the holidays include a dinner at Mesón Sabika. The historic house on Aurora Avenue has a busy stretch ahead: a hands-on floral..."
+        },
+        {
+          "title": "The Wild Things We Live With, From Stink Bugs To Spiders That Earn Their Keep",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/wild-things-we-live-stink-bugs-spiders-earn-their-keep?utm_source=article-mostrecent&utm_medium=rss&utm_term=home%20%26%20garden&utm_campaign=recirc&utm_content=aol",
+          "summary": "The study’s big surprise was how little we know about creatures we live with every day...."
+        },
+        {
+          "title": "Neuqua girls basketball picks up a big win over Metea",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/neuqua-girls-basketball-picks-up-a-big-win-over-metea/",
+          "summary": "It’s time for DVC girls’ basketball as the Metea Valley Mustangs host the Neuqua Valley Wildcats. After starting the season 3-0,\nThe post Neuqua girls basketbal..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "CPS lays off 105 teachers, 26 assistant principals as legislative session ends without more education funding",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
+          "summary": "The Chicago Public Schools on Friday notified 283 staff members, including 105 teachers and 26 assistant principals, that they would be laid off and that their ..."
+        },
+        {
+          "title": "DeSoto man gets life in prison for child’s murder while mother rebuilds hers after brutal attack",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/desoto-man-gets-life-in-prison-for-childs-murder-while-mother-rebuilds-hers-after-brutal-attack/",
+          "summary": "Prosecutors said the man beat the 8-year-old boy and his mother with a softball bat a collective 117 times...."
+        },
+        {
+          "title": "Chicago launches launch new 911 dispatch system after years of delays",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-launches-launch-new-911-dispatch-system-years-delays/20127548/\n      ",
+          "summary": "Chicago has a new 911 system Monday, replacing nearly 30-year-old technology...."
+        },
+        {
+          "title": "Righting the ship: Jaylon Johnson delivers historic performance in Bears win over Jaguars",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/righting-the-ship-jaylon-johnson-delivers-historic-performance-in-bears-win-over-jaguars/",
+          "summary": "Chicago Bears cornerback Jaylon Johnson overcame early-season struggles to deliver a historic defensive performance in a 27-9 victory over the Jacksonville Jagu..."
+        },
+        {
+          "title": "The Rundown: A debate over dogs in restaurants",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/04/the-rundown-a-debate-over-dogs-in-restaurants",
+          "summary": "Good afternoon, and happy Friday! The season’s temperatures remain so mild, I’m struggling to wear most of my winter clothes. Here’s what you need to know today..."
+        },
+        {
+          "title": "Home for Good Act, which would assist those leaving prison, stalls in veto session",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/home-for-good-act-which-would-assist-those-leaving-prison-stalls-in-veto-session/",
+          "summary": "Bill that would provide housing, case management and reentry navigation may return in January...."
+        },
+        {
+          "title": "Man, 79, killed in Joliet hit-and-run, police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/man-79-killed-joliet-hit-run-jackson-franklin-streets-police-say/20127499/\n      ",
+          "summary": "A 79-year-old man was killed in a hit-and-run in Joliet Sunday, police said...."
+        },
+        {
+          "title": "Monday forecast: Chilly morning gives way to sunny, milder afternoon",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/weather/chicago-weather-monday-12072026/",
+          "summary": "Monday will start off cold, with temperatures in the upper 20s and low 30s. Blustery winds will make it feel even colder, with wind chills dipping into the uppe..."
+        }
+      ],
+      "national": [
+        {
+          "title": "A public radio station had to say 'Gulf of America.' Its leader quit",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+          "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore...."
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft...."
+        },
+        {
+          "title": "Supreme Court hearing dispute involving laws for runaway youth",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/",
+          "summary": "The Supreme Court is weighing whether parents in Washington can challenge the state's new laws for notification for runaway youth...."
+        },
+        {
+          "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+          "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28...."
+        },
+        {
+          "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+          "summary": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise bette..."
+        },
+        {
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"...."
+        },
+        {
+          "title": "More states push for businesses to pay \"fair share\" of Medicaid",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/medicaid-california-businesses-fair-share/",
+          "summary": "Nearly every state that has tried to get employers to take more responsibility for low-income workers' healthcare has failed. Some Democrats in California think..."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-06",
       "dateLabel": "Sunday, December 6, 2026",
       "publishedAt": "6:00 AM CT",
@@ -1573,5 +1729,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-06T12:58:32.524Z"
+  "lastUpdated": "2026-12-07T11:17:10.683Z"
 }
