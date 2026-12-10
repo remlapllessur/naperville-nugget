@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-10",
+      "dateLabel": "Thursday, December 10, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Buzzer Beater lifts Benet boys basketball over St. Viator",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/buzzer-beater-lifts-benet-boys-basketball-over-st-viator/",
+          "summary": "A 5-2 Benet Academy squad that is fighting injuries takes its home court as the Redwings begin conference play in\nThe post Buzzer Beater lifts Benet boys basket..."
+        },
+        {
+          "title": "Be Prepared for Holiday Scams by the Dozen",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/08/be-prepared-for-holiday-scams-by-the-dozen/163650",
+          "summary": "Better Business Bureau presents “12 Scams of Christmas for 2026,” many of which reach victims via electronic devices… 1. Misleading social media ads and fraudul..."
+        },
+        {
+          "title": "Glow Skate, Santa Skate, More Coming To Ice Rink At Block 59",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/glow-skate-santa-skate-more-coming-ice-rink-block-59?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "Snow may be late to arrive this season, but the Rink at Block 59 is still hosting themed nights on the ice...."
+        },
+        {
+          "title": "Drivers face backups along I-88 after rollover semi crash in western suburbs",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/western-suburbs/drivers-face-backups-along-i-88-after-rollover-semi-crash-in-aurora/",
+          "summary": "NAPERVILLE, Ill. — Drivers are facing some backups ahead of rush hour on Thursday morning following a rollover crash involving a semi in the western suburbs. Ac..."
+        },
+        {
+          "title": "Legal dispute in Beidelman building sale between new, former owners",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/legal-dispute-in-beidelman-building-sale-between-new-former-owners/",
+          "summary": "The new owners of the building at 235-239 S. Washington St. in downtown Naperville, known as the “Beidelman building,” are\nThe post Legal dispute in Beidelman b..."
+        },
+        {
+          "title": "Nuclear Notes – Why and How Do We Make Nuclear Waste?",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/08/nuclear-notes-why-and-how-do-we-make-nuclear-waste/162953",
+          "summary": "Retired Argonne nuclear engineer Roger Blomquist explains what happens to reactor fuel rods, why they become “spent fuel” and how they’re cooled and stored...."
+        },
+        {
+          "title": "These IL Hospitals Are Among The Best For Maternity Care",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/barrington-il/these-il-hospitals-are-among-best-maternity-care?utm_source=article-mostrecent&utm_medium=rss&utm_term=health%20%26%20fitness&utm_campaign=recirc&utm_content=aol",
+          "summary": "One Illinois hospital also earned national recognition for preserving access to maternity care in an underserved community...."
+        },
+        {
+          "title": "Naperville North celebrates its newest athletic Hall of Fame class",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-north-celebrates-its-newest-athletic-hall-of-fame-class/",
+          "summary": "On Friday evening, Naperville North added another class to its athletic Hall of Fame, recognizing 12 individuals and, for the\nThe post Naperville North celebrat..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Northwest Indiana’s first Black sheriff compares ICE tactics to 'Bloody Sunday'",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/race-class-communities/2026/12/10/northwest-indianas-first-black-sheriff-compares-ice-tactics-to-bloody-sunday",
+          "summary": "On Jan. 1, Jerry Williams will begin his tenure as the first Black sheriff of Lake County, Indiana.\nWilliams, 61, will start the role after serving three decade..."
+        },
+        {
+          "title": "Bill expanding retiree healthcare options awaiting governor’s signature",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/bill-expanding-retiree-healthcare-options-awaiting-governors-signature/",
+          "summary": "The bill would expand healthcare coverage options for state retirees...."
+        },
+        {
+          "title": "Judge to decide if Luigi Mangione will face separate state murder prosecution",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/judge-decide-luigi-mangione-will-face-separate-state-murder-prosecution/20141186/\n      ",
+          "summary": "Luigi Mangione, who pleaded guilty to federal charges of shooting CEO Brian Thompson, will learn Thursday whether state prosecutors can pursue charges against h..."
+        },
+        {
+          "title": "2 dead, 2 injured in shooting near South Side elementary school and nursing home",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/shooting-near-chicago-elementary-nursing-home/",
+          "summary": "Two people are dead and two others were injured in a shooting near an elementary school and a nursing home Wednesday afternoon on the city's South Side...."
+        },
+        {
+          "title": "The Rundown: Chicago lighthouse may become a public museum",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/09/the-rundown-chicago-lighthouse-may-become-a-public-museum",
+          "summary": "Good afternoon! It’s Wednesday, and my colleagues want to revisit the news that made an impact on you. Fill out this form, and your contribution may help shape ..."
+        },
+        {
+          "title": "Midterm election turnout was average in Illinois",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/midterm-election-turnout-was-average-in-illinois/",
+          "summary": "About half of voters cast a ballot by mail or early...."
+        },
+        {
+          "title": "Chicago police release images of suspect accused of groping women on North Side",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-police-release-images-suspect-accused-groping-women-lincoln-park-lakeview/20141096/\n      ",
+          "summary": "Chicago police have released surveillance images of a man accused of grabbing and groping women walking down the street on the North Side...."
+        },
+        {
+          "title": "3-year-old boy dies after being attacked by family dog in south suburban Evergreen Park, according to police",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/south-suburbs/3-year-old-boy-dies-after-being-attacked-by-family-dog-in-south-suburban-evergreen-park-according-to-police/",
+          "summary": "A 3-year-old boy died after being attacked by the family dog in south suburban Evergreen Park on Tuesday, according to police...."
+        }
+      ],
+      "national": [
+        {
+          "title": "This California city already had a soda tax. Voters just agreed to double it",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
+          "summary": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and su..."
+        },
+        {
+          "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+          "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up...."
+        },
+        {
+          "title": "Crocodiles used to disappear gang victims found in \"torture center\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/crocodiles-used-disappear-victims-gang-ecuador-torture-center/",
+          "summary": "Ecuador's defense ministry announced Wednesday that it had found about a dozen crocodiles believed to be used by a criminal gang to \"disappear\" their victims...."
+        },
+        {
+          "title": "Inflation report will land a day after Fed hikes rates",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
+          "summary": "An inflation report on Thursday will provide a key gauge of prices, just a day after the Federal Reserve hiked interest rates in an effort to tackle cost woes...."
+        },
+        {
+          "title": "Morning news brief",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief",
+          "summary": "Lawmakers race to avoid government shutdown, Labor Department cost-of-living report expected to show prices are still climbing, Israeli parliament to vote on op..."
+        },
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt...."
+        },
+        {
+          "title": "Nvidia's Jensen Huang to face House panel in classified hearing today",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+          "summary": "The Nvidia executive returns to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct...."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-09",
       "dateLabel": "Wednesday, December 9, 2026",
       "publishedAt": "6:00 AM CT",
@@ -2041,5 +2197,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-09T12:10:21.100Z"
+  "lastUpdated": "2026-12-10T11:50:47.718Z"
 }
