@@ -32,6 +32,37 @@ const FEEDS = {
   ]
 };
 
+function normalizeUrl(rawUrl = '') {
+  try {
+    const u = new URL(rawUrl.trim());
+    return `${u.origin}${u.pathname}`.replace(/\/+$/, '').toLowerCase();
+  } catch {
+    return rawUrl.trim().replace(/\/+$/, '').toLowerCase();
+  }
+}
+
+function normalizeTitle(title = '') {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 60);
+}
+
+// Build a lookup of URLs and titles already published in the last 14 editions
+function getPreviouslyPublishedSet(db, todayId) {
+  const seen = new Set();
+  const recentEditions = (db.editions || [])
+    .filter(e => e.id !== todayId)
+    .slice(0, 14);
+
+  for (const ed of recentEditions) {
+    for (const section of ['local', 'regional', 'national']) {
+      for (const item of ed[section] || []) {
+        if (item.url) seen.add(`url:${normalizeUrl(item.url)}`);
+        if (item.title) seen.add(`title:${normalizeTitle(item.title)}`);
+      }
+    }
+  }
+  return seen;
+}
+
 async function parseFeedSafe(url) {
   const res = await fetch(url, {
     signal: AbortSignal.timeout(7000),
@@ -45,7 +76,6 @@ async function parseFeedSafe(url) {
   return parser.parseString(xml);
 }
 
-// Fetch real upcoming Naperville events via Gemini Google Search grounding (bypasses cloud IP blocks)
 async function fetchUpcomingEvents(displayDate) {
   if (!GEMINI_API_KEY) return [];
 
@@ -68,10 +98,7 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
         generationConfig: { temperature: 0.2 }
       })
     });
-    if (!res.ok) {
-      console.warn('Events search request failed:', res.status);
-      return [];
-    }
+    if (!res.ok) return [];
     const data = await res.json();
     const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('') || '';
     const cleaned = rawText.replace(/```json\s*/gi, '').replace(/```\s*/g, '').trim();
@@ -81,7 +108,7 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
     const parsed = JSON.parse(match[0]);
     if (!Array.isArray(parsed)) return [];
 
-    const events = parsed
+    return parsed
       .filter(ev => ev && ev.title && ev.summary)
       .slice(0, 6)
       .map(ev => ({
@@ -90,11 +117,7 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
         url: String(ev.url || 'https://events.positivelynaperville.com/').trim(),
         summary: String(ev.summary).trim()
       }));
-
-    console.log(`Loaded ${events.length} verified upcoming Naperville events`);
-    return events;
-  } catch (err) {
-    console.warn('Events fetch error:', err.message);
+  } catch {
     return [];
   }
 }
@@ -124,17 +147,45 @@ async function summarizeStory(title, snippet, source) {
   }
 }
 
-async function fetchRawBuckets(feedList, maxPerSource = 3) {
+async function fetchRawBuckets(feedList, previouslyPublished, maxPerSource = 5) {
+  const cutoffMs = Date.now() - 14 * 24 * 60 * 60 * 1000;
+
   return Promise.all(feedList.map(async (entry) => {
     try {
       const feed = await parseFeedSafe(entry.url);
       console.log(`Loaded ${feed.items?.length || 0} items from ${entry.name}`);
-      return (feed.items || []).slice(0, maxPerSource).map(item => ({
-        title: item.title?.trim() || '',
-        source: entry.name,
-        url: item.link,
-        snippet: item.contentSnippet || item.content || ''
-      }));
+
+      const freshItems = [];
+      for (const item of feed.items || []) {
+        if (freshItems.length >= maxPerSource) break;
+        const title = item.title?.trim() || '';
+        const url = item.link || '';
+        if (!title || !url) continue;
+
+        // Skip articles older than 14 days
+        const rawDate = item.isoDate || item.pubDate;
+        if (rawDate) {
+          const pubTime = new Date(rawDate).getTime();
+          if (!isNaN(pubTime) && pubTime < cutoffMs) continue;
+        }
+
+        // Skip articles already published in previous editions
+        if (
+          previouslyPublished.has(`url:${normalizeUrl(url)}`) ||
+          previouslyPublished.has(`title:${normalizeTitle(title)}`)
+        ) {
+          continue;
+        }
+
+        freshItems.push({
+          title,
+          source: entry.name,
+          url,
+          snippet: item.contentSnippet || item.content || ''
+        });
+      }
+
+      return freshItems;
     } catch (err) {
       console.warn(`Skipped ${entry.name} (${entry.url}):`, err.message);
       return [];
@@ -142,17 +193,20 @@ async function fetchRawBuckets(feedList, maxPerSource = 3) {
   }));
 }
 
-function interleaveBuckets(buckets, limit, maxRounds = 3) {
+function interleaveBuckets(buckets, limit, maxRounds = 4, globalSeen = new Set()) {
   const picks = [];
-  const seen = new Set();
 
   for (let round = 0; round < maxRounds && picks.length < limit; round++) {
     for (const bucket of buckets) {
       const item = bucket[round];
       if (!item || !item.title) continue;
-      const key = item.title.toLowerCase().slice(0, 55);
-      if (seen.has(key)) continue;
-      seen.add(key);
+
+      const urlKey = `url:${normalizeUrl(item.url)}`;
+      const titleKey = `title:${normalizeTitle(item.title)}`;
+      if (globalSeen.has(urlKey) || globalSeen.has(titleKey)) continue;
+
+      globalSeen.add(urlKey);
+      globalSeen.add(titleKey);
       picks.push(item);
       if (picks.length >= limit) break;
     }
@@ -185,27 +239,31 @@ async function run() {
 
   console.log(`Building edition for ${displayDate} (${chicagoDate})...`);
 
+  let db = { editions: [] };
+  if (fs.existsSync('news-data.json')) {
+    db = JSON.parse(fs.readFileSync('news-data.json', 'utf8'));
+  }
+
+  const previouslyPublished = getPreviouslyPublishedSet(db, chicagoDate);
+  console.log(`Loaded ${previouslyPublished.size / 2} historical story keys for deduplication.`);
+
   const [localBuckets, regionalBuckets, nationalBuckets, events] = await Promise.all([
-    fetchRawBuckets(FEEDS.local, 3),
-    fetchRawBuckets(FEEDS.regional, 3),
-    fetchRawBuckets(FEEDS.national, 3),
+    fetchRawBuckets(FEEDS.local, previouslyPublished, 5),
+    fetchRawBuckets(FEEDS.regional, previouslyPublished, 5),
+    fetchRawBuckets(FEEDS.national, previouslyPublished, 5),
     fetchUpcomingEvents(displayDate)
   ]);
 
-  const rawLocal = interleaveBuckets(localBuckets, 8, 3);
-  const rawRegional = interleaveBuckets(regionalBuckets, 8, 3);
-  const rawNational = interleaveBuckets(nationalBuckets, 8, 3);
+  const todaySeen = new Set();
+  const rawLocal = interleaveBuckets(localBuckets, 8, 4, todaySeen);
+  const rawRegional = interleaveBuckets(regionalBuckets, 8, 4, todaySeen);
+  const rawNational = interleaveBuckets(nationalBuckets, 8, 4, todaySeen);
 
   const [local, regional, national] = await Promise.all([
     summarizeList(rawLocal),
     summarizeList(rawRegional),
     summarizeList(rawNational)
   ]);
-
-  let db = { editions: [] };
-  if (fs.existsSync('news-data.json')) {
-    db = JSON.parse(fs.readFileSync('news-data.json', 'utf8'));
-  }
 
   db.editions = db.editions.filter(e => e.id !== chicagoDate);
   db.editions.unshift({
@@ -222,7 +280,7 @@ async function run() {
   db.lastUpdated = now.toISOString();
 
   fs.writeFileSync('news-data.json', JSON.stringify(db, null, 2));
-  console.log(`Successfully updated news-data.json (local: ${local.length}, events: ${events.length})`);
+  console.log(`Successfully updated news-data.json (local: ${local.length}, regional: ${regional.length}, national: ${national.length}, events: ${events.length})`);
   process.exit(0);
 }
 
