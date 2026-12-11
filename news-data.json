@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-11",
+      "dateLabel": "Friday, December 11, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "DuPage County Sheriff to increase enforcement through holiday season",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/dupage-county-sheriff-to-increase-enforcement-through-holiday-season/",
+          "summary": "The DuPage County Sheriff’s Office is joining other police departments across the state in stepping up enforcement efforts against impaired\nThe post DuPage Coun..."
+        },
+        {
+          "title": "Movies With Tarek – ‘Dune Part Three’",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/10/movies-with-tarek-dune-part-three/163774",
+          "summary": "Dune: Part One opened in the Fall of 2021, Dune: Part Two opened in the spring of 2024 and Dune: Part Three hits cinemas December 15. Fans can seize this early ..."
+        },
+        {
+          "title": "Over 230 Drivers Cited During Thanksgiving Enforcement In Naperville",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/over-230-drivers-cited-during-thanksgiving-enforcement-naperville?utm_source=article-mostrecent&utm_medium=rss&utm_term=traffic%20%26%20transit&utm_campaign=recirc&utm_content=aol",
+          "summary": "Police say the majority of tickets were issued for driving over the speed limit...."
+        },
+        {
+          "title": "Naperville’s Edward Hospital ranked among nation’s best for maternity care",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/napervilles-edward-hospital-among-nations-best-for-maternity-care/",
+          "summary": "Endeavor Health Edward Hospital in Naperville has been named one of the best hospitals in the country for maternity care,\nThe post Naperville’s Edward Hospital ..."
+        },
+        {
+          "title": "Little Friends: ADA Community Integration: What 2026 Changes in Federal Policy Mean for People With Disabilities",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/10/little-friends-ada-community-integration-2026-federal-policy/162945",
+          "summary": "Little Friends CEO Mike Briggs explains the DOJ’s 2026 rollback of ADA community integration guidance and what it means for Illinois families...."
+        },
+        {
+          "title": "Nearly $13M 'Transformational Gift' Marks 1st Permanent Endowment For Northern IL Food Bank",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/geneva/nearly-13m-transformational-gift-marks-1st-permanent-endowment-northern-il-food-bank?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "The endowment came at a \"critical time,\" when one in nine adults and one in seven children experience food insecurity, the nonprofit said...."
+        },
+        {
+          "title": "Naperville North boys bowling strikes down another win",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-north-boys-bowling-strikes-down-another-win/",
+          "summary": "Boys Bowling is back in action at Fox Bowl, where Naperville North hosts its second regular-season matchup against The Valley\nThe post Naperville North boys bow..."
+        },
+        {
+          "title": "Things To Do in Naperville This Weekend: Dec. 11–13",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/10/things-to-do-in-naperville-this-weekend-dec-11-13/163655",
+          "summary": "Discover the best things to do in Naperville, Illinois, this weekend, the big middle weekend of the holiday season. Make reindeer shoes and holiday crafts at Na..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "At tiny Chicago Hope Academy, the football coach tackles his team’s hardships by forging brotherhood",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/11/chicago-hope-academy-chris-mallette-high-school-football",
+          "summary": "On an early August afternoon, the football season is ramping up on the West Side. \nThe Chicago Hope Academy Eagles are watching game footage before heading out ..."
+        },
+        {
+          "title": "‘No area is immune’: FBI warns that nihilistic violent extremism is a rising threat in Illinois",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/no-area-is-immune-fbi-warns-that-nihilistic-violent-extremism-is-a-rising-threat-in-illinois/",
+          "summary": "Online predators are meeting young people in chat rooms and on gaming platforms and coercing them into participating in dangerous acts, often on video...."
+        },
+        {
+          "title": "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/don-mclean-wrote-masterpiece-eulogy-american-pie-dies-81/20143236/\n      ",
+          "summary": "Don McLean, whose eulogy for the American dream set on the \"day the music died\" in the song \"American Pie\" became a nostalgic anthem for generations, has died. ..."
+        },
+        {
+          "title": "1 dead after Metra train hits vehicle in north suburbs; UP-N line experiencing delays",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/traffic/one-dead-metra-vehicle-collision/",
+          "summary": "One person has died after a Metra train hit a vehicle Thursday evening in the north suburbs...."
+        },
+        {
+          "title": "The Rundown: Chicago’s latest snowfall in 140 years",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/10/the-rundown-chicagos-latest-snowfall-in-140-years",
+          "summary": "Good afternoon! It’s Thursday, and it looks like we’re getting a “Heated Rivalry” holiday movie next year (though it won’t star the main couple). Here’s what el..."
+        },
+        {
+          "title": "Illinois temporarily unable to pay employees or vendors as third party reports cyber threat",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinois-temporarily-unable-to-pay-employees-or-vendors-as-third-party-reports-cyber-threat/",
+          "summary": "Illinois unemployment system so far not among 17 states attacked...."
+        },
+        {
+          "title": "Thousands to begin arriving at Shrine of Our Lady of Guadalupe in Des Plaines Friday",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/thousands-begin-arriving-shrine-lady-guadalupe-des-plaines-friday/20146058/\n      ",
+          "summary": "Starting Friday, tens of thousands of pilgrims begin arriving at the Shrine of Guadalupe in Des Plaines...."
+        },
+        {
+          "title": "Shooting incident at Elgin office building leaves 2 wounded, 1 hurt with minor injuries",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/northwest-suburbs/elgin-incident-prompts-heavy-police-presence/",
+          "summary": "ELGIN, Ill. (WGN) — Shots rang out inside an office building in northwest suburban Elgin, leaving two people with gunshot wounds and another person with minor i..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+          "summary": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more...."
+        },
+        {
+          "title": "Don McLean, singer of American Pie, dies at 81",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81...."
+        },
+        {
+          "title": "Politician who replaced murdered daughter on ballot is shot dead",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/mayoral-candidate-replaced-murdered-daughter-on-ballot-killed-mexico/",
+          "summary": "Enrique Navarrete, 67, had taken the place of his daughter, Amy Navarrete, who was murdered in September...."
+        },
+        {
+          "title": "'Counterintelligence catastrophe': Lawmakers criticize Huang after hearing",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+          "summary": "The Nvidia CEO faced more questions about chips smuggled to China...."
+        },
+        {
+          "title": "Can the lessons of 1929 help us avert another economic crisis?",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+          "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally br..."
+        },
+        {
+          "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
+          "summary": "Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material...."
+        },
+        {
+          "title": "Car explodes in Ukraine's capital Kyiv, killing 4, mayor says",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
+          "summary": "Mayor Vitali Klitschko confirmed that a car exploded in Ukraine's capital, killing four people, and prosecutors call it a terror attack...."
+        },
+        {
+          "title": "Why are Nvidia chips important to the global economy? Experts explain",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Business/nvidia-chips-important-global-economy-experts-explain/story?id=138813613",
+          "summary": "Scrutiny over Nvidia CEO Jensen Huang has cast attention on the company's chips...."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-10",
       "dateLabel": "Thursday, December 10, 2026",
       "publishedAt": "6:00 AM CT",
@@ -2197,5 +2353,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-10T12:10:55.908Z"
+  "lastUpdated": "2026-12-11T11:40:27.157Z"
 }
