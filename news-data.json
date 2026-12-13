@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-13",
+      "dateLabel": "Sunday, December 13, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Waubonsie Valley wrestling secures a big win over Neuqua",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/waubonsie-valley-wrestling-secures-a-big-win-over-neuqua/",
+          "summary": "Waubonsie Valley boys wrestling takes on Neuqua Valley for another exciting edition of the District 204 rivalry matchup. After their\nThe post Waubonsie Valley w..."
+        },
+        {
+          "title": "Naper Settlement Brings Back Holly Jolly Days This Weekend",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/11/naper-settlement-brings-back-holly-jolly-days-this-weekend/163815",
+          "summary": "Naper Settlement will open its grounds to families for Holly Jolly Days, a three-day holiday event running Friday, Dec. 11, through Sunday, Dec. 13, with blacks..."
+        },
+        {
+          "title": "Everyone’s In For Secret Santa. You’d Rather Keep The $50 [The Question]",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/awkward-business-saying-no-secret-santa-question?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "When the office Secret Santa exchange or family gift swap stretches your budget, is it rude to sit it out? Tell us how you’ve handled it...."
+        },
+        {
+          "title": "Neuqua boys basketball cruises to victory over Waubonsie",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/neuqua-boys-basketball-cruises-to-victory-over-waubonsie/",
+          "summary": "Christmas arrives early at Neuqua as the Wildcats hope to give their fans an early Christmas present after a defeat\nThe post Neuqua boys basketball cruises to v..."
+        },
+        {
+          "title": "Transitions – An Early Holiday Blessing",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/11/transitions-an-early-holiday-blessing/162940",
+          "summary": "Transitions columnist Barbara Blomquist shares how her daughter’s family got “the call” and welcomed a new baby girl through adoption this fall...."
+        },
+        {
+          "title": "2 Children Charged With Murder | 2 Found Dead In Home | Christmas Train Returns: Illinois News",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/2-children-charged-murder-2-found-dead-home-christmas-train-returns-illinois-news?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "Foundation rallies for late firefighter's family | 'Give Me Money. Gun' | Reward offered in 15-year-old's slaying | More..."
+        },
+        {
+          "title": "Naperville Central boys swimming pushes past Naperville North",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-central-boys-swimming-push-past-naperville-north/",
+          "summary": "The crosstown classic dives into the pool as Naperville Central takes on Naperville North. Both teams look to start off\nThe post Naperville Central boys swimmin..."
+        },
+        {
+          "title": "Come See the Holiday Lights at 827 Morven Court",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/10/holiday-lights-827-morven-court-naperville/162931",
+          "summary": "Rick Tarulis has decorated his Naperville home since 1987. After a two-year break, several thousand holiday lights are shining again on Morven Court...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Live Nation says it is open to a competitive bidding process for Northerly Island music venue",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/music/2026/12/10/live-nation-chicago-music-venue-northerly-island-bid-huntington-bank-pavilion",
+          "summary": "In response to reporting from WBEZ/Chicago Sun-Times, Live Nation says it believes “an open and competitive” bidding process for the concert venue on Northerly ..."
+        },
+        {
+          "title": "Illinois farmers navigate rocky rollout of local food grants",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinois-farmers-navigate-rocky-rollout-of-local-food-grants/",
+          "summary": "When the COVID-19 pandemic hit in 2020, small to mid-size Illinois farmers discovered they had a problem —  they didn’t have the infrastructure to overcome the ..."
+        },
+        {
+          "title": "10-year-old girl critically injured after tree falls on her on Northwest Side, Chicago officials say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/10-year-old-girl-critically-injured-tree-falls-north-wildwood-avenue-forest-glen-chicago-sources-say/20154672/\n      ",
+          "summary": "A 10-year-old girl was critically injured after a large tree fell on her Saturday on the city's Far Northwest Side, Chicago officials said. An alderman says the..."
+        },
+        {
+          "title": "Chicago Muslim organization receives threat after deadly Milwaukee shooting",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/chicago-muslim-organization-receives-threat-after-deadly-milwaukee-shooting/",
+          "summary": "A deadly shooting at a Milwaukee Islamic center is raising concerns in Chicago after a national Muslim youth organization with local chapters says it received a..."
+        },
+        {
+          "title": "Why are we suckers for cheesy holiday rom coms?",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/movies-tv/2026/12/10/holiday-christmas-rom-coms-movies-green-room-podcast",
+          "summary": "I’m not ashamed: I love romantic holiday movies. There’s a certain comfort in them; you know that every interior is going to be impractically decorated with tin..."
+        },
+        {
+          "title": "Illinois gas customers to see lower heating bills this winter, utilities say",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinois-gas-customers-to-see-lower-heating-bills-this-winter-utilities-say/",
+          "summary": "Low supply prices are passed on to customers, bringing relief to many who are already behind on their bills...."
+        },
+        {
+          "title": "Security increased at local mosques after Aurora man killed in Milwaukee Islamic center attack",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/david-alston-milwaukee-shooting-victim-was-islamic-center-security-volunteer-aurora-illinois-resident-officials-family/20153093/\n      ",
+          "summary": "Muslims across the country are grappling with the deadly shooting at a mosque in Milwaukee, where a 19-year-old gunman opened fire on Friday, killing 21-year-ol..."
+        },
+        {
+          "title": "10-year-old girl seriously hurt after tree falls on Chicago's Far Northwest Side",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/girl-seriously-hurt-after-tree-falls-on-chicagos-far-northwest-side/",
+          "summary": "A WGN review of Chicago 311 records shows multiple open requests for a tree removal inspection submitted nine months ago at the same address...."
+        }
+      ],
+      "national": [
+        {
+          "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+          "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing br..."
+        },
+        {
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety...."
+        },
+        {
+          "title": "Police say man used a suitcase to conceal missing fiancée's body",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/",
+          "summary": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him a..."
+        },
+        {
+          "title": "Republicans win 2 runoffs in Louisiana in final 2026 House races: AP projects",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
+          "summary": "The two runoffs were the final outstanding U.S. House races of the midterms...."
+        },
+        {
+          "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+          "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will hav..."
+        },
+        {
+          "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
+          "summary": "Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims...."
+        },
+        {
+          "title": "\"48 Hours\" show schedule",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+          "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense...."
+        },
+        {
+          "title": "Community honors volunteer security guard killed in attack at Islamic center",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098",
+          "summary": "The family of the man killed Friday during a shooting at a Milwaukee Islamic center and the city's Muslim community came together to honor Dawud Alston's sacrif..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-12",
       "dateLabel": "Saturday, December 12, 2026",
       "publishedAt": "6:00 AM CT",
@@ -2509,5 +2665,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-12T11:42:43.759Z"
+  "lastUpdated": "2026-12-13T11:26:56.413Z"
 }
