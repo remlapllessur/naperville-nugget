@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-14",
+      "dateLabel": "Monday, December 14, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Metea Valley boys basketball earns a comeback win over Naperville North",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/metea-valley-boys-basketball-earns-a-comeback-win-over-naperville-north/",
+          "summary": "It’s a chilly December evening outside – but we head inside for some heated DVC courtside action. In this matchup,\nThe post Metea Valley boys basketball earns a..."
+        },
+        {
+          "title": "WDSRA – The Best Gifts Can’t Be Wrapped",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/wdsra-the-best-gifts-cant-be-wrapped/163867",
+          "summary": "Friendship, belonging, and confidence are gifts that can't be wrapped. See how the WDSRA Annual Appeal creates opportunities, and get a $250 match by Dec. 31...."
+        },
+        {
+          "title": "Ex-Warrenville Cop Used Flock Cameras For Unauthorized Searches: State’s Attorney’s Office",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/wheaton/ex-warrenville-cop-used-flock-cameras-unauthorized-searches-state-s-attorney-s?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "Police say Ethan Nowakowski, 36, also made unauthorized searches with the LEADS system...."
+        },
+        {
+          "title": "Four generations celebrate 100th birthday of lifelong Napervillian",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/four-generations-celebrate-100th-birthday-of-lifelong-napervillian/",
+          "summary": "Four generations gathered at Saint Patrick’s Residence to celebrate the 100th birthday of lifelong Naperville resident Francis Barenbrugge. Recognition from\nThe..."
+        },
+        {
+          "title": "Remember to Wash Your Hands: A Simple Habit for the Holidays and the Winter Ahead",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/remember-to-wash-your-hands-a-simple-habit-for-the-holidays-and-the-winter-ahead/163864",
+          "summary": "With cold and flu season in the news, two small stickers on the soap dispensers in the restrooms at Commissioners Park caught our eye. Each shows a pair of red ..."
+        },
+        {
+          "title": "Drive-Thru Dispensary | See 'To Catch A Predator' Star Live | Beloved Restaurant Closes: IL Business News",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/wilmette/drive-thru-dispensary-see-catch-predator-star-live-beloved-restaurant-closes-il?utm_source=article-mostrecent&utm_medium=rss&utm_term=business&utm_campaign=recirc&utm_content=aol",
+          "summary": "Special edition The Smashing Pumpkins figure sells out, and Chris Hansen is coming to Chicagoland...."
+        },
+        {
+          "title": "Offering hope and saving lives with the Veteran Business Project",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/spotlight/offering-hope-and-saving-lives-with-the-veteran-business-project/",
+          "summary": "Veteran Business Project is dedicated to helping military veterans and spouses transition to entrepreneurship through small business ownership. Their tagline\nTh..."
+        },
+        {
+          "title": "KidsMatter 2 Us – Becoming Job Ready in High School",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/kidsmatter-2-us-becoming-job-ready-in-high-school/162947",
+          "summary": "KidsMatter’s Nina Menis shares tips to help high schoolers land a first job, plus a free Community Job Fair for ages 15+ on Jan. 2 at Fort Hill...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Grammy winner Esperanza Spalding came to town to compose songs for a play about witch trials",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/theater-stages/2026/12/14/grammy-winner-esperanza-spalding-tituba-court-theatre-chicago-plays-crucible",
+          "summary": "Standing on a second floor balcony at the Rockefeller Memorial Chapel in Hyde Park, musician Esperanza Spalding reflects on her connection to Tituba, the enslav..."
+        },
+        {
+          "title": "Medical aid in dying: What Italy’s process can teach Illinois about self-administration",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/medical-aid-in-dying-what-italys-process-can-teach-illinois-about-self-administration/",
+          "summary": "Illinois’ self-administration requirement for medical aid in dying has no provision for mobility-impaired terminal patients...."
+        },
+        {
+          "title": "Mayor Johnson to formally announce Angel Novalez as next Chicago Police Department superintendent",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/mayor-johnson-formally-announce-angel-novalez-chicago-police-department-superintendent/20160886/\n      ",
+          "summary": "Chicago Mayor Brandon Johnson to formally introduce his pick for the next police superintendent Monday..."
+        },
+        {
+          "title": "Early Houdini act was just enough for Caleb Williams and the Chicago Bears against the Miami Dolphins",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/early-houdini-act-just-enough-for-caleb-williams-chicago-bears-to-secure-11th-win/",
+          "summary": "MIAMI (WGN) — For the first 32-and-a-half minutes of the Chicago Bears' Week 14 matchup against the Miami Dolphins, Caleb Williams could have been wrapped in ch..."
+        },
+        {
+          "title": "What questions would you ask Chicago’s next mayor and City Council?",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/2026/12/09/what-questions-would-you-ask-chicagos-next-mayor-and-city-council",
+          "summary": "The candidates running to lead Chicago will seize every chance to tell you how they want to run the city. But we want to hear from you. \nFill out our People's A..."
+        },
+        {
+          "title": "Sister remembers Aurora man killed in Milwaukee mosque shooting as 'hero'",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/sister-remembers-aurora-man-killed-milwaukee-mosque-shooting-hero/20160834/\n      ",
+          "summary": "The Muslim community of Milwaukee and family members are remembering an Aurora man killed in a shooting at a mosque Friday...."
+        },
+        {
+          "title": "Monday forecast: Cloudy skies and snow chances to start the week",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
+          "summary": "It will finally feel like December in Chicagoland Monday, with a couple of chances to snow throughout the day...."
+        },
+        {
+          "title": "What Chicago news story stuck with you the most from 2026?",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/2026/12/09/what-chicago-news-story-stuck-with-you-the-most-from-2026",
+          "summary": "Did you come across a story that moved you, helped you better understand your community, sparked a conversation, or made you think, “What the heck?”\nWe're invit..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Meat grown from animal cells is showing up on menus. What is it?",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+          "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some ca..."
+        },
+        {
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS...."
+        },
+        {
+          "title": "Man who remotely orchestrated robberies sentenced to death",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+          "summary": "It was the first time the death sentence had been imposed for robberies resulting in one death, rather than multiple fatalities, NHK reported...."
+        },
+        {
+          "title": "Trump to host leaders, including Xi Jinping, for G20 summit at his Florida resort",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+          "summary": "This marks Trump's first G20 summit of his second presidency...."
+        },
+        {
+          "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "summary": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the ru..."
+        },
+        {
+          "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man...."
+        },
+        {
+          "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+          "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology...."
+        },
+        {
+          "title": "Teen suspects in Brooklyn chef subway killing due back in court",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+          "summary": "The three teenage suspects arrested in connection with the death of Jie Cai \"Jacky\" Liang are back in court Monday as calls for justice grow...."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-13",
       "dateLabel": "Sunday, December 13, 2026",
       "publishedAt": "6:00 AM CT",
@@ -2665,5 +2821,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T11:50:11.618Z"
+  "lastUpdated": "2026-12-14T11:59:27.595Z"
 }
