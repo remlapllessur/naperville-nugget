@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-15",
+      "dateLabel": "Tuesday, December 15, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "42 applicants vying for vacant Naperville city council seat",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/42-applicants-vying-for-vacant-naperville-city-council-seat/",
+          "summary": "42 candidates have applied to fill the vacant seat on Naperville City Council left by former councilman, now DuPage County\nThe post 42 applicants vying for vaca..."
+        },
+        {
+          "title": "What’s Open and Closed in Naperville on Christmas Eve and Christmas Day 2026",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/14/whats-open-and-closed-in-naperville-on-christmas-eve-and-christmas-day-2026/163873",
+          "summary": "Christmas falls on a Friday this year, which means a long holiday weekend for many families, and a few changes to the usual routine around town. Before you roll..."
+        },
+        {
+          "title": "Life Time Naperville To Host Grand Opening Dec. 30",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/life-time-naperville-host-grand-opening-dec-30?utm_source=article-mostrecent&utm_medium=rss&utm_term=health%20%26%20fitness&utm_campaign=recirc&utm_content=aol",
+          "summary": "The 102,000 square foot club will feature indoor and outdoor pools, pickleball courts, hydrotherapy suites and more...."
+        },
+        {
+          "title": "Former Redhawk record-setting siblings shine on opposite coasts",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/former-redhawk-record-setting-siblings-shine-on-opposite-coasts/",
+          "summary": "Former Naperville Central standout swimmers Max and Eden Goettsch are gliding through their collegiate careers. Both siblings set multiple records\nThe post Form..."
+        },
+        {
+          "title": "Merchant and Community Activist Willard Walter Broeker",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/merchant-and-community-activist-willard-broeker/162944",
+          "summary": "Historian Tim Ory profiles Willard Walter Broeker, owner of the Carl Broeker and Sons department store and a leader in Naperville civic life for decades...."
+        },
+        {
+          "title": "Everyday Heroes, Incredible Kindness: 10 Of Illinois' Best Good News Stories Of 2026",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/crystallake/everyday-heroes-incredible-kindness-10-illinois-best-good-news-stories-2026?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "From a teacher who ran more than 2,000 miles for a cause to a rabbi who gave a stranger the gift of life, these stories inspired us in 2026...."
+        },
+        {
+          "title": "Naperville Park District releases holiday hours",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-park-district-releases-holiday-hours/",
+          "summary": "People who are looking to take advantage of Naperville Park District facilities over the holidays will have to take note\nThe post Naperville Park District relea..."
+        },
+        {
+          "title": "December 2026 – Behind the Horn With the Naperville Municipal Band",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/december-2026-behind-the-horn-with-the-naperville-municipal-band/162942",
+          "summary": "Meet Naperville Municipal Band percussionist Bob Reese: 47 years in the NMB, 60 years on drums, and a bus trip without AC. Holiday Concert is Dec. 18...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "How a musical jam turned into an annual Sufjan Stevens sing-along",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/music/2026/12/15/sufjan-stevens-jam-sufjam-concert-performance-singalong-christmas-holidays",
+          "summary": "In a season of merriment, the holiday selections of singer/songwriter Sufjan Stevens offer something a little different. While he does sometimes lean into the j..."
+        },
+        {
+          "title": "Not all those who wander are listed",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/not-all-those-who-wander-are-listed/",
+          "summary": "This story is part of an investigative series coproduced by Invisible Institute and the Chicago Reader, and is reprinted here with permission...."
+        },
+        {
+          "title": "Chicago weather: Snow creates slick conditions on area roads, with pileup crash on I-294",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-weather-forecast-snow-creates-slick-conditions-area-roads-crash-closing-294/20164704/\n      ",
+          "summary": "Snowy, wet weather has created slick roads across the Chicago area, with a pileup crash on I-294 in Hazel Crest...."
+        },
+        {
+          "title": "'We cannot afford it': New parking meters create financial strain for Northwest Side school staff",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/new-parking-meters-create-financial-strain-for-northwest-side-school-staff/",
+          "summary": "At Northside Learning Center, educators say their focus is on giving students the support they need. But now, many are facing an unexpected expense just to park..."
+        },
+        {
+          "title": "The Rundown: Snow at last",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/14/the-rundown-snow-at-last",
+          "summary": "Good afternoon! It’s Monday, and these are my photographer colleagues’ favorite photos of the year. Here’s what you need to know today.\n1. The first snow of the..."
+        },
+        {
+          "title": "NFL is investigating league-wide disruption in coaches’ headset communications, AP source says",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/nfl-is-investigating-league-wide-disruption-coaches-headset-communications-ap-source-says/20164846/\n      ",
+          "summary": "The NFL is looking into what caused a league-wide disruption in coaches’ headset communications Sunday..."
+        },
+        {
+          "title": "North suburban school district votes to close two elementary schools, parents say they may take legal action",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/north-suburbs/parents-threaten-legal-action-ahead-of-vote-on-northern-elementary-school-closures/",
+          "summary": "Evanston-Skokie School District 65 voted 4-3 on Monday night to close Dewey Elementary School and Lincolnwood Elementary School, both in Evanston...."
+        },
+        {
+          "title": "Pitchfork founder Ryan Schreiber details in new memoir why he sold to Conde Nast",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/books/2026/12/09/ryan-schreiber-pitchfork-founder-memoir-weird-era-music-festival-conde-nast",
+          "summary": "In 1996, Ryan Schreiber launched Pitchfork.com and watched it grow from a site for underground tastemakers to an influential lifestyle brand owned by media gian..."
+        }
+      ],
+      "national": [
+        {
+          "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+          "source": "NPR",
+          "url": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+          "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful b..."
+        },
+        {
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami...."
+        },
+        {
+          "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+          "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport..."
+        },
+        {
+          "title": "Police resign after investigation into pepper spray, stun gun used in traffic stop",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502",
+          "summary": "The entire police force in Howe, Oklahoma, resigned after an investigation into pepper spray and a stun gun being used on a 70-year-old driver...."
+        },
+        {
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to..."
+        },
+        {
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year...."
+        },
+        {
+          "title": "Social media influencer shot and killed during livestream",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/social-media-personality-killed-livestream-mexico/",
+          "summary": "Carlos Aguilar León was showcasing hats during a Facebook livestream from his shop when he was shot multiple times and collapsed...."
+        },
+        {
+          "title": "'Arbitrary limitations' placed on psychologists' access Christa Pike, attorneys say",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
+          "summary": "Attorneys for Christa Pike are asking a judge to lift restrictions placed on mental health professionals who seek to evaluate Pike after she survived a botched ..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-14",
       "dateLabel": "Monday, December 14, 2026",
       "publishedAt": "6:00 AM CT",
@@ -2821,5 +2977,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-14T12:17:53.856Z"
+  "lastUpdated": "2026-12-15T11:45:24.410Z"
 }
