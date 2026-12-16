@@ -56,6 +56,30 @@
       ],
       "regional": [
         {
+          "title": "One of the most influential women of the 1800s was from Evanston",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/curious-city/2026/12/16/one-of-the-most-influential-women-of-the-1800s-was-from-evanston",
+          "summary": "Evanston is often considered a left -leaning Chicago suburb with its welcoming ordinance for immigrants and its reparation law, which funds and distributes loca..."
+        },
+        {
+          "title": "Gas utilities rake in profits connecting new homes to the system: watchdog report",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/gas-utilities-rake-in-profits-connecting-new-homes-to-the-system-watchdog-report/",
+          "summary": "Consumer advocates say the system shifts the burden onto low-income homeowners and renters...."
+        },
+        {
+          "title": "1 killed, 1 wounded in Mundelein shooting, police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/mundelein-shooting-leaves-1-killed-wounded-police-say/20168136/\n      ",
+          "summary": "One man was killed and other injured in a shooting in Mundelein Tuesday night, police said...."
+        },
+        {
+          "title": "Former Dolton Mayor Tiffany Henyard, boyfriend indicted for embezzlement",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/south-suburbs/former-dolton-mayor-tiffany-henyard-boyfriend-indicted-for-embezzlement/",
+          "summary": "CHICAGO (WGN) — Former Dolton mayor and Thornton Township supervisor Tiffany Henyard and her boyfriend have been indicted for allegedly embezzling government fu..."
+        },
+        {
           "title": "New Steep Theatre in Edgewater to open its doors next month with U.S. premiere of ‘A Slow Fire’",
           "source": "WBEZ Chicago",
           "url": "https://www.wbez.org/theater-stages/2026/12/15/new-steep-theatre-in-edgewater-to-open-its-doors-next-month-with-u-s-premiere-of-a-slow-fire",
@@ -68,34 +92,10 @@
           "summary": "Mike McClain, ex-House Speaker Michael Madigan’s longtime confidant, pleaded guilty to one felony count and was sentenced to time served...."
         },
         {
-          "title": "2 shot, 1 fatally, in West Pullman, Chicago police say",
+          "title": "Indiana stadium authority meeting Wednesday in attempt to lure Bears to Hammond",
           "source": "ABC7 Chicago",
-          "url": "https://abc7chicago.com/post/chicago-shooting-2-shot-1-fatally-west-pullman-police-say/20168069/\n      ",
-          "summary": "A shooting inside a residence in West Pullman Tuesday night left one man dead and another critically injured, Chicago police said...."
-        },
-        {
-          "title": "Former Dolton Mayor Tiffany Henyard, boyfriend indicted for embezzlement",
-          "source": "WGN-TV",
-          "url": "https://wgntv.com/news/south-suburbs/former-dolton-mayor-tiffany-henyard-boyfriend-indicted-for-embezzlement/",
-          "summary": "CHICAGO (WGN) — Former Dolton mayor and Thornton Township supervisor Tiffany Henyard and her boyfriend have been indicted for allegedly embezzling government fu..."
-        },
-        {
-          "title": "The Rundown: Bringing solace to seniors with cancer",
-          "source": "WBEZ Chicago",
-          "url": "https://www.wbez.org/wbez-newsletter/2026/12/15/the-rundown-bringing-solace-to-seniors-with-cancer",
-          "summary": "Good afternoon! It’s Tuesday, and now that it’s officially snowed, I may finally get around to putting up my Christmas tree. Here’s what you need to know today...."
-        },
-        {
-          "title": "Illinois pension funding tops 50% for first time since 2008 financial crisis",
-          "source": "Capitol News Illinois",
-          "url": "https://capitolnewsillinois.com/news/illinois-pension-funding-tops-50-for-first-time-since-2008-financial-crisis/",
-          "summary": "Strong investment returns and a pension buyout program helped reduce the state's unfunded liability...."
-        },
-        {
-          "title": "2 arrested after $200M of stolen Nvidia chips recovered from stolen tractor-trailers in California",
-          "source": "ABC7 Chicago",
-          "url": "https://abc7chicago.com/story/2-arrested-200m-stolen-nvidia-chips-recovered-tractor-trailers-california/20168033/\n      ",
-          "summary": "Two people were arrested in a $200 million Nvidia chip bust, according to police, and the chips were found in stolen tractor-trailers...."
+          "url": "https://abc7chicago.com/post/indiana-stadium-authority-meeting-wednesday-attempt-lure-chicago-bears-hammond/20168099/\n      ",
+          "summary": "The Northwest Indiana Stadium Authority holds its first meeting Wednesday in an effort to lure the Chicago Bears to Hammond...."
         },
         {
           "title": "'The Chicago Bears belong in Illinois': Gov. JB Pritzker signs bill that provides framework to keep team in state",
@@ -118,10 +118,10 @@
           "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation...."
         },
         {
-          "title": "Will inflation ever drop, and other key economic questions for 2027",
+          "title": "Senate panel seeks years' worth of intel on tech diversion to China",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
-          "summary": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027...."
+          "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+          "summary": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and te..."
         },
         {
           "title": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
@@ -142,10 +142,10 @@
           "summary": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Sm..."
         },
         {
-          "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
+          "title": "Will inflation ever drop, and other key economic questions for 2027",
           "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
-          "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judg..."
+          "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
+          "summary": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027...."
         },
         {
           "title": "Witkoff and Kushner land in Belarus ahead of Russia-Ukraine prisoner exchange",
@@ -3133,5 +3133,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-16T10:55:00.983Z"
+  "lastUpdated": "2026-12-16T11:23:29.286Z"
 }
