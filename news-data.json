@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-17",
+      "dateLabel": "Thursday, December 17, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Naperville Park Board approves district’s 2027 budget on 6-1 vote",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-park-board-approves-districts-2027-budget-on-6-1-vote/",
+          "summary": "The Naperville Park Board has greenlit the district’s 2027 budget, setting the stage for referendum-related spending on the new community\nThe post Naperville Pa..."
+        },
+        {
+          "title": "Naperville Mayor Wehrli testifies in Washington, D.C.",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/16/naperville-mayor-wehrli-testifies-in-washington-d-c/163903",
+          "summary": "PN Report Yesterday mothers of victims, experienced doctors and Mayor Scott Wehrli testified during the Senate Judiciary Hearing titled “Hiding in Plain Sight: ..."
+        },
+        {
+          "title": "Over $650K Awarded To Local Nonprofits By DuPage Foundation",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/downersgrove/over-650k-awarded-local-nonprofits-dupage-foundation?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "A total of 43 organizations received funding in DuPage Foundation's fall grant cycle...."
+        },
+        {
+          "title": "Former College of DuPage student selected for Rhodes Scholarship",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/former-college-of-dupage-student-selected-for-rhodes-scholarship/",
+          "summary": "Almoatasim Shahbain, a College of DuPage alumnus, has been named a 2027 Rhodes Scholar, becoming just the second graduate of\nThe post Former College of DuPage s..."
+        },
+        {
+          "title": "Things To Do in Naperville This Weekend: Dec. 18–20",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/16/things-to-do-in-naperville-this-weekend-dec-18-20/163901",
+          "summary": "Discover the best things to do in Naperville, Illinois, this weekend, the last before Christmas. Hear the hometown Naperville Municipal Band ring in the season ..."
+        },
+        {
+          "title": "Suspect  In Murder Of Naperville Woman, 9-Year-Old Dies In Hospital: Police",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/suspect-murder-naperville-woman-9-year-old-dies-hospital-police?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "Police say Gerald Miller, Jr., 34, also accused of shooting their son, 7, died after sustaining a self-inflicted gunshot wound to the head...."
+        },
+        {
+          "title": "Local players get ready for College Football Bowl Season",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/community-sports/local-players-get-ready-for-college-football-bowl-season/",
+          "summary": "With the College Football Bowl Season underway, several former Naperville area players are making their marks after standout prep careers\nThe post Local players..."
+        },
+        {
+          "title": "Your Local Columnist: My School Field Trip to Naper Settlement",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/my-school-field-trip-to-naper-settlement/162939",
+          "summary": "Columnist Bryant Waring, 9 ½, takes readers on his class field trip to Naper Settlement: churning butter, the blacksmith, Morse code and an 1800s school...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "The Rundown: Chicago students can use Google without AI",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/16/the-rundown-chicago-students-can-use-google-without-ai",
+          "summary": "Good afternoon! It’s Wednesday, and I can’t stop reading the terrible reviews for what will be one of the highest-grossing movies of the year. (Yes, I’ll still ..."
+        },
+        {
+          "title": "Former Saline County deputy charged with alleged Flock misuse appears before judge",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/former-saline-county-deputy-charged-with-alleged-flock-misuse-appears-before-judge/",
+          "summary": "A former Saline County deputy appeared in court this week on charges he misused the county’s license plate camera data...."
+        },
+        {
+          "title": "Chicago Board of Election set to miss deadline to finalize ballot for upcoming mayoral election",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/\n      ",
+          "summary": "The city of Chicago is expected to miss Thursday's deadline to finalize the list of candidates qualified to run for elected office...."
+        },
+        {
+          "title": "Accumulating snow to create hazardous travel for Thursday morning commute",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/weather/chicago-weather-thursday-12172026/",
+          "summary": "CHICAGO (WGN) — Overcast skies and occasional snow will dominate the weather scene across Chicagoland for the first half of the day on Thursday. An area of low ..."
+        },
+        {
+          "title": "The Rundown: Bringing solace to seniors with cancer",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/15/the-rundown-bringing-solace-to-seniors-with-cancer",
+          "summary": "Good afternoon! It’s Tuesday, and now that it’s officially snowed, I may finally get around to putting up my Christmas tree. Here’s what you need to know today...."
+        },
+        {
+          "title": "Regulators reject ComEd’s proposal for a North Side Chicago substation",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/regulators-reject-comeds-proposal-for-a-north-side-chicago-substation/",
+          "summary": "The substation generated protests from neighbors, who wanted more housing instead...."
+        },
+        {
+          "title": "Pennsylvania reports 2 new measles deaths, bringing national total to 20",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/pennsylvania-reports-2-new-measles-deaths-bringing-national-total-20/20169356/\n      ",
+          "summary": "Pennsylvania health officials on Wednesday reported two additional measles deaths, bringing the nation's total to 20 deaths...."
+        },
+        {
+          "title": "1 More Question: What took so long to indict Tiffany Henyard?",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-what-took-so-long-to-indict-tiffany-henyard/",
+          "summary": "One More Question about the Tiffany Henyard indictment? What took so long?..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable b..."
+        },
+        {
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto...."
+        },
+        {
+          "title": "Man who plotted to behead King Charles sentenced to 20 years",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/",
+          "summary": "Ilyas Akhtar was convicted of multiple terrorism offenses after setting fires at public sites and plotting to kill members of the royal family...."
+        },
+        {
+          "title": "Lutnick faces questions about how restricted Nvidia chips allegedly ended up in China",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/lutnick-face-questions-restricted-nvidia-chips-allegedly-ended/story?id=138827082",
+          "summary": "The Senate Banking Committee earlier this month grilled Nvidia CEO Jensen Huang...."
+        },
+        {
+          "title": "'Walking soccer' keeps athletes on the field into old age",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+          "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the ri..."
+        },
+        {
+          "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representati..."
+        },
+        {
+          "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+          "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the la..."
+        },
+        {
+          "title": "Trump vetoes 2nd Epstein Files Transparency Act",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+          "summary": "The veto came shortly before the measure was set to become law...."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-16",
       "dateLabel": "Wednesday, December 16, 2026",
       "publishedAt": "6:00 AM CT",
@@ -3133,5 +3289,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-16T11:23:29.286Z"
+  "lastUpdated": "2026-12-17T10:47:50.628Z"
 }
