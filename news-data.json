@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-18",
+      "dateLabel": "Friday, December 18, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Restored mural paints Naperville history, preserves Century Walk legacy",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/restored-mural-paints-naperville-history-preserves-century-walk-legacy/",
+          "summary": "A Naperville mural is carrying on the city’s legacy of public art in a new home after being relocated three\nThe post Restored mural paints Naperville history, p..."
+        },
+        {
+          "title": "Movies With Tarek – ‘Avengers: Doomsday’",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/17/movies-with-tarek-avengers-doomsday/163926",
+          "summary": "One of the most anticipated movies of the year is an ultimate war film from the Marvel franchise, Avengers: Doomsday. To top it off, the main enemy is Victor vo..."
+        },
+        {
+          "title": "Congress Overrides Trump's Veto: See How IL Legislators Voted",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/oakforest/congress-overrides-trumps-veto-see-how-il-legislators-voted?utm_source=article-mostrecent&utm_medium=rss&utm_term=politics%20%26%20government&utm_campaign=recirc&utm_content=aol",
+          "summary": "The vote was a strong rebuke of Donald Trump and a show of support for survivors...."
+        },
+        {
+          "title": "Naperville area wrestlers grapple at girls DVC Duals",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-area-wrestlers-grapple-at-girls-dvc-duals/",
+          "summary": "Naperville Central is the site for the girls wrestling duals as the Redhawks welcome all DVC teams, each of whom\nThe post Naperville area wrestlers grapple at g..."
+        },
+        {
+          "title": "Be Grateful for Those That Serve During Holidays",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/be-grateful-for-those-that-serve-during-holidays/162941",
+          "summary": "Columnist Sue Jelinek remembers Christmases with sons deployed and a firefighter husband on shift, and thanks military, public safety and medical workers...."
+        },
+        {
+          "title": "Bears Put Tickets On Sale For Potential Soldier Field Playoff Games",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/chicago/bears-put-tickets-sale-potential-soldier-field-playoff-games?utm_source=article-mostrecent&utm_medium=rss&utm_term=sports&utm_campaign=recirc&utm_content=aol",
+          "summary": "Tickets are available for possible wild-card and divisional-round games, with refunds if Chicago does not host...."
+        },
+        {
+          "title": "Naperville 203 physical education teachers receive state honors",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-203-physical-education-teachers-receive-state-honors/",
+          "summary": "Two Naperville School District 203 physical education teachers have received state recognition from the Illinois Association for Health, Physical Education,\nThe..."
+        },
+        {
+          "title": "Naperville Last Week in Review: Dec. 6–12, 2026",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/13/naperville-last-week-in-review-dec-6-12-2026/163836",
+          "summary": "A menorah lighting brought families downtown, Naper Settlement filled with holiday crafts and stories, and a beloved light display returned to Columbia Estates...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Chicago Public Schools bans strip searches and random searches of students",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/17/chicago-public-schools-bans-strip-searches-and-random-searches-of-students",
+          "summary": "From now on, if staff at a Chicago public school want to search a student for drugs or guns, they have to give the young person the option of having a trusted a..."
+        },
+        {
+          "title": "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/",
+          "summary": "Experts warn that increasingly sophisticated AI-powered cyberattacks threaten critical government services as states struggle to strengthen their cybersecurity ..."
+        },
+        {
+          "title": "Man killed in West Side shooting, Chicago police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-shooting-am-fatally-shot-west-monroe-street-police-say/20174520/\n      ",
+          "summary": "A 25-year-old man was killed in a shooting in Garfield Park Thursday night, Chicago police said...."
+        },
+        {
+          "title": "How to solve Chicago's budget mess",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/politics/wgn-the-point-politics-chicago-illinois/how-to-solve-chicagos-budget-mess/",
+          "summary": "City leaders began this budget season facing an $882 million shortfall. A majority coalition of council members set conditions on what they would and would not ..."
+        },
+        {
+          "title": "The Rundown: Chicago storefront theater awards will resume",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/17/the-rundown-chicago-storefront-theater-awards-will-resume",
+          "summary": "Good afternoon! It’s Thursday, and I wonder if my cats would tolerate these cheese grater hats. Here’s what you need to know today.\n1. Chicago will resume its a..."
+        },
+        {
+          "title": "A cybersecurity incident took down the comptroller’s payment system. Dozens of other state agencies may still be at risk.",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/a-cybersecurity-incident-took-down-the-comptrollers-payment-system-dozens-of-other-state-agencies-may-still-be-at-risk/",
+          "summary": "An Illinois Answers Project investigation reveals widespread cybersecurity weaknesses across Illinois government agencies following a recent incident that disru..."
+        },
+        {
+          "title": "'Profound sadness': Funeral set for Jie Cai 'Jacky' Liang amid national outrage over fatal subway beating",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/profound-sadness-funeral-set-jie-cai-jacky-liang-amid-national-outrage-fatal-subway-beating/20174514/\n      ",
+          "summary": "A funeral will be held in Brooklyn on Friday for Jie Cai \"Jacky\" Liang, the 42-year-old chef who was fatally beaten during a November 25 incident on the New Yor..."
+        },
+        {
+          "title": "'At least 4, possibly 6 locations' could be in play for new Bears stadium in Chicago, Mayor Johnson says",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/at-least-4-possibly-6-locations-could-be-in-play-for-new-bears-stadium-in-chicago-mayor-johnson-says/",
+          "summary": "The clock is ticking on a deadline the Chicago Bears gave the city of Chicago to deliver a stadium proposal...."
+        }
+      ],
+      "national": [
+        {
+          "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
+          "summary": "Plus: How well do you know the Ten Commandments?..."
+        },
+        {
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"...."
+        },
+        {
+          "title": "Officials to reboot investigation into deadly campsite shooting",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/",
+          "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old co..."
+        },
+        {
+          "title": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+          "summary": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursd..."
+        },
+        {
+          "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+          "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view...."
+        },
+        {
+          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like..."
+        },
+        {
+          "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
+          "summary": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targetin..."
+        },
+        {
+          "title": "Funeral set for Jie Cai Liang amid national outrage over fatal subway beating",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262",
+          "summary": "A funeral will be held in Brooklyn on Friday for Jie Cai \"Jacky\" Liang, the 42-year-old chef who was fatally beaten during a November 25 incident on the New Yor..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-17",
       "dateLabel": "Thursday, December 17, 2026",
       "publishedAt": "6:00 AM CT",
@@ -3289,5 +3445,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-17T11:15:10.376Z"
+  "lastUpdated": "2026-12-18T10:48:49.446Z"
 }
