@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-19",
+      "dateLabel": "Saturday, December 19, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Family holds vigil for Chequita Vaughn and her daughter",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/family-holds-vigil-for-chequita-vaughn-and-her-daughter/",
+          "summary": "Dozens gathered for a candlelit vigil Friday night in the 1500 block of Fairway Drive in Naperville to remember 34-year-old\nThe post Family holds vigil for Cheq..."
+        },
+        {
+          "title": "Holiday concerts inspire notes about 160-foot Moser Tower",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/18/holiday-concerts-inspire-notes-about-160-foot-moser-tower/163940",
+          "summary": "After the photo above was posted Dec. 16, 2026, on social media, some folks wondered about the iconic structure in the heart of Naperville aglow for the holiday..."
+        },
+        {
+          "title": "Torres Poised To Become Naperville's 1st Latina City Council Member",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/torres-poised-become-napervilles-1st-latina-city-council-member?utm_source=article-mostrecent&utm_medium=rss&utm_term=politics%20%26%20government&utm_campaign=recirc&utm_content=aol",
+          "summary": "A resolution will be added to the Jan. 19 City Council agenda to appoint Diana R. Torres to take over the seat left vacant by Ian Holzhauer...."
+        },
+        {
+          "title": "'Violence isn't the way': Community holds candlelit vigil for mother and daughter killed in Naperville shooting",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/naperville/naperville-vigil-shooting-victims/",
+          "summary": "A community came together Friday night to remember a mother and daughter killed in a shooting in Naperville earlier this week...."
+        },
+        {
+          "title": "Neuqua Valley boys swimming cruises to victory over Waubonsie",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/neuqua-valley-boys-swimming-cruises-to-victory-over-waubonsie/",
+          "summary": "Neuqua Valley is the location for a DVC boys swimming and diving bout between the host Wildcats and the visiting\nThe post Neuqua Valley boys swimming cruises to..."
+        },
+        {
+          "title": "Massive Christmas Week Storm System Could Wreak Havoc On IL Holiday Travel: Here's When, What To Know",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/lemont/storm-system-could-disrupt-christmas-travel-melt-white-christmas-hopes?utm_source=article-mostrecent&utm_medium=rss&utm_term=weather&utm_campaign=recirc&utm_content=aol",
+          "summary": "AccuWeather meteorologists are monitoring two scenarios that could disrupt travel and melt hopes of a White Christmas in the Chicago area...."
+        },
+        {
+          "title": "Benet cruises past Brother Rice in boys basketball conference matchup",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/benet-cruises-past-brother-rice-in-boys-basketball-conference-matchup/",
+          "summary": "The Benet Academy Redwings host the Brother Rice Crusaders in a boys basketball conference matchup between two teams ranked in\nThe post Benet cruises past Broth..."
+        },
+        {
+          "title": "Conviction In Delphi Murders Overturned, Appeal Judges Say Richard Allen Did Not Get Fair Trial: Report",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/indiana/across-in/conviction-delphi-murders-overturned-appeal-judges-say-richard-allen-did-not-get?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "Richard Allen was convicted in 2024 in the 2017 slayings of Abigail \"Abby\" Williams, 13, and Liberty \"Libby\" German, 14...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "The Rundown: A holiday-themed Loop bike ride",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/18/the-rundown-a-holiday-themed-loop-bike-ride",
+          "summary": "Good afternoon! It’s Friday, and I recommend tuning into WBEZ’s “Prisoncast!” holiday special at 2 p.m. this Sunday on 91.5 FM. This episode features a man’s fi..."
+        },
+        {
+          "title": "Illinois has money for rural broadband access, but deployment is uncertain under current law",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinois-has-money-for-rural-broadband-access-but-deployment-is-uncertain-under-current-law/",
+          "summary": "Current law requires negotiations with individual landowners, which can delay projects beyond federal grant deadlines...."
+        },
+        {
+          "title": "Man files lawsuit against McDonald's after alleged attack by teens at Chicago restaurant",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-crime-tony-rosero-files-lawsuit-mcdonalds-alleged-attack-teens-restaurant-belmont-cragin/20176586/\n      ",
+          "summary": "A man has filed a lawsuit against McDonald's after he was allegedly beaten by a group of teenagers while trying to protect an elderly customer at a restaurant i..."
+        },
+        {
+          "title": "Our secret to covering Chicago’s school board elections? You.",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/year-in-review/2026/12/18/cps-elected-chicago-school-board-voter-guide-engaged-journalism",
+          "summary": "As a journalist, I love getting assigned to a project or topic I know little about. I enjoy diving into research, gathering information and interviewing experts..."
+        },
+        {
+          "title": "What to know about Illinois’ new e-bike, e-scooter restrictions that begin Jan. 1",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/what-to-know-about-illinois-new-e-bike-e-scooter-restrictions-that-begin-jan-1/",
+          "summary": "New age restrictions and speed limits are among the new rules taking effect for e-bikes and e-scooters...."
+        },
+        {
+          "title": "Cook County prosecutors review evidence in deadly 2025 ICE shooting in Franklin Park",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/cook-county-states-attorney-considers-charges-ice-shooting-franklin-park-illinois-killed-silverio-villegas-gonzalez/20175650/\n      ",
+          "summary": "The Cook County prosecutors are reviewing evidence in the fatal shooting of a man by a federal immigration agent in Franklin Park, but legal experts say prosecu..."
+        },
+        {
+          "title": "Fans frustrated after missing 'Avengers: Doomsday' post credit scene due to screening format",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/the-weekender/fans-miss-avengers-doomsday-post-credit-scene/",
+          "summary": "Movie fans are filling theaters to see the first Avengers movie in more than seven years, but there's one important thing some fans aren't seeing...."
+        },
+        {
+          "title": "Non-Equity Jeff Awards for theaters to resume in 2028 after pause",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/theater/2026/12/17/chicago-non-equity-jeff-theater-awards-return-storefront",
+          "summary": "Chicago’s Non-Equity Jeff Awards for storefront theaters will resume in 2028 after an abrupt pause earlier this year, the committee behind the honors said.\nThe ..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Huggin..."
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing...."
+        },
+        {
+          "title": "Rubio says Somalis without permanent residence can be deported",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+          "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a pot..."
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+          "summary": "After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in ..."
+        },
+        {
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+          "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Gian..."
+        },
+        {
+          "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
+          "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday...."
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+          "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson...."
+        },
+        {
+          "title": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+          "summary": "High-level Pentagon officials held a meeting this week to review and update plans related to a potential military operation targeting Cuba, two U.S. officials s..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-18",
       "dateLabel": "Friday, December 18, 2026",
       "publishedAt": "6:00 AM CT",
@@ -3445,5 +3601,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-18T11:14:55.041Z"
+  "lastUpdated": "2026-12-19T10:38:29.558Z"
 }
