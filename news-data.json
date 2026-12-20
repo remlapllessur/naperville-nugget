@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-20",
+      "dateLabel": "Sunday, December 20, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Metea boys’ basketball takes Naperville Central on Senior Night",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/metea-boys-basketball-takes-naperville-central-on-senior-night/",
+          "summary": "Warm up from the cold with DVC boys’ basketball as the Naperville Central Redhawks take on the Metea Valley Mustangs.\nThe post Metea boys’ basketball takes Nape..."
+        },
+        {
+          "title": "Photo Gallery: Naperville Municipal Band Holiday Concert Honors Bill Albrecht After 79 Years on Trombone",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/19/photo-gallery-naperville-municipal-band-holiday-concert-honors-bill-albrecht-after-79-years-on-trombone/164042",
+          "summary": "For 79 years, through summers in Central Park and more holiday seasons than most of us have been alive, Bill Albrecht has held down a seat in the trombone secti..."
+        },
+        {
+          "title": "Cop Forgets K-9 In Field | Ex-Mayor's Embezzling Charges | Fugitive Pilot Has IL Conviction: IL News",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/cop-forgets-k-9-field-ex-mayors-embezzling-charges-fugitive-pilot-has-il?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "IL Patch holiday tour o' lights | Fund for 7-year-old survivor of family mass shooting | Cop charged with FLOCK misuse..."
+        },
+        {
+          "title": "Will County approves $1,000 fine for misuse of Flock-style cameras",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/will-county-approves-1000-fine-for-misuse-of-flock-style-cameras/",
+          "summary": "The Will County Board on Thursday approved a $1,000 penalty for individuals who misuse automatic license plate readers. The cameras\nThe post Will County approve..."
+        },
+        {
+          "title": "How Soon After Christmas Should The Plug Be Pulled On Holiday Lights? Block Talk",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/how-soon-after-christmas-should-plug-be-pulled-n-holiday-lights-block-talk?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "Some people are ready to deflate Santa and pull the plug on lights on Dec. 26. Others think the darkest weeks of winter need extra sparkle...."
+        },
+        {
+          "title": "New 7 Brew Warrenville drive-thru serves 20,000+ coffee combos",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/business-profiles/new-7-brew-warrenville-drive-thru-serves-20000-coffee-combos/",
+          "summary": "7 Brew, the drive-thru beverage concept revolutionizing the coffee industry, recently opened a new location at 28231 Diehl Rd. in\nThe post New 7 Brew Warrenvill..."
+        },
+        {
+          "title": "Secret Santa Comes With Too Much Baggage For Many [The Question]",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/secret-santa-comes-too-much-baggage-many-question?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "Patch readers share uncomfortable gift exchanges, family drama and more meaningful ways than sneaky Santa to spread Christmas cheer...."
+        },
+        {
+          "title": "12 Naperville nonprofits awarded by DuPage Foundation",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/12-naperville-nonprofits-awarded-by-dupage-foundation/",
+          "summary": "The DuPage Foundation’s fall grant cycle recently awarded more than $650,000 to 43 local nonprofits, the foundation said in a\nThe post 12 Naperville nonprofits ..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "New musical ‘Roller Town’ glides into perfection — with inexperienced skaters",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/theater-stages/2026/12/17/roller-town-musical-skates-logan-square-church-chicago-theater",
+          "summary": "In the fictional Roller Town, the year is 1986, and residents face a problem. As a character named Mayor Sneakers explains, there are “more boo-boos, owies,” an..."
+        },
+        {
+          "title": "Illinois’ POWER Act stalls again. What’s next for data center regulations?",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinois-power-act-stalls-again-whats-next-for-data-center-regulations/",
+          "summary": "Illinois lawmakers are pursuing a new approach to regulating data centers after the POWER Act stalled again amid disagreements over energy use and environmental..."
+        },
+        {
+          "title": "Chicago Bears fall to Bills 34-28 in Buffalo, ending 8-game winning streak",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/nfl-news-chicago-bears-fall-bills-34-28-buffalo-ending-8-game-winning-streak-nfc-north-leaders/20180577/\n      ",
+          "summary": "Josh Allen threw four touchdown passes as the Bills beat the Chicago Bears 34-28 on Saturday night in Buffalo. Caleb Williams finished 26 of 36 for a career-hig..."
+        },
+        {
+          "title": "Bears' 8-game winning streak ends with 34-28 loss to Bills",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/buffalo-bills-beat-chicago-bears/",
+          "summary": "The Chicago Bears' eight-game winning streak is over after a thrilling game ended with a 34-28 loss to the Buffalo Bills on Saturday night...."
+        },
+        {
+          "title": "One Chicago gas station, 3 million lottery tickets, $3 million lost",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/one-chicago-gas-station-3-million-lottery-tickets-3-million-lost/",
+          "summary": "The poorest 10% of ZIP codes in Illinois purchased six times more lottery tickets than the wealthiest 10% in 2025...."
+        },
+        {
+          "title": "Former Cook County Sheriff Mike Sheahan dies at 83, family spokesperson says",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/former-cook-county-sheriff-michael-sheahan-dies-83-served-chicago-alderman-police-officer-family-spokesperson/20180176/\n      ",
+          "summary": "Former Cook County Sheriff Michael F. Sheahan has died. He served in the role for 16 years. Sheahan began his career as a Chicago police officer and was also an..."
+        },
+        {
+          "title": "Chicago man charged in connection with deadly Itasca shooting",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/northwest-suburbs/itasca-shooting-suspect-charged/",
+          "summary": "A Chicago man has been charged in connection with a deadly shooting that happened early Wednesday morning in Itasca...."
+        },
+        {
+          "title": "Illinoisans are being found unfit for trial at the highest number in eight years. They’re still languishing in jail.",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/illinoisans-are-being-found-unfit-for-trial-at-the-highest-number-in-eight-years-theyre-still-languishing-in-jail/",
+          "summary": "A task force recommended increasing funding for outpatient fitness restoration as well as improving data collection...."
+        }
+      ],
+      "national": [
+        {
+          "title": "What to know about Trump Accounts — and its $1,000 gift",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+          "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns...."
+        },
+        {
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies...."
+        },
+        {
+          "title": "Congress approves sweeping overhaul of college sports",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+          "summary": "The bill establishes national rules governing compensation for athletes and new restrictions on transfers...."
+        },
+        {
+          "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+          "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturd..."
+        },
+        {
+          "title": "4 million Americans have no vote in Congress. Who represents them?",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the m..."
+        },
+        {
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"...."
+        },
+        {
+          "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+          "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships...."
+        },
+        {
+          "title": "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008",
+          "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said...."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-19",
       "dateLabel": "Saturday, December 19, 2026",
       "publishedAt": "6:00 AM CT",
@@ -3601,5 +3757,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-19T11:02:50.458Z"
+  "lastUpdated": "2026-12-20T10:38:34.365Z"
 }
