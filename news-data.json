@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-22",
+      "dateLabel": "Tuesday, December 22, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Naperville Central wrestles to a close 37-35 win over North",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-central-wrestles-a-close-37-35-win-over-north/",
+          "summary": "It’s Naperville Central and Naperville North in the wrestling edition of the crosstown classic. The winner moves to 3-0 in\nThe post Naperville Central wrestles ..."
+        },
+        {
+          "title": "How to Dispose of Your Live Christmas Tree: 6 Tips From Morton Arboretum Experts",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/21/how-to-dispose-of-your-live-christmas-tree-6-tips-from-morton-arboretum-experts/164086",
+          "summary": "Morton Arboretum Report While some people like to display their Christmas tree as long as possible into the winter, others prefer to take the decorations down i..."
+        },
+        {
+          "title": "GoFundMe Started To Aid Family Of Chequita Vaughn, Hayden Miller After Deadly Naperville Shooting",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/gofundme-started-aid-family-chequita-vaughn-hayden-miller-after-deadly?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "The fundraiser will also support Hunter Miller, 7, who remains in critical condition...."
+        },
+        {
+          "title": "Vigil for shooting victims | Will County Flock fines | 11-year-old bronze medalist",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/nctv17-news-update/vigil-for-shooting-victims-will-county-flock-fines-11-year-old-bronze-medalist/",
+          "summary": "Family holds vigil for Chequita Vaughn and her daughter Dozens gathered for a candlelit vigil Friday night in the 1500\nThe post Vigil for shooting victims | Wil..."
+        },
+        {
+          "title": "Naperville Settles In for the Longest Night of the Year",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/21/naperville-settles-in-for-the-longest-night-of-the-year/164082",
+          "summary": "By the time many Naperville commuters step off the train tonight, the sun will be long gone. The winter solstice arrives at 2:50PM today, Monday, Dec. 21, bring..."
+        },
+        {
+          "title": "Naperville Event Space Aims To Set Guinness World Record on New Year's Eve",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/naperville-event-space-aims-set-guinness-world-record-new-years-eve?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "AURA Club & Conventions is hoping to break the standing Guinness World Record for the greatest number of people pouring drinks at once...."
+        },
+        {
+          "title": "What’s happening in the Naperville area this week",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/upcoming-naperville-events/",
+          "summary": "It’s Make Plans Monday, and we’ve got you covered with a roundup of upcoming Naperville-area events taking place over the\nThe post What’s happening in the Naper..."
+        },
+        {
+          "title": "Naperville Last Week in Review: Dec. 13–19, 2026",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/20/naperville-last-week-in-review-dec-13-19-2026/164072",
+          "summary": "Mayor Scott Wehrli testifies before the Senate on kratom, a Fairway Drive tragedy, carillon holiday concerts and Christmas holiday hours...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "A new Wilco-Billy Bragg box set pays ode to American icon Woody Guthrie, including a new song",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/music/2026/12/21/wilco-billy-bragg-box-woody-guthrie-new-song",
+          "summary": "Since his death in 1967, Woody Guthrie has been largely known for his ballads chronicling the lives of workers during the Great Depression and the Dust Bowl.\nTh..."
+        },
+        {
+          "title": "Thornton Township residents react to former Supervisor Tiffany Henyard's federal indictment",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/tiffany-henyard-arrested-thornton-township-residents-react-federal-indictment-former-supervisor-dolton-mayor/20186555/\n      ",
+          "summary": "Thornton Township trustees met Monday for the first time since former Supervisor Tiffany Henyard was indicted on federal charges alleging she embezzled governme..."
+        },
+        {
+          "title": "Hundreds of Cook County defendants on electronic monitoring remain missing",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/wgn-investigates/hundreds-of-cook-county-defendants-on-electronic-monitoring-remain-missing/",
+          "summary": "CHICAGO — Several hundred people awaiting trial accused of violating the conditions of their electronic monitoring remain unaccounted for in Cook County, where ..."
+        },
+        {
+          "title": "19-year-old, 20-year-old toy giveaway volunteers followed, shot in Englewood",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/kidz-korna-toy-giveaway-volunteers-injured-englewood-chicago-shooting-today-west-65th-place-south-parnell-avenue/20185776/\n      ",
+          "summary": "Two toy giveaway volunteers were followed and shot on the city's South Side on Monday morning, Chicago police and an organizer said...."
+        },
+        {
+          "title": "Volunteers shot just before toy giveaway in Chicago's Englewood neighborhood",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/volunteers-shot-just-before-toy-giveaway-in-chicagos-englewood-neighborhood/",
+          "summary": "Chicago police say the vehicle that followed them, which the gunman allegedly got out of, is a white Toyota sedan, which fled westbound after the shooting...."
+        },
+        {
+          "title": "Peyton Gendron, Buffalo supermarket mass shooter, found guilty in federal court",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/peyton-gendron-buffalo-supermarket-mass-shooter-found-guilty-federal-court/20185568/\n      ",
+          "summary": "Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court and could be sentenced to death...."
+        },
+        {
+          "title": "Cancer survivor pays it forward with gift for children at Northwest Indiana hospital",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/medical-watch/cancer-survivor-pays-it-forward-with-gift-for-children-at-northwest-indiana-hospital/",
+          "summary": "The season of giving has no age limit. It's why a five-year-old cancer survivor is paying it forward this Christmas, with help from his grandparents...."
+        },
+        {
+          "title": "Missing woman Nancy Keck, who disappeared from Deltona, Florida ahead of family cruise, found dead in retention pond near Lake Monroe",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/missing-woman-nancy-keck-disappeared-deltona-florida-ahead-family-cruise-found-dead-retention-pond-lake-monroe/20186497/\n      ",
+          "summary": "Missing Florida woman Nancy Keck was found dead inside her vehicle in a retention pond near Lake Monroe on Friday, days after she was last seen...."
+        }
+      ],
+      "national": [
+        {
+          "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+          "summary": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing un..."
+        },
+        {
+          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "summary": "Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas...."
+        },
+        {
+          "title": "Congress passes package aimed at tightening AI chip exports",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+          "summary": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year...."
+        },
+        {
+          "title": "Trump to have first face-to-face meeting with new Israeli PM Eisenkot",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+          "summary": "This will be the first in-person meeting between the leaders...."
+        },
+        {
+          "title": "2028's presidential swing states could be larger after Democrats won big this year",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+          "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 20..."
+        },
+        {
+          "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+          "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the B..."
+        },
+        {
+          "title": "Mexico warns against military action in Cuba amid U.S. pressure",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+          "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leade..."
+        },
+        {
+          "title": "'Every minute counts': How the DOGE cancer research cuts left some in dire straits",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/minute-counts-administrations-cancer-research-cuts-left-dire/story?id=138984325",
+          "summary": "Nearly two years after the Trump administration froze funding for some of NIH's cancer research efforts, ABC News examines the cuts' painful legacy...."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-21",
       "dateLabel": "Monday, December 21, 2026",
       "publishedAt": "6:00 AM CT",
@@ -3913,5 +4069,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-22T02:16:17.297Z"
+  "lastUpdated": "2026-12-22T10:51:30.570Z"
 }
