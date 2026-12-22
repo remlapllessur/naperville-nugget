@@ -251,22 +251,338 @@
     .win-tag { color: var(--ok-green); font-weight: 700; }
     .loss-tag { color: var(--alert-red); font-weight: 700; }
 
-    /* Sponsor / Ad Slots */
+    /* Sponsor / Ad Cycling Carousel */
     .main-wrap {
       padding: 14px 20px 50px;
     }
+    .sponsor-carousel {
+      margin-bottom: 22px;
+      position: relative;
+    }
+    .sponsor-stage {
+      display: grid;
+      position: relative;
+    }
+    .sponsor-slide {
+      grid-area: 1 / 1;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(6px) scale(0.992);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.45s;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+    }
+    .sponsor-slide.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+      z-index: 2;
+    }
+
+    /* FORMAT 1: MultiModalTrack — Live Freight Radar & Boarding-Pass Ticket */
+    .ad-mmt {
+      width: 100%;
+      position: relative;
+      background: linear-gradient(125deg, #061325 0%, #0d2747 52%, #0a3c54 100%);
+      color: #f0f9ff;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 10px 26px -10px rgba(6, 19, 37, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: stretch;
+      overflow: hidden;
+    }
+    .ad-mmt::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 14% 22%, rgba(56, 189, 248, 0.22), transparent 44%),
+        radial-gradient(circle at 82% 85%, rgba(251, 191, 36, 0.16), transparent 40%),
+        repeating-linear-gradient(90deg, rgba(148, 163, 184, 0.06) 0 1px, transparent 1px 36px);
+      pointer-events: none;
+    }
+    .ad-mmt-main {
+      position: relative;
+      z-index: 1;
+      padding: 15px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .ad-mmt-eyebrow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #7dd3fc;
+    }
+    .ad-mmt-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.75);
+      animation: mmtPulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes mmtPulse {
+      0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.75); }
+      70% { box-shadow: 0 0 0 8px rgba(56, 189, 248, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+    }
+    .ad-mmt-route {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(125, 211, 252, 0.25);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 0.68rem;
+      color: #e0f2fe;
+      letter-spacing: 0.04em;
+    }
+    .ad-mmt-route .dash {
+      width: 14px;
+      height: 2px;
+      background: repeating-linear-gradient(90deg, #38bdf8 0 4px, transparent 4px 7px);
+      display: inline-block;
+    }
+    .ad-mmt-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+    }
+    .ad-mmt-title span {
+      background: linear-gradient(90deg, #38bdf8, #fbbf24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .ad-mmt-sub {
+      font-size: 0.83rem;
+      color: #cbd5e1;
+      max-width: 560px;
+    }
+    .ad-mmt-stub {
+      position: relative;
+      z-index: 1;
+      padding: 16px 22px;
+      border-left: 2px dashed rgba(125, 211, 252, 0.32);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(7, 19, 37, 0.35);
+      min-width: 196px;
+    }
+    .ad-mmt-stub::before,
+    .ad-mmt-stub::after {
+      content: "";
+      position: absolute;
+      left: -8px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+    .ad-mmt-stub::before { top: -8px; }
+    .ad-mmt-stub::after { bottom: -8px; }
+    .ad-mmt-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      color: #93c5fd;
+      text-transform: uppercase;
+    }
+    .ad-mmt-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+      color: #041322;
+      font-weight: 800;
+      font-size: 0.84rem;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(56, 189, 248, 0.38);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      white-space: nowrap;
+    }
+    .ad-mmt-cta:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      filter: brightness(1.08);
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.52);
+    }
+
+    /* FORMAT 2: Remlap Labs — Neon Darkroom / Edge Signal Bento */
+    .ad-remlap {
+      width: 100%;
+      position: relative;
+      background:
+        radial-gradient(ellipse at 12% 10%, rgba(168, 85, 247, 0.34), transparent 52%),
+        radial-gradient(ellipse at 88% 90%, rgba(20, 184, 166, 0.28), transparent 52%),
+        radial-gradient(ellipse at 55% 100%, rgba(244, 63, 94, 0.2), transparent 48%),
+        linear-gradient(135deg, #120b24 0%, #1a1033 50%, #0e1c2b 100%);
+      color: #f8fafc;
+      border: 1px solid rgba(192, 132, 252, 0.38);
+      box-shadow: 0 10px 28px -10px rgba(88, 28, 135, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      overflow: hidden;
+    }
+    .ad-remlap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    .ad-remlap-left {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-width: 0;
+    }
+    .ad-remlap-emblem {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, rgba(168, 85, 247, 0.28), rgba(20, 184, 166, 0.25));
+      border: 1px solid rgba(216, 180, 254, 0.45);
+      box-shadow: 0 0 22px rgba(168, 85, 247, 0.32);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 4px;
+      padding: 13px 10px;
+      flex-shrink: 0;
+    }
+    .ad-remlap-emblem .eq-bar {
+      width: 4px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #2dd4bf, #c084fc, #f43f5e);
+      animation: eqBounce 1.15s ease-in-out infinite;
+    }
+    .ad-remlap-emblem .eq-bar:nth-child(1) { height: 10px; animation-delay: 0s; }
+    .ad-remlap-emblem .eq-bar:nth-child(2) { height: 22px; animation-delay: 0.18s; }
+    .ad-remlap-emblem .eq-bar:nth-child(3) { height: 15px; animation-delay: 0.36s; }
+    .ad-remlap-emblem .eq-bar:nth-child(4) { height: 24px; animation-delay: 0.12s; }
+    .ad-remlap-emblem .eq-bar:nth-child(5) { height: 12px; animation-delay: 0.28s; }
+    @keyframes eqBounce {
+      0%, 100% { transform: scaleY(0.55); opacity: 0.8; }
+      50% { transform: scaleY(1.1); opacity: 1; }
+    }
+    .ad-remlap-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .ad-remlap-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ad-remlap-badge {
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #a855f7, #f43f5e);
+      color: #ffffff;
+    }
+    .ad-remlap-domain {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.74rem;
+      color: #5eead4;
+      font-weight: 600;
+    }
+    .ad-remlap-title {
+      font-size: 1.06rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+    .ad-remlap-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .ad-remlap-chip {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(6px);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .ad-remlap-cta {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c084fc 0%, #f43f5e 52%, #fb923c 100%);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.84rem;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(244, 63, 94, 0.35);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ad-remlap-cta:hover {
+      text-decoration: none;
+      transform: translateY(-1px) scale(1.02);
+      filter: brightness(1.07);
+      box-shadow: 0 8px 24px rgba(192, 132, 252, 0.5);
+    }
+
+    /* FORMAT 3: Classic Broadsheet Morning Sponsor (Reserve This Spot) */
     .sponsor-bar {
-      background: var(--gold-bg);
-      border: 1px solid #f5deb3;
-      border-radius: var(--radius);
-      padding: 11px 16px;
-      margin-bottom: 20px;
+      width: 100%;
+      background: linear-gradient(135deg, var(--gold-bg) 0%, #fdf2dc 100%);
+      border: 1px solid #f2d5a0;
+      border-radius: 12px;
+      padding: 16px 20px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
-      font-size: 0.86rem;
+      gap: 12px;
+      font-size: 0.9rem;
     }
     .sponsor-tag {
       font-size: 0.68rem;
@@ -276,9 +592,103 @@
       color: var(--gold);
       background: #fff;
       border: 1px solid #f5deb3;
-      padding: 2px 6px;
+      padding: 2px 7px;
       border-radius: 4px;
       margin-right: 8px;
+    }
+
+    /* Carousel Footer Controls */
+    .sponsor-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 8px;
+      padding: 0 4px;
+      flex-wrap: wrap;
+    }
+    .sponsor-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .sponsor-dot {
+      position: relative;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
+    }
+    .sponsor-dot:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .sponsor-dot.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .sponsor-arrows {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+    .sponsor-arrow-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sponsor-arrow-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    @media (max-width: 720px) {
+      .ad-mmt {
+        grid-template-columns: 1fr;
+      }
+      .ad-mmt-stub {
+        border-left: none;
+        border-top: 2px dashed rgba(125, 211, 252, 0.32);
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 18px;
+      }
+      .ad-mmt-stub::before,
+      .ad-mmt-stub::after {
+        display: none;
+      }
+      .ad-remlap {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .ad-remlap-cta {
+        align-self: stretch;
+        justify-content: center;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sponsor-slide { transition: opacity 0.2s ease; transform: none; }
+      .ad-mmt-pulse, .ad-remlap-emblem .eq-bar { animation: none; }
     }
     .ad-slot {
       background: var(--surface);
@@ -620,14 +1030,82 @@
 
   <main class="main-wrap">
     <div class="container">
-      <!-- Local Sponsor Slot -->
-      <div class="sponsor-bar">
-        <div>
-          <span class="sponsor-tag">Morning Sponsor</span>
-          <strong>Support local Naperville journalism:</strong> Reach Naperville commuters and residents every morning at 6:00 AM.
+      <!-- Cycling Sponsor & Independent Ads Carousel -->
+      <section class="sponsor-carousel" id="sponsorCarousel" role="region" aria-roledescription="carousel" aria-label="Featured Sponsors and Partner Ads">
+        <div class="sponsor-stage">
+          <!-- Slide 1: MultiModalTrack — Boarding-Pass / Live Freight Radar Format -->
+          <div class="sponsor-slide active" data-ad="multimodaltrack" aria-hidden="false">
+            <div class="ad-mmt">
+              <div class="ad-mmt-main">
+                <div class="ad-mmt-eyebrow">
+                  <span class="ad-mmt-pulse" aria-hidden="true"></span>
+                  <span>Partner Spotlight • MultiModalTrack.com</span>
+                  <span class="ad-mmt-route" aria-hidden="true">
+                    ✈ AIR <span class="dash"></span> 🚢 SEA <span class="dash"></span> 🚚 GROUND <span class="dash"></span> 📦 PARCEL
+                  </span>
+                </div>
+                <div class="ad-mmt-title">Route Any Global Shipment in <span>One Click</span></div>
+                <div class="ad-mmt-sub">Instant Air, Ocean, Ground &amp; Parcel carrier routing plus a built-in CBM Calculator — fast, free, and built for real logistics.</div>
+              </div>
+              <div class="ad-mmt-stub">
+                <span class="ad-mmt-code">GATE • MMT-01</span>
+                <a class="ad-mmt-cta" href="https://multimodaltrack.com/" target="_blank" rel="noopener noreferrer">Track a Shipment ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: Remlap Labs — Neon Darkroom / Edge Signal Bento Format -->
+          <div class="sponsor-slide" data-ad="remlaplabs" aria-hidden="true">
+            <div class="ad-remlap">
+              <div class="ad-remlap-left">
+                <div class="ad-remlap-emblem" aria-hidden="true">
+                  <span class="eq-bar"></span>
+                  <span class="eq-bar"></span>
+                  <span class="eq-bar"></span>
+                  <span class="eq-bar"></span>
+                  <span class="eq-bar"></span>
+                </div>
+                <div class="ad-remlap-copy">
+                  <div class="ad-remlap-top">
+                    <span class="ad-remlap-badge">Featured Lab</span>
+                    <span class="ad-remlap-domain">remlaplabs.com</span>
+                  </div>
+                  <div class="ad-remlap-title">Remlap Labs — Live IPTV Studio, Edge Sports &amp; Browser Telemetry</div>
+                  <div class="ad-remlap-chips">
+                    <span class="ad-remlap-chip">📺 470+ Free Live Channels</span>
+                    <span class="ad-remlap-chip">🔍 Zero-Storage Telemetry</span>
+                    <span class="ad-remlap-chip">⚡ Cloudflare Edge</span>
+                  </div>
+                </div>
+              </div>
+              <a class="ad-remlap-cta" href="https://remlaplabs.com/" target="_blank" rel="noopener noreferrer">Explore the Lab →</a>
+            </div>
+          </div>
+
+          <!-- Slide 3: Reserve This Spot — Classic Warm Broadsheet Sponsor Format -->
+          <div class="sponsor-slide" data-ad="reserve" aria-hidden="true">
+            <div class="sponsor-bar">
+              <div>
+                <span class="sponsor-tag">Morning Sponsor</span>
+                <strong>Support local Naperville journalism:</strong> Reach Naperville commuters and residents every morning at 6:00 AM.
+              </div>
+              <button type="button" class="btn-primary" onclick="openModal('sponsorModal')">Reserve This Spot</button>
+            </div>
+          </div>
         </div>
-        <button type="button" class="btn-primary" onclick="openModal('sponsorModal')">Reserve This Spot</button>
-      </div>
+
+        <div class="sponsor-controls">
+          <div class="sponsor-dots" role="tablist" aria-label="Choose featured sponsor">
+            <button type="button" class="sponsor-dot active" data-slide="0" role="tab" aria-selected="true">MultiModalTrack</button>
+            <button type="button" class="sponsor-dot" data-slide="1" role="tab" aria-selected="false">Remlap Labs</button>
+            <button type="button" class="sponsor-dot" data-slide="2" role="tab" aria-selected="false">Reserve This Spot</button>
+          </div>
+          <div class="sponsor-arrows">
+            <button type="button" class="sponsor-arrow-btn" id="sponsorPrev" aria-label="Previous sponsor">‹</button>
+            <button type="button" class="sponsor-arrow-btn" id="sponsorNext" aria-label="Next sponsor">›</button>
+          </div>
+        </div>
+      </section>
 
       <!-- Rolling 5-Day Feed -->
       <div id="feedContainer">
@@ -1143,7 +1621,88 @@
       }
     }
 
+    // 5. CYCLING SPONSOR & INDEPENDENT AD CAROUSEL
+    function initSponsorCarousel() {
+      const carousel = document.getElementById('sponsorCarousel');
+      if (!carousel) return;
+      const slides = Array.from(carousel.querySelectorAll('.sponsor-slide'));
+      const dots = Array.from(carousel.querySelectorAll('.sponsor-dot'));
+      const prevBtn = document.getElementById('sponsorPrev');
+      const nextBtn = document.getElementById('sponsorNext');
+      if (slides.length < 2) return;
+
+      let current = 0;
+      let timer = null;
+      let paused = false;
+      const INTERVAL_MS = 6500;
+
+      function showSlide(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          const isActive = i === current;
+          slide.classList.toggle('active', isActive);
+          slide.setAttribute('aria-hidden', String(!isActive));
+        });
+        dots.forEach((dot, i) => {
+          const isActive = i === current;
+          dot.classList.toggle('active', isActive);
+          dot.setAttribute('aria-selected', String(isActive));
+        });
+      }
+
+      function stopTimer() {
+        if (timer) {
+          clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      function startTimer() {
+        stopTimer();
+        if (paused || document.hidden) return;
+        timer = setInterval(() => showSlide(current + 1), INTERVAL_MS);
+      }
+
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+          showSlide(Number(dot.dataset.slide));
+          startTimer();
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          showSlide(current - 1);
+          startTimer();
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          showSlide(current + 1);
+          startTimer();
+        });
+      }
+
+      carousel.addEventListener('mouseenter', () => { paused = true; stopTimer(); });
+      carousel.addEventListener('mouseleave', () => { paused = false; startTimer(); });
+      carousel.addEventListener('focusin', () => { paused = true; stopTimer(); });
+      carousel.addEventListener('focusout', (e) => {
+        if (!carousel.contains(e.relatedTarget)) {
+          paused = false;
+          startTimer();
+        }
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopTimer();
+        else startTimer();
+      });
+
+      showSlide(0);
+      startTimer();
+    }
+
     // Initialize everything
+    initSponsorCarousel();
     checkTrashHoliday();
     loadWeather();
     loadSports();
