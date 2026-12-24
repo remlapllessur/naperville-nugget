@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-24",
+      "dateLabel": "Thursday, December 24, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Fifth arrest made in Bloomington shooting that killed NCC student",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/fifth-arrest-made-in-bloomington-shooting-that-killed-ncc-student/",
+          "summary": "Bloomington Police have made a fifth arrest in relation to the Nov. 1 shooting that left 19-year-old North Central College\nThe post Fifth arrest made in Bloomin..."
+        },
+        {
+          "title": "Christmas Eve Services Around Naperville",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/22/christmas-eve-services-around-naperville/164095",
+          "summary": "For many Naperville families, Christmas Eve isn’t complete without a candle in hand and “Silent Night” filling the sanctuary. Whether you’re a longtime member, ..."
+        },
+        {
+          "title": "Lisle Approves 224-Unit Mixed-Use Development For Family Square Site",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/lisle/lisle-approves-224-unit-mixed-use-development-family-square-site?utm_source=article-mostrecent&utm_medium=rss&utm_term=politics%20%26%20government&utm_campaign=recirc&utm_content=aol",
+          "summary": "The Family Square shopping center site at Main and Ogden has been vacant for years...."
+        },
+        {
+          "title": "Downtown Naperville sees busy month of new business",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/downtown-naperville-sees-busy-month-of-new-business/",
+          "summary": "An influx of new businesses has arrived in downtown Naperville at the end of 2026. Downtown Naperville Alliance Executive Director\nThe post Downtown Naperville ..."
+        },
+        {
+          "title": "Photo Gallery: Naperville Municipal Band Holiday Concert Honors Bill Albrecht After 79 Years on Trombone",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/19/photo-gallery-naperville-municipal-band-holiday-concert-honors-bill-albrecht-after-79-years-on-trombone/164042",
+          "summary": "For 79 years, through summers in Central Park and more holiday seasons than most of us have been alive, Bill Albrecht has held down a seat in the trombone secti..."
+        },
+        {
+          "title": "Naperville Police To Crack Down On Drivers For Winter Holidays",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/naperville-police-crack-down-drivers-winter-holidays?utm_source=article-mostrecent&utm_medium=rss&utm_term=traffic%20%26%20transit&utm_campaign=recirc&utm_content=aol",
+          "summary": "Naperville police will increase patrols to target drunk and high drivers as Christmas and New Year's Eve approach...."
+        },
+        {
+          "title": "Cortez Jones headlines list of North Central football All-Americans",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/community-sports/cortez-jones-headlines-list-of-north-central-football-all-americans/",
+          "summary": "Multiple Division III football All-American lists have been released over the past week, with North Central College players included on\nThe post Cortez Jones he..."
+        },
+        {
+          "title": "Family-Friendly 2027 New Year's Events Around Naperville",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/family-friendly-2027-new-years-events-around-naperville?utm_source=article-mostrecent&utm_medium=rss&utm_term=kids%20%26%20family%20&utm_campaign=recirc&utm_content=aol",
+          "summary": "There are plenty of family-friendly ways to ring in 2027 in and around Naperville...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "The Rundown: Chicago-area weather chaos",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/23/the-rundown-chicago-area-weather-chaos",
+          "summary": "Good afternoon! It’s Wednesday, and I laughed out loud at the Robert Pattinson nesting dolls in this gift guide for movie lovers. Here’s what you need to know t..."
+        },
+        {
+          "title": "Durbin returns to Illinois ‘as a citizen’ after 44 years in federal office",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office/",
+          "summary": "Illinois' senior senator is leaving after 44 years in Congress...."
+        },
+        {
+          "title": "NORAD continues decades-long tradition of tracking Santa's trip around the world",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7.com/post/norad-continues-decades-long-tradition-tracking-santas-trip-around-world/20161546/\n      ",
+          "summary": "Norad tracks Santa Claus' flight around the world on Christmas Eve...."
+        },
+        {
+          "title": "2 charged after mother says son, 10, was doused in suspected urine while watching movie in Orland Park theater",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/orland-park-moviegoer-urine-incident/",
+          "summary": "Police charged two teenagers with disruptive behavior after they reportedly threw liquid on a crowd at an Orland Park movie theater...."
+        },
+        {
+          "title": "The best things we ate around Chicago in 2026",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/food-drink/2026/12/23/best-things-we-ate-around-chicago-in-2026-hooligan-casa-yari-garuda-pizza-matta",
+          "summary": "This year in food, we saw viral demand for bagels and frozen yogurt, openings of splashy hot spots and a booming bakery scene. Chicken made its case as the year..."
+        },
+        {
+          "title": "What's open, closed on Christmas Day 2026? What to know about pharmacies, grocery stores and more",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7.com/post/whats-open-christmas-day-2026-closed-what-know-pharmacies-grocery-stores-more/20166355/\n      ",
+          "summary": "Here's what to know about pharmacies, grocery stores and more on Christmas Day this year...."
+        },
+        {
+          "title": "From Springlike warmth to wintry chill: Temperatures plummet more than 30-degrees",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/weather/chicago-weather-thursday-12242026/",
+          "summary": "Chicagoans are in for a bit of a reality check this Christmas Eve Day as dramatically colder temperatures settle in behind a strong cold frontal passage...."
+        },
+        {
+          "title": "Opera star Zoie Reams on her whirlwind 2026 and managing performance stress",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/culture-the-arts/classical/2026/12/22/zoie-reams-mezzo-soprano-opera-singer-lyric-carmen-chicago-artist-brown-sugar-stephanie-hart",
+          "summary": "Hometown mezzo-soprano Zoie Reams is solidifying her place as a bona fide opera star and has become one of the most exciting classical talents to emerge from Ch..."
+        }
+      ],
+      "national": [
+        {
+          "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An expone..."
+        },
+        {
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south...."
+        },
+        {
+          "title": "What's open and closed on Christmas Eve 2026?",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+          "summary": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know...."
+        },
+        {
+          "title": "Republican senator says Congress would have to authorize military action against Cuba",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685",
+          "summary": "The U.S. is conducting exercises near the island as part of a pressure campaign...."
+        },
+        {
+          "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+          "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit  Jers..."
+        },
+        {
+          "title": "US-China trade truce extended by six months",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing...."
+        },
+        {
+          "title": "ICE fires officer who fatally shot man in Maine",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/",
+          "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland S..."
+        },
+        {
+          "title": "Utah woman traveling home for Christmas fatally shot by Oregon police officer",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/utah-woman-traveling-home-christmas-fatally-shot-oregon/story?id=139152688",
+          "summary": "A 26-year-old Utah woman who was driving home for the Christmas holiday was fatally shot by an Oregon police officer...."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-23",
       "dateLabel": "Wednesday, December 23, 2026",
       "publishedAt": "6:00 AM CT",
@@ -4225,5 +4381,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-23T11:17:41.108Z"
+  "lastUpdated": "2026-12-24T10:56:01.672Z"
 }
