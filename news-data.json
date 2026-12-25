@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-25",
+      "dateLabel": "Friday, December 25, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Benet girls basketball three-peats at the Montini Christmas Tournament",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/benet-girls-basketball-three-peats-at-the-montini-christmas-tournament/",
+          "summary": "Merry early Christmas, you filthy animals! We have Benet Academy taking the court in the Montini girls basketball Christmas tournament\nThe post Benet girls bask..."
+        },
+        {
+          "title": "Tinsel Detox Market Offers Eclectic Art, Oddities At Noon Whistle Brewing",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/tinsel-detox-market-offers-eclectic-art-oddities-noon-whistle-brewing?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "The post-Christmas market will feature 19 vendors selling items that include handmade soaps, pet treats, jewelry, candles and more...."
+        },
+        {
+          "title": "Salt Smart Collaborative, Naperville Public Works give advice on winter salt usage",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/salt-smart-collaborative-naperville-public-works-give-advice-on-winter-salt-usage/",
+          "summary": "The Salt Smart Collaborative is asking people to rethink how much salt they use when trying to keep walkways and\nThe post Salt Smart Collaborative, Naperville P..."
+        },
+        {
+          "title": "IL's Best Schools 2026: Rankings For Elementary And High Schools, Colleges",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/ils-best-schools-2026-rankings-elementary-high-schools-colleges?utm_source=article-mostrecent&utm_medium=rss&utm_term=schools&utm_campaign=recirc&utm_content=aol",
+          "summary": "See how Illinois schools, districts and universities stacked up in education rankings released throughout the year...."
+        },
+        {
+          "title": "Naperville family creates big Christmas magic one miniature piece at a time",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-family-creates-big-christmas-magic-one-miniature-piece-at-a-time/",
+          "summary": "For one Naperville family, what started with just one figurine tucked underneath the Christmas tree has turned into an entire\nThe post Naperville family creates..."
+        },
+        {
+          "title": "Rocket Fizz Soda Pop & Candy Shop To Open In Wheaton",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/wheaton/rocket-fizz-soda-pop-candy-shop-open-wheaton?utm_source=article-mostrecent&utm_medium=rss&utm_term=business&utm_campaign=recirc&utm_content=aol",
+          "summary": "The store, which offers novelty candy, retro soda, eclectic gifts and more, plans to open in downtown Wheaton...."
+        },
+        {
+          "title": "Naperville North boys swim to first DVC win over Metea Valley",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/sports/naperville-north-boys-swim-to-first-dvc-win-over-metea-valley/",
+          "summary": "Naperville North and Metea Valley boys swimming dive in for an early morning pre-Christmas swim in a battle of two\nThe post Naperville North boys swim to first ..."
+        },
+        {
+          "title": "Take The Patch 2026 Tour O' Holiday Lights",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/take-patch-2026-tour-o-holiday-lights?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "Patch has rounded up the best and most twinkly residential holiday light displays in Chicagoland for 2026...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "The Rundown: Fighting to bring back Marshall Field’s",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/24/the-rundown-fighting-to-bring-back-marshall-fields",
+          "summary": "Good afternoon, and merry Christmas Eve! Heads up: The Rundown will take a break tomorrow, returning Monday. I hope you all have a safe and happy holiday (perha..."
+        },
+        {
+          "title": "Saving Riverlore: Southern Illinois couple restore landmark Victorian mansion, just in time for the holidays",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/saving-riverlore-southern-illinois-couple-restore-landmark-victorian-mansion-just-in-time-for-the-holidays/",
+          "summary": "A southern Illinois couple purchased and renovated the historic Riverlore Mansion, built in 1865 in Cairo, Illinois...."
+        },
+        {
+          "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/christmas-eve-storm-brings-flood-threat-east-coast-blizzard-conditions-midwest/20193357/\n      ",
+          "summary": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve...."
+        },
+        {
+          "title": "Last-minute shoppers scramble through Chicago's frigid temperatures",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/last-minute-shoppers-scramble-through-chicagos-frigid-temperatures/",
+          "summary": "Last-minute shoppers scrambled through Chicago streets on Christmas Eve despite freezing temperatures...."
+        },
+        {
+          "title": "Covering mayoral visit with Pope Leo XIV combined pomp, dizzying Vatican logistics and Rome’s best java",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/year-in-review/2026/12/24/pope-leo-xiv-mayor-brandon-johnson-vatican-visit-papal-audience-rome-reporting",
+          "summary": "I never thought I would have a press credential from the Sala Stampa della Santa Sede — translation: the Holy See Press Office.\nBut there I found myself, in May..."
+        },
+        {
+          "title": "Wife of The Killers guitarist recalls harrowing escape from burglars at Brentwood home, says she is in a wheelchair",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/wife-killers-guitarist-recalls-harrowing-escape-burglars-brentwood-home-says-she-is-wheelchair/20194769/\n      ",
+          "summary": "The wife of The Killers guitarist Dave Keuning is reflecting on a difficult year after jumping from a second-story window with her baby to escape burglars...."
+        },
+        {
+          "title": "Reinforcements on the way: Thieneman clears concussion protocol, Loveland activated for Bears-Packers on Christmas",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/reinforcements-on-the-way-thieneman-clears-concussion-protocol-loveland-activated-for-bears-packers-on-christmas/",
+          "summary": "CHICAGO (WGN) — The Chicago Bears were decimated by injuries by the end of their primetime game against the Buffalo Bills last weekend. But they've received som..."
+        },
+        {
+          "title": "American fugitive on the run from FBI says he fled to Russia seeking protection",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/american-fugitive-run-fbi-says-he-fled-russia-seeking-protection/20193609/\n      ",
+          "summary": "A New Hampshire man wanted by the FBI who fled the United States for Russia is speaking publicly for the first time exclusively to ABC News...."
+        }
+      ],
+      "national": [
+        {
+          "title": "How 'love thy neighbor' became a political rallying cry",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+          "summary": "The message is known as Jesus'  \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neig..."
+        },
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut...."
+        },
+        {
+          "title": "What's open and closed on Christmas Day?",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
+          "summary": "Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know...."
+        },
+        {
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+          "summary": "President Trump said Thursday that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve...."
+        },
+        {
+          "title": "Morning news brief",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+          "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise...."
+        },
+        {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted on..."
+        },
+        {
+          "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+          "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country...."
+        },
+        {
+          "title": "LIVE:  ABC News Live",
+          "source": "ABC News",
+          "url": "https://abcnews.com/video/41463246/",
+          "summary": "24/7 coverage of breaking news and live events..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-24",
       "dateLabel": "Thursday, December 24, 2026",
       "publishedAt": "6:00 AM CT",
@@ -4381,5 +4537,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-24T11:22:17.405Z"
+  "lastUpdated": "2026-12-25T10:48:28.089Z"
 }
