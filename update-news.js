@@ -48,6 +48,7 @@ async function verifyLink(url, fallbackUrl) {
     return { ok: false, finalUrl: fallbackUrl, status: err.message };
   }
 }
+
 function normalizeUrl(rawUrl = '') {
   try {
     const u = new URL(rawUrl.trim());
@@ -136,6 +137,34 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
   } catch {
     return [];
   }
+}
+
+function buildEventsSection(eventFeedItems = [], localItems = [], maxItems = 6) {
+  const eventKeywords = /\b(event|events|festival|fest|concert|market|skate|show|tour|class|workshop|storytime|exhibit|open house|parade|trivia|bingo|fundraiser|5k|run)\b/i;
+  const seen = new Set();
+  const combined = [...eventFeedItems, ...localItems];
+  const results = [];
+
+  for (const item of combined) {
+    if (!item || !item.title || !item.url) continue;
+    const key = normalizeUrl(item.url);
+    if (seen.has(key)) continue;
+
+    const fromDedicatedFeed = eventFeedItems.includes(item);
+    const looksLikeEvent = eventKeywords.test(`${item.title} ${item.summary || ''}`);
+    if (!fromDedicatedFeed && !looksLikeEvent) continue;
+
+    seen.add(key);
+    results.push({
+      title: String(item.title).trim(),
+      source: String(item.source || 'Local').trim(),
+      url: String(item.url).trim(),
+      summary: String(item.summary || '').trim()
+    });
+    if (results.length >= maxItems) break;
+  }
+
+  return results;
 }
 
 async function summarizeStory(title, snippet, source) {
@@ -263,7 +292,7 @@ async function run() {
   const previouslyPublished = getPreviouslyPublishedSet(db, chicagoDate);
   console.log(`Loaded ${previouslyPublished.size / 2} historical story keys for deduplication.`);
 
-  const [localBuckets, regionalBuckets, nationalBuckets, events] = await Promise.all([
+  const [localBuckets, regionalBuckets, nationalBuckets, geminiEvents] = await Promise.all([
     fetchRawBuckets(FEEDS.local, previouslyPublished, 5),
     fetchRawBuckets(FEEDS.regional, previouslyPublished, 5),
     fetchRawBuckets(FEEDS.national, previouslyPublished, 5),
@@ -281,6 +310,10 @@ async function run() {
     summarizeList(rawNational)
   ]);
 
+  const editionEvents = geminiEvents.length > 0
+    ? geminiEvents.slice(0, 6)
+    : buildEventsSection([], local, 6);
+
   db.editions = db.editions.filter(e => e.id !== chicagoDate);
   db.editions.unshift({
     id: chicagoDate,
@@ -289,7 +322,7 @@ async function run() {
     local,
     regional,
     national,
-    events
+    events: editionEvents,
   });
 
   db.editions = db.editions.slice(0, 365);
@@ -314,7 +347,7 @@ async function run() {
     }
   }
   fs.writeFileSync('news-data.json', JSON.stringify(db, null, 2));
-  console.log(`Successfully updated news-data.json (local: ${local.length}, regional: ${regional.length}, national: ${national.length}, events: ${events.length})`);
+  console.log(`Successfully updated news-data.json (local: ${local.length}, regional: ${regional.length}, national: ${national.length}, events: ${editionEvents.length})`);
   if (brokenLinks.length > 0) {
     console.error(`Action needed — broken dashboard links detected:\n${brokenLinks.join('\n')}`);
     process.exit(1);
