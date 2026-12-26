@@ -1000,6 +1000,31 @@
       font-size: 0.85rem;
       color: var(--text-muted);
     }
+  .newsletter-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .newsletter-copy p {
+      margin: 2px 0 0;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .newsletter-form input[type="email"] {
+      padding: 9px 12px;
+      border: 1px solid rgba(15, 23, 42, 0.2);
+      border-radius: 8px;
+      min-width: 220px;
+      font-size: 0.92rem;
+    }
   </style>
 <link rel="canonical" href="https://napervillenugget.com/">
   <script type="application/ld+json">
@@ -1174,6 +1199,19 @@
       </section>
 
       <!-- Rolling 5-Day Feed -->
+      <section class="dash-card newsletter-card" aria-label="Daily Newsletter Signup">
+      <div class="newsletter-copy">
+        <strong>Get The Naperville Nugget by email</strong>
+        <p>Morning Naperville headlines, events, and commute links at 6:00 AM CT.</p>
+      </div>
+      https://4de579c7.sibforms.com/serve/MUIFAPlGDeitUFA9-qhsL2xWcFNN0pJVOZsHzbLtlMBmDUAvCA8wJ3dQjxK_kV1MjcuRdMKo2oyVoh37w5tlJUmJ0ouUK5Hn46h_UDTcuv5hzvQY_G3JUgpV7BLAfMW2cBPQlkCFWNo7UbY8NrJgXFAUBFHaeO9-m_MIBQB7lXl2_Q2-lIHDzOkTfsZ9VjF2q8n2Tn_iyGoO5xLyjQ==
+      <form class="newsletter-form" action="ACTION_URL" method="POST" target="_blank" rel="noopener noreferrer">
+        <input type="email" name="EMAIL" required placeholder="you@example.com" aria-label="Email address" />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </section>
+
+    <div id="feedContainer"></div>
       <div id="feedContainer">
         <div class="dash-card">Loading today's 6:00 AM Naperville briefing…</div>
       </div>
