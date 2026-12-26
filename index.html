@@ -1458,18 +1458,23 @@
     }
 
     function renderEventsSection(events) {
-      if (!events || !events.length) return '';
-      const cards = events.map(ev => `
-        <div class="event-card">
-          <a href="${ev.url}" target="_blank" rel="noopener noreferrer">${ev.title}</a>
-          <p>${ev.summary}</p>
-        </div>
-      `).join('');
+      const list = Array.isArray(events) ? events : [];
+      const itemsHtml = list.length
+        ? list.map(ev => `
+            <div class="story-item">
+              <div class="story-title">
+                <a href="${ev.url || 'https://events.positivelynaperville.com/'}" target="_blank" rel="noopener noreferrer">${ev.title} ↗</a>
+              </div>
+              <div class="story-meta">${ev.source || 'Naperville Community Calendar'}</div>
+              ${ev.summary ? `<div class="story-summary">${ev.summary}</div>` : ''}
+            </div>
+          `).join('')
+        : `<div class="story-summary" style="color:var(--text-muted);">No upcoming events were returned for this edition. Check city, park district, or library calendars for newly posted listings.</div>`;
 
       return `
-        <section class="cat-section">
-          <h3 class="cat-heading">Upcoming Naperville Events (Next 7 Days)</h3>
-          <div class="events-grid">${cards}</div>
+        <section class="category-block events-block">
+          <h3 class="category-heading">Upcoming Naperville Events (Next 7 Days)</h3>
+          <div class="story-list">${itemsHtml}</div>
         </section>
       `;
     }
