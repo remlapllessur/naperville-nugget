@@ -40,7 +40,7 @@ jobs:
           else
             echo "No changes to news-data.json"
           fi
-          - name: Send daily newsletter via Brevo
+      - name: Send daily newsletter via Brevo
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
