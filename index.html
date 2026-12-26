@@ -1704,7 +1704,7 @@
             <div>
               <strong>${ed.dateLabel}</strong>
               <div style="font-size:0.78rem; color:var(--text-muted);">
-                ${(ed.local?.length || 0) + (ed.regional?.length || 0) + (ed.national?.length || 0)} stories • ${ed.publishedAt || '6:00 AM CT'}
+                ${(ed.local?.length || 0) + (ed.regional?.length || 0) + (ed.national?.length || 0) + (ed.events?.length || 0)} items • ${ed.publishedAt || '6:00 AM CT'}
               </div>
             </div>
             <button type="button" class="btn-primary" onclick="viewArchivedEdition('${ed.id}', ${idx})">Read Edition</button>
