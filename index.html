@@ -936,6 +936,70 @@
       cursor: pointer;
     }
     .btn-primary:hover { background: var(--accent-hover); }
+  /* Upcoming Events Spotlight */
+    .events-spotlight {
+      background: rgba(217, 119, 6, 0.06);
+      border: 1px solid rgba(217, 119, 6, 0.28);
+      border-left: 4px solid #d97706;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+    .events-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .events-badge {
+      background: #d97706;
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .events-heading {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+    }
+    .event-card {
+      background: var(--card-bg, #fff);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .event-title a {
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .event-title a:hover {
+      text-decoration: underline;
+    }
+    .event-meta {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .event-summary {
+      font-size: 0.82rem;
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+    .event-empty {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
   </style>
 <link rel="canonical" href="https://napervillenugget.com/">
   <script type="application/ld+json">
@@ -1460,21 +1524,24 @@
     function renderEventsSection(events) {
       const list = Array.isArray(events) ? events : [];
       const itemsHtml = list.length
-        ? list.map(ev => `
-            <div class="story-item">
-              <div class="story-title">
+        ? `<div class="events-grid">` + list.map(ev => `
+            <div class="event-card">
+              <div class="event-title">
                 <a href="${ev.url || 'https://events.positivelynaperville.com/'}" target="_blank" rel="noopener noreferrer">${ev.title} ↗</a>
               </div>
-              <div class="story-meta">${ev.source || 'Naperville Community Calendar'}</div>
-              ${ev.summary ? `<div class="story-summary">${ev.summary}</div>` : ''}
+              <div class="event-meta">${ev.source || 'Naperville Community Calendar'}</div>
+              ${ev.summary ? `<div class="event-summary">${ev.summary}</div>` : ''}
             </div>
-          `).join('')
-        : `<div class="story-summary" style="color:var(--text-muted);">No upcoming events were returned for this edition. Check city, park district, or library calendars for newly posted listings.</div>`;
+          `).join('') + `</div>`
+        : `<div class="event-empty">No upcoming events were returned for today’s briefing. Check <a href="https://events.positivelynaperville.com/" target="_blank" rel="noopener noreferrer">Positively Naperville ↗</a> or city &amp; library calendars for newly posted listings.</div>`;
 
       return `
-        <section class="category-block events-block">
-          <h3 class="category-heading">Upcoming Naperville Events (Next 7 Days)</h3>
-          <div class="story-list">${itemsHtml}</div>
+        <section class="events-spotlight">
+          <div class="events-header">
+            <span class="events-badge">Next 7 Days</span>
+            <h3 class="events-heading">Upcoming Naperville Events</h3>
+          </div>
+          ${itemsHtml}
         </section>
       `;
     }
@@ -1492,8 +1559,8 @@
             </div>
           </div>
           <div class="edition-body ${isExpanded ? '' : 'collapsed'}" id="${bodyId}">
-            ${renderCategory('Local Naperville', ed.local)}
             ${renderEventsSection(ed.events)}
+            ${renderCategory('Local Naperville', ed.local)}
             ${index === 0 ? '<div class="ad-slot">Advertisement • Google AdSense Responsive Display Slot</div>' : ''}
             ${renderCategory('Regional & Illinois State', ed.regional)}
             ${renderCategory('National & Global', ed.national)}
