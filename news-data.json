@@ -34,6 +34,12 @@
           "source": "NCTV17",
           "url": "https://www.nctv17.org/news/will-county-coroners-office-employees-raise-concerns-about-work-environment/",
           "summary": "Members of the Will County Coroner’s Office raised concerns about their work environment and the leadership of Coroner Laurie Summers\nThe post Will County Coron..."
+        },
+        {
+          "title": "2027 Skywatching Guide: Meteors, Massive Asteroid Flyby, Planetary Parades",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/2027-skywatching-guide-meteors-massive-asteroid-flyby-planetary-parades?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "An asteroid this big hasn’t buzzed Earth since 1918. The 2027 skywatching guide also features two supermoons and a seasonal blue moon...."
         }
       ],
       "regional": [
@@ -136,7 +142,44 @@
           "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday...."
         }
       ],
-      "events": []
+      "events": [
+        {
+          "title": "What’s happening in the Naperville area this week",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYVlueUVERE5WSy1hRnBRS0pYdTNweGdhMHVxUGZDY0ZlcW83bzd0eV9PZUMxLVRLeWdyZXBDX2dFRmdRY2l0X25tbXgzTklpUlRoMW91Wl9WTHFfWGdZM015WnlOZ9IBa0FVX3lxTFB0NXNRZUFqLTBaX0J5Vk44U1hXZXNHSG1MTThqNUxDbmliS1BIdC13VTMtdmt0UjhDWFJjbXhWZjVJeGoyUU1xcHppOVpUSUR6ajd5REZJTTZEUFJJMVJEVEZ4TnA2c3JXbzVF?oc=5",
+          "summary": "What’s happening in the Naperville area this week  NCTV17"
+        },
+        {
+          "title": "Things To Do in Naperville Christmas Weekend: Dec. 25–27",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnhuU2tiNE1pTk9MVTBydFhOdlhoRVk3QUd5dE9xMlY1alRoOGI3VmVDQ0NwdmRmZzJMTXl0V24zNDhSUk13QWtJT2VGeWlqZmRmeWJHZEdKcDFENmdWSTN4aG1YOHV3UzJWeTkwaXE1eGRzRzRxbk9OSnI5bV9iTllTN1BsX0FSZUtTOEhXa2hleThmZW9CNVM4RGlGZ3dEc3VfWG9XZVRqV0xFQ0E?oc=5",
+          "summary": "Things To Do in Naperville Christmas Weekend: Dec. 25–27  Positively Naperville"
+        },
+        {
+          "title": "Family-Friendly 2027 New Year's Events Around Naperville",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSU11Q3R5THMzRGhsdm5GWnR0Q240SlRVOTBPRkpOc2lYR2dyV2ZqU1ZzYXBTaS1lczU3Z3U3SDNycnNpLXNTZnZKRkJNbkppRjM2NXkwWkJNSXBxOFB3ajlMVnNoWi0tMl90a282ZjZrbDg1X0VGR1Vvb0FYb0kyN1BvUXdCVzNZT2oydUF0bnFCT3hzYnFkddIBqgFBVV95cUxOaUMxTGR5OTdEOEdsLU5ZZThkNjh6RkpNNVAyRDBSOENMN3NwVHlZMjRrakZmR1lNX2x4bDdYWkllTkRfUTlIX0FGeFBkQmtSMDVNRzhOUXR3Mk9Bc1U4OHc2ZzBvWE0yYlJyN2VNNk9hZmlJR09hLURzaDExY3puMFlDUVlTdENiSXlOX3JNLTBneV9fMk1jSmpQWHppLU14VHBtc0FXdV83UQ?oc=5",
+          "summary": "Family-Friendly 2027 New Year's Events Around Naperville  Patch"
+        },
+        {
+          "title": "Naperville library launches 30-day winter reading challenge",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQllnejFySnl3QmczeDVPR3VoQ01VaU95SUtBMmJ3WTBLbVJEbmVnaEU0YjJqVTZaSk1iRmtrZldQR3B0UnM5b3RmS2tmalRsTndnNklqTzhORGJCRm9XQXFaMjUxZ054R2xRTXlqOUN3LW1pa2d6U1RnRm9GdmcxNHJncEFKVUNUenU0QzMzVkRpT182eGpFRmlMSC1PM2cyRVE?oc=5",
+          "summary": "Naperville library launches 30-day winter reading challenge  napertoday.com"
+        },
+        {
+          "title": "One for the Books: So many good books in 2026 — here are a few of the best",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxWUIyNnVjaTFEdkp2Y2Rxcm9MUEJMazVSQkprU2ZlOWM5bldMaXVTU1EyWm40VksxZ2tSY2QzUHlhQWFSek9zSFBKYW1VbEhUeTBpZ3RyMFFfM2lERXF6VU9kZEFDVVFibVhTQ3pCYk41R3BYRlJ1enV0QXQ5SVk?oc=5",
+          "summary": "One for the Books: So many good books in 2026 — here are a few of the best  Daily Herald"
+        },
+        {
+          "title": "Photo Gallery: Naperville Municipal Band Holiday Concert Honors Bill Albrecht After 79 Years on Trombone",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNamtGeF9PYl85MGlqaEdzY3FOdVVTV3hxUFpIWVZULU9fTXRUMHdfeXRJVVRmSThoVUhtWWlNUVh5MF9WbVNwRjFfZHRKQmd2d0dWNXl5THVsdDl3V29yTlhieGdTd0VfQkMwQ3EtNmxBTi1lQm9JbTZLVXVSNEJra0NveHk2QUNjQWlhWG45Rno0WHZMTVJWMWFEOUczM1VzdkUwQ1dBMjg5d19OT2MzanJFNjdLVllQcm9iaUdrUGhjWDlubDV5N0pucE9DOF96VG5XVXhsRTZKekRXbDZrRVlub0ZGNU5vaVlLeU1qSQ?oc=5",
+          "summary": "Photo Gallery: Naperville Municipal Band Holiday Concert Honors Bill Albrecht After 79 Years on Trombone  Positively Naperville"
+        }
+      ]
     },
     {
       "id": "2026-12-25",
@@ -4675,7 +4718,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T21:00:57.222Z",
+  "lastUpdated": "2026-12-26T21:18:12.222Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
