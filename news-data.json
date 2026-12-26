@@ -1,6 +1,144 @@
 {
   "editions": [
     {
+      "id": "2026-12-26",
+      "dateLabel": "Saturday, December 26, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Christmas spirit lights up Naperville’s Believe House map",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/christmas-spirit-lights-up-napervilles-believe-house-map/",
+          "summary": "Naperville residents have decked the halls for the holidays, and the Believe House – whose owners are known for creating\nThe post Christmas spirit lights up Nap..."
+        },
+        {
+          "title": "Mystery Illinois Lottery $781M Mega Millions Jackpot Winner Still Out There",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/mystery-illinois-lottery-781m-mega-millions-jackpot-winner-still-out-there?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "No one has come forward to claim the jackpot prize from two weeks ago...."
+        },
+        {
+          "title": "Will County Coroner’s Office employees raise concerns about work environment",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/will-county-coroners-office-employees-raise-concerns-about-work-environment/",
+          "summary": "Members of the Will County Coroner’s Office raised concerns about their work environment and the leadership of Coroner Laurie Summers\nThe post Will County Coron..."
+        },
+        {
+          "title": "2027 Skywatching Guide: Meteors, Massive Asteroid Flyby, Planetary Parades",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/2027-skywatching-guide-meteors-massive-asteroid-flyby-planetary-parades?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "An asteroid this big hasn’t buzzed Earth since 1918. The 2027 skywatching guide also features two supermoons and a seasonal blue moon...."
+        },
+        {
+          "title": "For Naperville’s Jean Evans, scouting was always about giving back",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/for-napervilles-jean-evans-scouting-was-always-about-giving-back/",
+          "summary": "Girl Scout troop leader. Reservation board member. Keeper of the keys. These are just some of the titles Naperville resident\nThe post For Naperville’s Jean Evan..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "With buses, brats and beers, these Bears fans take tailgating to the next level",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/sports/2026/12/25/tailgating-bus-third-and-short-soldier-field-south-lot-holiday-touchdown",
+          "summary": "The blue-and-orange bus roaring down Ashland Avenue is 18 feet long, just under half the size of a standard CTA bus. No one would mistake it for school property..."
+        },
+        {
+          "title": "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/\n      ",
+          "summary": "A U.S. Navy warship was seen sailing toward Cuba, as the Trump administration has been increasingly discussing possible military action against the island natio..."
+        },
+        {
+          "title": "Bears beat Packers 21-19 in Christmas thriller",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/bears-report/bears-beat-packers-21-19-in-christmas-thriller/",
+          "summary": "CHICAGO — The Bears got their revenge on Christmas Day by beating the Packers 21-19 in a thriller and clinched a playoff spot for the second year in a row. Chic..."
+        },
+        {
+          "title": "Tourists and locals celebrate Christmas Day in downtown Chicago",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-area-christmas-events-draws-tourists-locals-millennium-park-michigan-avenue-day/20196447/\n      ",
+          "summary": "Tourists and locals spent part of Christmas Day in Millennium Park as crowds gathered downtown and along Michigan Avenue to celebrate and enjoy the holiday...."
+        },
+        {
+          "title": "55K pounds of frozen Home Run Inn pizzas recalled over orange plastic",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/55k-pounds-of-frozen-home-run-inn-pizzas-recalled-over-orange-plastic/",
+          "summary": "WASHINGTON — Over 55,000 pounds of Home Run Inn combo sausage and pepperoni pizzas have been recalled due to orange plastic being discovered. The frozen pizzas ..."
+        },
+        {
+          "title": "Chicago-area company recalling more than 55,000 pounds of Home Run Inn frozen pizzas",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/home-run-inn-pizza-recall-alert-chicago-area-company-recalling-more-55000-pounds-frozen-pizzas-due-plastic-usda-says/20196549/\n      ",
+          "summary": "Home Run Inn is recalling more than 55,000 pounds of frozen pizzas. The USDA says they may be contaminated with plastic...."
+        },
+        {
+          "title": "50 Navy recruits get special Christmas through Adopt-a-Sailor Program",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/south-suburbs/50-navy-recruits-get-special-christmas-through-adopt-a-sailor-program/",
+          "summary": "TINLEY PARK, Ill. — A group of 50 Navy recruits from Naval Station Great Lakes received a special Christmas surprise. Through the Adopt-a-Sailor Program, the gr..."
+        },
+        {
+          "title": "Man fatally shot in South Austin, Chicago police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-shooting-man-fatally-shot-north-laporte-avenue-south-austin-police-say/20196525/\n      ",
+          "summary": "A man died after being shot Friday evening on the city's West Side, Chicago police said...."
+        }
+      ],
+      "national": [
+        {
+          "title": "Ahead of 2028, Vance navigates the VP trap",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+          "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance...."
+        },
+        {
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far...."
+        },
+        {
+          "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+          "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported...."
+        },
+        {
+          "title": "US warship spotted headed for Cuba",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+          "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area...."
+        },
+        {
+          "title": "How one family went from auto shop owners to environmental campaigners",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+          "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law...."
+        },
+        {
+          "title": "Bruce Willis' wife calls for US dementia registry",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+          "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line...."
+        },
+        {
+          "title": "Ukrainian mother determined to keep holiday spirit despite war",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+          "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children...."
+        },
+        {
+          "title": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
+          "summary": "Nobody has ever done family time on Christmas quite like LeBron and Bronny James did..."
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "2026-12-25",
       "dateLabel": "Friday, December 25, 2026",
       "publishedAt": "6:00 AM CT",
@@ -4537,5 +4675,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T11:16:28.783Z"
+  "lastUpdated": "2026-12-26T10:39:21.767Z"
 }
