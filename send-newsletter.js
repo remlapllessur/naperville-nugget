@@ -4,6 +4,7 @@ const BREVO_API_KEY = process.env.BREVO_API_KEY;
 const BREVO_LIST_ID = Number(process.env.BREVO_LIST_ID || 0);
 const SENDER_EMAIL = process.env.NEWSLETTER_FROM_EMAIL || 'editor@napervillenugget.com';
 const SENDER_NAME = process.env.NEWSLETTER_FROM_NAME || 'The Naperville Nugget';
+const REPLY_TO_EMAIL = process.env.NEWSLETTER_REPLY_TO_EMAIL || SENDER_EMAIL;
 const SITE_URL = 'https://napervillenugget.com/';
 
 function escapeHtml(str = '') {
@@ -101,6 +102,7 @@ async function run() {
       name: `Nugget ${edition.id}`,
       subject,
       sender: { name: SENDER_NAME, email: SENDER_EMAIL },
+      replyTo: REPLY_TO_EMAIL,
       type: 'classic',
       htmlContent,
       recipients: { listIds: [BREVO_LIST_ID] }
