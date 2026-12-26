@@ -32,6 +32,22 @@ const FEEDS = {
   ]
 };
 
+async function verifyLink(url, fallbackUrl) {
+  try {
+    const res = await fetch(url, {
+      method: 'HEAD',
+      redirect: 'follow',
+      signal: AbortSignal.timeout(6000),
+      headers: { 'User-Agent': BROWSER_UA }
+    });
+    if (res.ok) {
+      return { ok: true, finalUrl: res.url || url, status: res.status };
+    }
+    return { ok: false, finalUrl: fallbackUrl, status: res.status };
+  } catch (err) {
+    return { ok: false, finalUrl: fallbackUrl, status: err.message };
+  }
+}
 function normalizeUrl(rawUrl = '') {
   try {
     const u = new URL(rawUrl.trim());
@@ -279,8 +295,30 @@ async function run() {
   db.editions = db.editions.slice(0, 365);
   db.lastUpdated = now.toISOString();
 
+  const linkChecks = [
+    { name: 'Metra BNSF', url: 'https://metra.com/train-lines/bnsf', fallback: 'https://metra.com/' },
+    { name: 'Metra Tracker', url: 'https://metra.com/train-tracker', fallback: 'https://metra.com/' }
+  ];
+
+  const brokenLinks = [];
+  db.links = {};
+
+  for (const link of linkChecks) {
+    const result = await verifyLink(link.url, link.fallback);
+    if (!result.ok) {
+      console.warn(`BROKEN LINK: ${link.name} (${link.url}) -> ${result.status}`);
+      brokenLinks.push(`${link.name}: ${link.url} (${result.status})`);
+      db.links[link.name] = result.finalUrl;
+    } else {
+      db.links[link.name] = result.finalUrl;
+    }
+  }
   fs.writeFileSync('news-data.json', JSON.stringify(db, null, 2));
   console.log(`Successfully updated news-data.json (local: ${local.length}, regional: ${regional.length}, national: ${national.length}, events: ${events.length})`);
+  if (brokenLinks.length > 0) {
+    console.error(`Action needed — broken dashboard links detected:\n${brokenLinks.join('\n')}`);
+    process.exit(1);
+  }
   process.exit(0);
 }
 
