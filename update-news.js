@@ -94,9 +94,9 @@ async function parseFeedSafe(url) {
 }
 
 async function fetchUpcomingEvents(displayDate) {
-  if (!GEMINI_API_KEY) return [];
-
-  const prompt = `Today is ${displayDate}. Find 6 real, verified upcoming public events happening in Naperville, Illinois over the next 7 days (concerts, festivals, markets, holiday lights, library programs, theater/North Central College shows, or park district events). Do NOT include news stories, crime reports, or past events.
+  // 1. Try Gemini + Google Search grounding first
+  if (GEMINI_API_KEY) {
+    const prompt = `Today is ${displayDate}. Find 6 real, verified upcoming public events happening in Naperville, Illinois over the next 7 days (concerts, festivals, markets, holiday lights, library programs, theater/North Central College shows, or park district events). Do NOT include news stories, crime reports, or past events.
 
 Return ONLY a valid JSON array of up to 6 objects with these exact keys:
 - "title": string (official event name)
@@ -104,37 +104,64 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
 - "url": string (direct event or organizer URL in Naperville, or "https://events.positivelynaperville.com/")
 - "summary": string (concise 1-line date, time, and Naperville venue/location, max 110 characters)`;
 
+    try {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+        method: 'POST',
+        signal: AbortSignal.timeout(25000),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          tools: [{ google_search: {} }],
+          generationConfig: { temperature: 0.2 }
+        })
+      });
+      if (!res.ok) {
+        const errBody = await res.text().catch(() => '');
+        console.warn(`fetchUpcomingEvents Gemini HTTP ${res.status}: ${errBody.slice(0, 200)}`);
+      } else {
+        const data = await res.json();
+        const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('') || '';
+        const cleaned = rawText.replace(/```json\s*/gi, '').replace(/```\s*/g, '').trim();
+        const match = cleaned.match(/\[[\s\S]*\]/);
+        if (match) {
+          const parsed = JSON.parse(match[0]);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            return parsed
+              .filter(ev => ev && ev.title && ev.summary)
+              .slice(0, 6)
+              .map(ev => ({
+                title: String(ev.title).trim(),
+                source: String(ev.source || 'Naperville Community Calendar').trim(),
+                url: String(ev.url || 'https://events.positivelynaperville.com/').trim(),
+                summary: String(ev.summary).trim()
+              }));
+          }
+        } else {
+          console.warn('fetchUpcomingEvents: Gemini returned no JSON array.');
+        }
+      }
+    } catch (err) {
+      console.warn('fetchUpcomingEvents Gemini error:', err.message);
+    }
+  } else {
+    console.warn('fetchUpcomingEvents: GEMINI_API_KEY is missing.');
+  }
+
+  // 2. Fallback: Google News RSS search for Naperville events (always fast & free)
   try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
-      method: 'POST',
-      signal: AbortSignal.timeout(15000),
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        tools: [{ google_search: {} }],
-        generationConfig: { temperature: 0.2 }
-      })
-    });
-    if (!res.ok) return [];
-    const data = await res.json();
-    const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('') || '';
-    const cleaned = rawText.replace(/```json\s*/gi, '').replace(/```\s*/g, '').trim();
-    const match = cleaned.match(/\[[\s\S]*\]/);
-    if (!match) return [];
-
-    const parsed = JSON.parse(match[0]);
-    if (!Array.isArray(parsed)) return [];
-
-    return parsed
-      .filter(ev => ev && ev.title && ev.summary)
-      .slice(0, 6)
-      .map(ev => ({
-        title: String(ev.title).trim(),
-        source: String(ev.source || 'Naperville Community Calendar').trim(),
-        url: String(ev.url || 'https://events.positivelynaperville.com/').trim(),
-        summary: String(ev.summary).trim()
-      }));
-  } catch {
+    const query = encodeURIComponent('"Naperville" (events OR "things to do" OR concert OR festival OR market OR library) when:14d');
+    const rssUrl = `https://news.google.com/rss/search?q=${query}&hl=en-US&gl=US&ceid=US:en`;
+    const feed = await parseFeedSafe(rssUrl);
+    const items = (feed.items || []).slice(0, 6).map(item => ({
+      title: (item.title || '').replace(/\s*-\s*[^-]+$/, '').trim(),
+      source: item.creator || item.source || 'Naperville Events',
+      url: item.link || 'https://events.positivelynaperville.com/',
+      summary: (item.contentSnippet || item.content || 'Click headline for event details.').replace(/<[^>]*>/g, '').trim().slice(0, 140)
+    })).filter(ev => ev.title);
+    console.log(`fetchUpcomingEvents RSS fallback returned ${items.length} items.`);
+    return items;
+  } catch (err) {
+    console.warn('fetchUpcomingEvents RSS fallback error:', err.message);
     return [];
   }
 }
