@@ -2,9 +2,13 @@ name: 6AM Naperville Briefing Update
 
 on:
   schedule:
-    - cron: '10 10 * * *' # 5:10 AM CST / 6:10 AM CDT (Primary)
-    - cron: '35 10 * * *' # 5:35 AM CST / 6:35 AM CDT (Backup if GitHub queue delays first run)
+    - cron: '50 11 * * *' # 5:50 AM CST / 6:50 AM CDT (Primary)
+    - cron: '15 12 * * *' # 6:15 AM CST / 7:15 AM CDT (Backup; skipped by Brevo check if already sent)
   workflow_dispatch:
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
 
 permissions:
   contents: write
