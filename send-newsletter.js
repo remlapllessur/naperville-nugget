@@ -73,6 +73,18 @@ function buildEmailHtml(edition, links = {}) {
 </html>`;
 }
 
+async function alreadySentCampaign(campaignName) {
+  const res = await fetch('https://api.brevo.com/v3/emailCampaigns?limit=15&sort=desc', {
+    signal: AbortSignal.timeout(10000),
+    headers: { 'api-key': BREVO_API_KEY }
+  });
+  if (!res.ok) return false;
+  const data = await res.json();
+  return (data.campaigns || []).some(
+    c => c.name === campaignName && ['sent', 'queued', 'inProcess'].includes(c.status)
+  );
+}
+
 async function run() {
   if (!BREVO_API_KEY || !BREVO_LIST_ID) {
     console.log('Skipping newsletter send: BREVO_API_KEY or BREVO_LIST_ID not configured.');
@@ -83,6 +95,14 @@ async function run() {
   const edition = db.editions?.[0];
   if (!edition) {
     console.log('Skipping newsletter send: no edition found in news-data.json.');
+    process.exit(0);
+  }
+
+  const campaignName = `Nugget ${edition.id}`;
+
+  // 0. Prevent duplicate sends when backup cron or manual run fires
+  if (await alreadySentCampaign(campaignName)) {
+    console.log(`Skipping newsletter send: campaign "${campaignName}" was already sent.`);
     process.exit(0);
   }
 
@@ -98,7 +118,7 @@ async function run() {
       'Content-Type': 'application/json'
     },
     body: JSON.stringify({
-      name: `Nugget ${edition.id}`,
+      name: campaignName,
       subject,
       sender: { name: SENDER_NAME, email: SENDER_EMAIL },
       replyTo: REPLY_TO_EMAIL,
