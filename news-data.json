@@ -1,6 +1,181 @@
 {
   "editions": [
     {
+      "id": "2026-12-27",
+      "dateLabel": "Sunday, December 27, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "District 203 hits pause button on IT capital spending",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/district-203-hits-pause-button-on-it-capital-spending/",
+          "summary": "Decisions concerning Naperville School District 203’s short- and long-range information technology capital spending plans are on hold until early 2027\nThe post ..."
+        },
+        {
+          "title": "'Nightmare' Convicted Killer Freed | Boy Gets Dad's Kidney | Bar Investigated In Firefighter's Death: IL News",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/nightmare-convicted-killer-freed-boy-gets-dads-kidney-bar-investigated?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "2 dead in separate Christmas Eve fires | Lucky lotto winners split prize | Liquid thrown on movie-goers | 2 rescued from icy lake..."
+        },
+        {
+          "title": "Breaking Up With A Friend Without Breaking Their Heart [The Question]",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/complicated-ethics-ending-friendship-question?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "There hasn’t been a falling out, but the friendship has run its course. Is an honest conversation kinder than quietly drifting away?..."
+        },
+        {
+          "title": "Best Places To Live, Work And Play In IL: 2026 Recap",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/best-places-live-work-play-il-2026-recap?utm_source=article-mostrecent&utm_medium=rss&utm_term=home%20%26%20garden&utm_campaign=recirc&utm_content=aol",
+          "summary": "Numerous Illinois towns, activities, and more were included on various \"best of\" lists throughout 2026...."
+        },
+        {
+          "title": "IL Best Hospitals For 2026: See Full List",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/il-best-hospitals-2026-see-full-list?utm_source=article-mostrecent&utm_medium=rss&utm_term=health%20%26%20fitness&utm_campaign=recirc&utm_content=aol",
+          "summary": "These are the Illinois hospitals that earned national recognition in 2026...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "'There is video evidence' of fatal police shooting of Katie Timmerman in Oregon, police chief says",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/is-video-evidence-fatal-police-shooting-katie-timmerman-oregon-chief-says/20198896/\n      ",
+          "summary": "\"Video evidence\" exists of the fatal police shooting last week of a 26-year-old Katie Timmerman in Burns, Oregon, police said Saturday...."
+        },
+        {
+          "title": "'It was a hate crime': Anti-Muslim message left at Bolingbrook businesses on Christmas Day sparks outrage",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/southwest-suburbs/anti-muslim-message-left-at-bolingbrook-businesses/",
+          "summary": "Two businesses owned by Muslims in suburban Bolingbrook were targeted with a disturbing message on Christmas Day, prompting civil rights organizations to call f..."
+        },
+        {
+          "title": "Chicago police investigate after Packers fan assaulted following loss to Bears at Soldier Field",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-police-investigation-underway-green-bay-packers-fan-assaulted-following-loss-bears-soldier-field/20198659/\n      ",
+          "summary": "Chicago police are investigating a Christmas Day fight outside Soldier Field that was captured on video and widely circulated on social media...."
+        },
+        {
+          "title": "Sunday forecast: Morning rain gives way to partly sunny skies",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/weather/chicago-weather-sunday-12272026/",
+          "summary": "Sunday will start with a few showers, but conditions are expected to improve as the day goes on...."
+        },
+        {
+          "title": "Illinois beats North Carolina in Duke's Mayo Bowl, earning head coach Bret Bielema mayonnaise bath",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/college-football-illinois-beats-north-carolina-35-14-dukes-mayo-bowl-earning-head-coach-bret-bielema-mayonnaise-bath/20198390/\n      ",
+          "summary": "Illinois coach Bret Bielema thought he was prepared for having a five-gallon bucket of mayonnaise dumped over his head after defeating North Carolina 35-14 in t..."
+        },
+        {
+          "title": "Is it time to rethink your social media habits in 2027?",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/is-it-time-to-rethink-your-social-media-habits-in-2027/",
+          "summary": "Improving finances, losing weight and getting better sleep are the top three New Year’s resolutions for 2027, according to a Forbes survey. At the bottom of the..."
+        },
+        {
+          "title": "Polar Express-inspired holiday train exhibit draws families to Pullman National Historical Park",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-area-christmas-events-polar-express-inspired-holiday-train-exhibit-draws-families-pullman-national-historical-park/20198160/\n      ",
+          "summary": "The magic of the holidays is coming alive at Pullman National Historical Park this weekend, where families are stepping into a world inspired by the beloved hol..."
+        },
+        {
+          "title": "Bears think Logan Jones will improve after making a couple of errant snaps in his 1st NFL start",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/sports/bears-think-logan-jones-will-improve-after-making-a-couple-of-errant-snaps-in-his-1st-nfl-start/",
+          "summary": "CHICAGO (AP) — Logan Jones made his first NFL start for the Chicago Bears in a Christmas Day game with playoff implications. Against the Green Bay Packers, too...."
+        }
+      ],
+      "national": [
+        {
+          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+          "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading ex..."
+        },
+        {
+          "title": "Bruce Willis' wife calls for US dementia registry",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+          "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line...."
+        },
+        {
+          "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+          "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10...."
+        },
+        {
+          "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
+          "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon...."
+        },
+        {
+          "title": "The president is now in charge of picking the head of the Copyright Office",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+          "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and case..."
+        },
+        {
+          "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+          "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?..."
+        },
+        {
+          "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+          "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put ..."
+        },
+        {
+          "title": "Four killed, including three children, in stabbing in Florida apartment",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+          "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, polic..."
+        }
+      ],
+      "events": [
+        {
+          "title": "What’s happening in the Naperville area this week",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYVlueUVERE5WSy1hRnBRS0pYdTNweGdhMHVxUGZDY0ZlcW83bzd0eV9PZUMxLVRLeWdyZXBDX2dFRmdRY2l0X25tbXgzTklpUlRoMW91Wl9WTHFfWGdZM015WnlOZ9IBa0FVX3lxTFB0NXNRZUFqLTBaX0J5Vk44U1hXZXNHSG1MTThqNUxDbmliS1BIdC13VTMtdmt0UjhDWFJjbXhWZjVJeGoyUU1xcHppOVpUSUR6ajd5REZJTTZEUFJJMVJEVEZ4TnA2c3JXbzVF?oc=5",
+          "summary": "What’s happening in the Naperville area this week  NCTV17"
+        },
+        {
+          "title": "Things To Do in Naperville Christmas Weekend: Dec. 25–27",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnhuU2tiNE1pTk9MVTBydFhOdlhoRVk3QUd5dE9xMlY1alRoOGI3VmVDQ0NwdmRmZzJMTXl0V24zNDhSUk13QWtJT2VGeWlqZmRmeWJHZEdKcDFENmdWSTN4aG1YOHV3UzJWeTkwaXE1eGRzRzRxbk9OSnI5bV9iTllTN1BsX0FSZUtTOEhXa2hleThmZW9CNVM4RGlGZ3dEc3VfWG9XZVRqV0xFQ0E?oc=5",
+          "summary": "Things To Do in Naperville Christmas Weekend: Dec. 25–27  Positively Naperville"
+        },
+        {
+          "title": "Family-Friendly 2027 New Year's Events Around Naperville",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSU11Q3R5THMzRGhsdm5GWnR0Q240SlRVOTBPRkpOc2lYR2dyV2ZqU1ZzYXBTaS1lczU3Z3U3SDNycnNpLXNTZnZKRkJNbkppRjM2NXkwWkJNSXBxOFB3ajlMVnNoWi0tMl90a282ZjZrbDg1X0VGR1Vvb0FYb0kyN1BvUXdCVzNZT2oydUF0bnFCT3hzYnFkddIBqgFBVV95cUxOaUMxTGR5OTdEOEdsLU5ZZThkNjh6RkpNNVAyRDBSOENMN3NwVHlZMjRrakZmR1lNX2x4bDdYWkllTkRfUTlIX0FGeFBkQmtSMDVNRzhOUXR3Mk9Bc1U4OHc2ZzBvWE0yYlJyN2VNNk9hZmlJR09hLURzaDExY3puMFlDUVlTdENiSXlOX3JNLTBneV9fMk1jSmpQWHppLU14VHBtc0FXdV83UQ?oc=5",
+          "summary": "Family-Friendly 2027 New Year's Events Around Naperville  Patch"
+        },
+        {
+          "title": "Naperville library launches 30-day winter reading challenge",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQllnejFySnl3QmczeDVPR3VoQ01VaU95SUtBMmJ3WTBLbVJEbmVnaEU0YjJqVTZaSk1iRmtrZldQR3B0UnM5b3RmS2tmalRsTndnNklqTzhORGJCRm9XQXFaMjUxZ054R2xRTXlqOUN3LW1pa2d6U1RnRm9GdmcxNHJncEFKVUNUenU0QzMzVkRpT182eGpFRmlMSC1PM2cyRVE?oc=5",
+          "summary": "Naperville library launches 30-day winter reading challenge  napertoday.com"
+        },
+        {
+          "title": "Naperville’s Alleluia! Lutheran offers family-friendly Christmas Eve worship",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDQwNzA5Q0gzcVN4T0xXNUs5N2VQOXR1SGx4WmtPck5OVHRtUHRyNmw0dTZvZ3RGQWZDQWhWNDhvd3VWOHZqd3RMMU5ZNHhpWWQ3WWNHTTA2YnJIWmVzVlF2TXBoUFllX19lbWhEZVNlVTNtekhSeEQxbDR2MUs5bFVtYmJQSjAzeG8zXzZ0U0ZjNGhyVzdIVkZiLTg3N2xacExmTEdCZmlBSE9ob2xJTEtxNnU?oc=5",
+          "summary": "Naperville’s Alleluia! Lutheran offers family-friendly Christmas Eve worship  Daily Herald"
+        },
+        {
+          "title": "One for the Books: So many good books in 2026 — here are a few of the best",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkpZcktQREl5V0xFcXRyUnN1blM5SFd5dGh1eEFoLXNBTS0yV1c1dkNSRm9UNWV4R25JSVFTdUtkZERLUjBtT1gzb3pxRDUxcEwwb1hIbTQ0SnVGeTdnVEJla05XbDRRTWxCTkpaWHA3V2daYWZTc09fejlvaHJLb2VHaw?oc=5",
+          "summary": "One for the Books: So many good books in 2026 — here are a few of the best  Chicago Tribune"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26",
       "dateLabel": "Saturday, December 26, 2026",
       "publishedAt": "6:00 AM CT",
@@ -4712,7 +4887,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T22:35:09.269Z",
+  "lastUpdated": "2026-12-27T10:40:18.992Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
