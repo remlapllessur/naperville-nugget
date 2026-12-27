@@ -66,8 +66,7 @@ function buildEmailHtml(edition, links = {}) {
       </div>
 
       <div style="background:#f1f5f9;padding:14px 24px;font-size:12px;color:#64748b;text-align:center;">
-        Morning Sponsor slot available • <a href="${SITE_URL}privacy.html" style="color:#475569;">Privacy &amp; Ads</a><br>
-        {{ unsubscribe }}
+        Morning Sponsor slot available • <a href="${SITE_URL}privacy.html" style="color:#475569;">Privacy &amp; Ads</a>
       </div>
     </div>
   </body>
