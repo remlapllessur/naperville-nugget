@@ -1,5 +1,7 @@
 /* Naperville Nugget clock enhancement. No third-party scripts or API keys. */
 (() => {
+  // Remove any legacy gas-price card left by an earlier dashboard script.
+  document.getElementById('nuggetGas')?.remove();
   const style = document.createElement('style');
   style.textContent = `
     .dashboard-top { grid-template-columns: minmax(160px,.72fr) minmax(0,1.15fr) minmax(0,1fr); }
