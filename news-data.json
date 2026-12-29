@@ -1,6 +1,199 @@
 {
   "editions": [
     {
+      "id": "2026-12-29",
+      "dateLabel": "Tuesday, December 29, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Ray Graham Association provides person-centered services",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/spotlight/ray-graham-association-provides-person-centered-services/",
+          "summary": "Ray Graham Association is a nonprofit that has supported children and adults with intellectual and developmental disabilities since 1950. Based\nThe post Ray Gra..."
+        },
+        {
+          "title": "Last Chance to See Illumination at The Morton Arboretum Before Jan. 2",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/29/morton-arboretum-illumination-last-chance-jan-2/164143",
+          "summary": "One week left: The Morton Arboretum's Illumination closes Sat., Jan. 2, with a final Dog Admission Night Fri., Jan. 1...."
+        },
+        {
+          "title": "Bubble Bash To Welcome 2027 With Kid-Friendly Fun",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/bubble-bash-welcome-2027-kid-friendly-fun?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "DuPage Children's Museum's Bubble Bash features live music, craft projects and a confetti and bubble countdown at noon...."
+        },
+        {
+          "title": "Naperville blood donation center seeking type O donors during shortage",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-blood-donation-center-seeking-type-o-donors-during-shortage/",
+          "summary": "A Naperville blood donation center said it is in need of type O donors this winter. Vitalant, which supplies blood\nThe post Naperville blood donation center see..."
+        },
+        {
+          "title": "Knoch Knolls Nature Center Plans Free Nature Discovery Days",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/29/knoch-knolls-nature-center-plans-free-nature-discovery-days/164138",
+          "summary": "The Naperville Park District’s Knoch Knolls Nature Center will host three free, self-guided Nature Discovery Days themes this winter: “Swirling Snowflakes,” “Wi..."
+        },
+        {
+          "title": "Frozen Pizzas Recalled In IL Due To 'Possible Foreign Contamination'",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/frozen-pizzas-recalled-due-possible-foreign-contamination?utm_source=article-mostrecent&utm_medium=rss&utm_term=business&utm_campaign=recirc&utm_content=aol",
+          "summary": "The Chicago-based company recalled more than 55,000 pounds of frozen pizza after customers reported orange plastic in their pizzas...."
+        },
+        {
+          "title": "Naperville program provides safe disposal for prescription drugs",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-program-provides-safe-disposal-for-prescription-drugs/",
+          "summary": "Unused prescriptions at home? The Naperville Fire Department has a solution. “Our prescription drug drop-off program was started in 2014,\nThe post Naperville pr..."
+        },
+        {
+          "title": "KidsMatter and Park District Host Free Community Job Fair Jan. 2",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/29/naperville-community-job-fair-jan-2-2027/164135",
+          "summary": "Meet local employers and get free resume and interview help at the KidsMatter and Naperville Park District Community Job Fair, 10AM to 1PM Sat., Jan. 2, at the ..."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Black churches once fought anti-literacy laws. The Black Boy Lit Campaign keeps the legacy of learning alive",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/29/black-churches-anti-literacy-laws-black-boy-lit-campaign-learning-reading",
+          "summary": "There was a time when it was illegal for Black people in America to learn and to know how to read and write. Before the Civil War, anti-literacy laws were adopt..."
+        },
+        {
+          "title": "From deputy to lieutenant: Christian Mitchell set to take reins as Pritzker’s No. 2",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/from-deputy-to-lieutenant-christian-mitchell-set-to-take-reins-as-pritzkers-no-2/",
+          "summary": "Christian Mitchell elevated as Stratton moves to U.S. Senate, Pritzker eyes 2028..."
+        },
+        {
+          "title": "Chicago faces deadline to pass budget Tuesday to avoid government shutdown",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-city-council-meets-tuesday-facing-deadline-pass-budget-avoid-government-shutdown/20204010/\n      ",
+          "summary": "Tuesday is the final chance for Chicago city leaders to get a budget approved and avoid a government shutdown...."
+        },
+        {
+          "title": "CPD: 2 men sought in attack after Christmas Day Bear-Packers game outside Soldier Field",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/cpd-2-men-sought-in-attack-after-christmas-day-bear-packers-game-outside-soldier-field/",
+          "summary": "Chicago police are investigating an attack on a Packers fan that occurred outside Soldier Field following the Bears-Packers game on Christmas Day...."
+        },
+        {
+          "title": "Only Murders in the Building heads to London in Season 6",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/murders-building-heads-london-season-6/20130100/\n      ",
+          "summary": "Season six of \"Only Murders in the Building\" heads overseas as the story moves from New York to London...."
+        },
+        {
+          "title": "City Council set to meet again Tuesday to try to break stalemate over 2027 budget",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/city-council-to-meet-sunday-as-time-ticks-down-toward-deadline-to-pass-2027-city-budget/",
+          "summary": "Consider this the final innings of a multibillion-dollar baseball game as city leaders try to break the stalemate over the 2027 city budget with just one day le..."
+        },
+        {
+          "title": "Baby Jesus statue stolen from Catholic League Nativity scene in Central Park; NYPD investigating as hate crime",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/baby-jesus-statue-stolen-catholic-league-nativity-scene-central-park-nypd-investigating-hate-crime/20204623/\n      ",
+          "summary": "A hate crime investigation is underway after a statue of baby Jesus was stolen from a Nativity scene in Central Park...."
+        },
+        {
+          "title": "Man on scooter wanted for groping, punching people throughout North Side",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/man-on-scooter-wanted-for-groping-punching-people-throughout-north-side/",
+          "summary": "CHICAGO — A man on a scooter is wanted for groping and punching people earlier this month on the North Side. Chicago police issued a community alert Monday and ..."
+        }
+      ],
+      "national": [
+        {
+          "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+          "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 y..."
+        },
+        {
+          "title": "Watch: People elated and dancing in Miami's Little Havana",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
+          "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba...."
+        },
+        {
+          "title": "Is $20,000 in credit card debt enough to consider bankruptcy?",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/is-20000-credit-card-debt-enough-to-consider-bankruptcy/",
+          "summary": "Bankruptcy could offer a way out of $20,000 in credit card debt, but there are trade-offs to weigh before filing...."
+        },
+        {
+          "title": "Cuba live updates: UN Security Council meeting on Cuba underway",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+          "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"..."
+        },
+        {
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year..."
+        },
+        {
+          "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+          "summary": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict...."
+        },
+        {
+          "title": "How travel insurance and credit card coverage compares",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/travel-insurance-vs-credit-card-coverage/",
+          "summary": "Credit cards may not cover all of your potential travel costs. Here's how travel insurance can help fill the gap...."
+        },
+        {
+          "title": "More than 500,000 without power in Northeast",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997",
+          "summary": "More than 500,000 customers from Virginia to Maine remained without power early Tuesday as a nor'easter continued to spin over New England...."
+        }
+      ],
+      "events": [
+        {
+          "title": "Things To Do in Naperville Christmas Weekend: Dec. 25–27",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnhuU2tiNE1pTk9MVTBydFhOdlhoRVk3QUd5dE9xMlY1alRoOGI3VmVDQ0NwdmRmZzJMTXl0V24zNDhSUk13QWtJT2VGeWlqZmRmeWJHZEdKcDFENmdWSTN4aG1YOHV3UzJWeTkwaXE1eGRzRzRxbk9OSnI5bV9iTllTN1BsX0FSZUtTOEhXa2hleThmZW9CNVM4RGlGZ3dEc3VfWG9XZVRqV0xFQ0E?oc=5",
+          "summary": "Things To Do in Naperville Christmas Weekend: Dec. 25–27  Positively Naperville"
+        },
+        {
+          "title": "What’s happening in the Naperville area this week",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYVlueUVERE5WSy1hRnBRS0pYdTNweGdhMHVxUGZDY0ZlcW83bzd0eV9PZUMxLVRLeWdyZXBDX2dFRmdRY2l0X25tbXgzTklpUlRoMW91Wl9WTHFfWGdZM015WnlOZ9IBa0FVX3lxTFB0NXNRZUFqLTBaX0J5Vk44U1hXZXNHSG1MTThqNUxDbmliS1BIdC13VTMtdmt0UjhDWFJjbXhWZjVJeGoyUU1xcHppOVpUSUR6ajd5REZJTTZEUFJJMVJEVEZ4TnA2c3JXbzVF?oc=5",
+          "summary": "What’s happening in the Naperville area this week  NCTV17"
+        },
+        {
+          "title": "Family-Friendly 2027 New Year's Events Around Naperville",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSU11Q3R5THMzRGhsdm5GWnR0Q240SlRVOTBPRkpOc2lYR2dyV2ZqU1ZzYXBTaS1lczU3Z3U3SDNycnNpLXNTZnZKRkJNbkppRjM2NXkwWkJNSXBxOFB3ajlMVnNoWi0tMl90a282ZjZrbDg1X0VGR1Vvb0FYb0kyN1BvUXdCVzNZT2oydUF0bnFCT3hzYnFkddIBqgFBVV95cUxOaUMxTGR5OTdEOEdsLU5ZZThkNjh6RkpNNVAyRDBSOENMN3NwVHlZMjRrakZmR1lNX2x4bDdYWkllTkRfUTlIX0FGeFBkQmtSMDVNRzhOUXR3Mk9Bc1U4OHc2ZzBvWE0yYlJyN2VNNk9hZmlJR09hLURzaDExY3puMFlDUVlTdENiSXlOX3JNLTBneV9fMk1jSmpQWHppLU14VHBtc0FXdV83UQ?oc=5",
+          "summary": "Family-Friendly 2027 New Year's Events Around Naperville  Patch"
+        },
+        {
+          "title": "Naperville library launches 30-day winter reading challenge",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQllnejFySnl3QmczeDVPR3VoQ01VaU95SUtBMmJ3WTBLbVJEbmVnaEU0YjJqVTZaSk1iRmtrZldQR3B0UnM5b3RmS2tmalRsTndnNklqTzhORGJCRm9XQXFaMjUxZ054R2xRTXlqOUN3LW1pa2d6U1RnRm9GdmcxNHJncEFKVUNUenU0QzMzVkRpT182eGpFRmlMSC1PM2cyRVE?oc=5",
+          "summary": "Naperville library launches 30-day winter reading challenge  napertoday.com"
+        },
+        {
+          "title": "New Year’s Eve in Naperville: Your 2026 Guide",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYk5KdHBIRkx0U0habjl5LWVaTzJLU1QyMF9aUmhMN3JuTnlqRE9NSURpYWtWWTlrWWx0cVlzdWYwbXltbFpJc0piaTFHckdxRS1XbldKQ1ZKUUxNSlgzcF9VeUpaaVlpWXo0UUh6dWFfbFNGTDczYUdnZWNVU2VVSHN1OERNaklZcVhMal80Z0xtdTlV?oc=5",
+          "summary": "New Year’s Eve in Naperville: Your 2026 Guide  Positively Naperville"
+        },
+        {
+          "title": "Naperville shooting: Gerald Miller Jr. dies after killing wife Chequita Vaughn, daughter, injuring son on Fairway Dr., police say",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOGpRTnhQY2ZvdlRyT3NYQkRFdUNpOHl4YkNFM0swUl8zQUFVazBXVVV1ejNTdWVrbDNPcC1mYlVIeWlLWHc0ZGYyTGNrOHQ2Z3Nzd1ZBSVM0dEFxUXAwcW9XbXlBNzJUVWVDT2R5djF3Zzl4WVRFeGlxNTdGd2g3SFdnTU5HdndURjZLWmJZdVUzM2VGd0xqNW1Ld0FlLVVkZWFSM0QxWk5IQjBtYWt5MkxWRE5Vb3d0dGFyR042NE9wTHpvQzg2bDJ3ckJVN2l5a3puUzMxTkZNTGwxRGdzbk8ycTNhdGVx0gHuAUFVX3lxTE1qcF9xU2pSNGZ2Vk9iR0lJeXd0b1RKZ1ZCVUVEVHV1YndTTUFxcU9kcm1aZEx5bHpFZ1FvY2p1MUdTb3ZwWnBSOFpZWEdENzI3MGRqdDkwQVIwMVVvRVhjWEdOc0tRYnJKcDBxbmlFaHFfRWkyZVN1UHFPd1N1ZElOak1zME1McXdTdGZ1dWwxTWdqMXRTbFR6R0IwTzhaeXJSMzFRY1BKYXNZQ2hpNE1GbnR0Z2NxMlRCbHF0bm9aejZGRmZEWFVpX0xGZkFnNERIXzVlMUVmRHRPVTU5N0djVHdWWE51eTFaR0ZFY3c?oc=5",
+          "summary": "Naperville shooting: Gerald Miller Jr. dies after killing wife Chequita Vaughn, daughter, injuring son on Fairway Dr., police say  ABC7 Chic"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28",
       "dateLabel": "Monday, December 28, 2026",
       "publishedAt": "6:00 AM CT",
@@ -5080,7 +5273,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-28T22:07:20.332Z",
+  "lastUpdated": "2026-12-29T17:03:07.681Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
