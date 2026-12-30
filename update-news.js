@@ -93,14 +93,153 @@ async function parseFeedSafe(url) {
   return parser.parseString(xml);
 }
 
-async function fetchUpcomingEvents(displayDate) {
+const NON_EVENT_PATTERN = /\b(shooting|shot|killed|killing|murder|homicide|arrest|arrested|charged|crash|collision|fatal|obituary|dies|dead|suspect|police say|sentenced|lawsuit|indicted)\b/i;
+
+function normalizeSource(source = '') {
+  return source.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+// Build a lookup of events published in the last N editions to reduce day-to-day repetition
+function getRecentEventHistory(db, todayId, days = 4) {
+  const seen = new Set();
+  const recentTitles = [];
+  const recentEditions = (db.editions || [])
+    .filter(e => e.id !== todayId)
+    .slice(0, days);
+
+  for (const ed of recentEditions) {
+    for (const ev of ed.events || []) {
+      if (ev.url) seen.add(`url:${normalizeUrl(ev.url)}`);
+      if (ev.title) {
+        const key = `title:${normalizeTitle(ev.title)}`;
+        if (!seen.has(key)) {
+          recentTitles.push(ev.title.trim());
+        }
+        seen.add(key);
+      }
+    }
+  }
+  return { seen, recentTitles: recentTitles.slice(0, 18) };
+}
+
+function selectDiverseEvents(candidates = [], recentEventSeen = new Set(), maxItems = 6) {
+  const cleaned = [];
+  const batchSeen = new Set();
+
+  for (const ev of candidates) {
+    if (!ev || !ev.title) continue;
+    const title = String(ev.title).trim();
+    const summary = String(ev.summary || '').trim();
+    if (!title || NON_EVENT_PATTERN.test(`${title} ${summary}`)) continue;
+
+    const url = String(ev.url || 'https://events.positivelynaperville.com/').trim();
+    const source = String(ev.source || 'Naperville Community Calendar').trim();
+    const titleKey = `title:${normalizeTitle(title)}`;
+    const urlKey = `url:${normalizeUrl(url)}`;
+    if (batchSeen.has(titleKey) || batchSeen.has(urlKey)) continue;
+
+    batchSeen.add(titleKey);
+    batchSeen.add(urlKey);
+    cleaned.push({ title, source, url, summary, titleKey, urlKey });
+  }
+
+  const picked = [];
+  const pickedKeys = new Set();
+  const sourceCounts = new Map();
+
+  const tryAdd = (allowRecent, maxPerSource) => {
+    for (const ev of cleaned) {
+      if (picked.length >= maxItems) break;
+      if (pickedKeys.has(ev.titleKey)) continue;
+
+      const isRecent = recentEventSeen.has(ev.titleKey) || recentEventSeen.has(ev.urlKey);
+      if (!allowRecent && isRecent) continue;
+
+      const srcKey = normalizeSource(ev.source) || 'other';
+      const count = sourceCounts.get(srcKey) || 0;
+      if (count >= maxPerSource) continue;
+
+      pickedKeys.add(ev.titleKey);
+      sourceCounts.set(srcKey, count + 1);
+      picked.push({
+        title: ev.title,
+        source: ev.source,
+        url: ev.url,
+        summary: ev.summary
+      });
+    }
+  };
+
+  // Pass 1: fresh events, max 1 per source/venue for maximum diversity
+  tryAdd(false, 1);
+  // Pass 2: fresh events, allow up to 2 per source if needed
+  tryAdd(false, 2);
+  // Pass 3: backfill with recent events only if fewer than maxItems fresh events were found
+  tryAdd(true, 2);
+
+  return picked;
+}
+
+const EVENT_RSS_QUERIES = [
+  '"Naperville" (concert OR "live music" OR theater OR symphony OR "North Central College" OR Wentz OR exhibit) when:7d',
+  '"Naperville" ("Naperville Public Library" OR "Park District" OR "Naper Settlement" OR "DuPage Children\'s Museum" OR workshop OR storytime) when:7d',
+  '"Naperville" (festival OR market OR "Downtown Naperville" OR Riverwalk OR fundraiser OR 5K OR parade OR "things to do") when:7d',
+  '"Naperville" ("this weekend" OR "upcoming events" OR "family-friendly" OR trivia OR "open house") when:7d'
+];
+
+async function fetchEventsRssFallback(recentEventSeen) {
+  const buckets = await Promise.all(EVENT_RSS_QUERIES.map(async (q) => {
+    try {
+      const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
+      const feed = await parseFeedSafe(rssUrl);
+      return (feed.items || []).slice(0, 8).map(item => {
+        const rawTitle = (item.title || '').trim();
+        const pubMatch = rawTitle.match(/\s+-\s+([^-]+)$/);
+        const extractedSource = pubMatch ? pubMatch[1].trim() : '';
+        const cleanTitle = rawTitle.replace(/\s+-\s+[^-]+$/, '').trim();
+        return {
+          title: cleanTitle,
+          source: extractedSource || item.creator || item.source || 'Naperville Community',
+          url: item.link || 'https://events.positivelynaperville.com/',
+          summary: (item.contentSnippet || item.content || 'Click headline for event details.').replace(/<[^>]*>/g, '').trim().slice(0, 140)
+        };
+      }).filter(ev => ev.title);
+    } catch (err) {
+      console.warn('fetchEventsRssFallback query error:', err.message);
+      return [];
+    }
+  }));
+
+  // Interleave across the 4 topic buckets before applying diversity selection
+  const interleaved = [];
+  const maxLen = Math.max(0, ...buckets.map(b => b.length));
+  for (let i = 0; i < maxLen; i++) {
+    for (const bucket of buckets) {
+      if (bucket[i]) interleaved.push(bucket[i]);
+    }
+  }
+
+  const selected = selectDiverseEvents(interleaved, recentEventSeen, 6);
+  console.log(`fetchUpcomingEvents RSS fallback returned ${selected.length} diverse items.`);
+  return selected;
+}
+
+async function fetchUpcomingEvents(displayDate, recentEventHistory = { seen: new Set(), recentTitles: [] }) {
+  const { seen: recentEventSeen, recentTitles } = recentEventHistory;
+  const avoidBlock = recentTitles.length > 0
+    ? `\nDo NOT repeat these recently featured events unless an event is happening today or tomorrow:\n- ${recentTitles.join('\n- ')}\n`
+    : '';
+
   // 1. Try Gemini + Google Search grounding first
   if (GEMINI_API_KEY) {
-    const prompt = `Today is ${displayDate}. Find 6 real, verified upcoming public events happening in Naperville, Illinois over the next 7 days (concerts, festivals, markets, holiday lights, library programs, theater/North Central College shows, or park district events). Do NOT include news stories, crime reports, or past events.
-
-Return ONLY a valid JSON array of up to 6 objects with these exact keys:
+    const prompt = `Today is ${displayDate}. Find 9 real, verified upcoming public events happening in Naperville, Illinois over the next 7 days.
+Diversity requirements:
+- Include a varied mix of categories (concerts/live music, library programs, park district/outdoors, theater/North Central College, Naper Settlement or DuPage Children's Museum, Downtown Naperville/Riverwalk, markets, or community fundraisers).
+- Use at most 1 event per venue or organizer so the list comes from distinct Naperville sources.
+- Do NOT include news stories, crime reports, or past events.${avoidBlock}
+Return ONLY a valid JSON array of up to 9 objects with these exact keys:
 - "title": string (official event name)
-- "source": string (organizer or venue name)
+- "source": string (specific organizer or venue name, e.g. "Naperville Public Library", "Wentz Concert Hall", "Naper Settlement")
 - "url": string (direct event or organizer URL in Naperville, or "https://events.positivelynaperville.com/")
 - "summary": string (concise 1-line date, time, and Naperville venue/location, max 110 characters)`;
 
@@ -112,7 +251,7 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
           tools: [{ google_search: {} }],
-          generationConfig: { temperature: 0.2 }
+          generationConfig: { temperature: 0.4 }
         })
       });
       if (!res.ok) {
@@ -126,15 +265,18 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
         if (match) {
           const parsed = JSON.parse(match[0]);
           if (Array.isArray(parsed) && parsed.length > 0) {
-            return parsed
-              .filter(ev => ev && ev.title && ev.summary)
-              .slice(0, 6)
-              .map(ev => ({
-                title: String(ev.title).trim(),
-                source: String(ev.source || 'Naperville Community Calendar').trim(),
-                url: String(ev.url || 'https://events.positivelynaperville.com/').trim(),
-                summary: String(ev.summary).trim()
-              }));
+            const diverse = selectDiverseEvents(
+              parsed.filter(ev => ev && ev.title && ev.summary),
+              recentEventSeen,
+              6
+            );
+            if (diverse.length >= 4) {
+              console.log(`fetchUpcomingEvents Gemini returned ${diverse.length} diverse items.`);
+              return diverse;
+            }
+            // Top up with RSS fallback if Gemini returned too few fresh/diverse events
+            const fallback = await fetchEventsRssFallback(recentEventSeen);
+            return selectDiverseEvents([...diverse, ...fallback], recentEventSeen, 6);
           }
         } else {
           console.warn('fetchUpcomingEvents: Gemini returned no JSON array.');
@@ -147,23 +289,8 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
     console.warn('fetchUpcomingEvents: GEMINI_API_KEY is missing.');
   }
 
-  // 2. Fallback: Google News RSS search for Naperville events (always fast & free)
-  try {
-    const query = encodeURIComponent('"Naperville" (events OR "things to do" OR concert OR festival OR market OR library) when:14d');
-    const rssUrl = `https://news.google.com/rss/search?q=${query}&hl=en-US&gl=US&ceid=US:en`;
-    const feed = await parseFeedSafe(rssUrl);
-    const items = (feed.items || []).slice(0, 6).map(item => ({
-      title: (item.title || '').replace(/\s*-\s*[^-]+$/, '').trim(),
-      source: item.creator || item.source || 'Naperville Events',
-      url: item.link || 'https://events.positivelynaperville.com/',
-      summary: (item.contentSnippet || item.content || 'Click headline for event details.').replace(/<[^>]*>/g, '').trim().slice(0, 140)
-    })).filter(ev => ev.title);
-    console.log(`fetchUpcomingEvents RSS fallback returned ${items.length} items.`);
-    return items;
-  } catch (err) {
-    console.warn('fetchUpcomingEvents RSS fallback error:', err.message);
-    return [];
-  }
+  // 2. Fallback: multi-query Google News RSS search for diverse Naperville events
+  return fetchEventsRssFallback(recentEventSeen);
 }
 
 function buildEventsSection(eventFeedItems = [], localItems = [], maxItems = 6) {
@@ -322,13 +449,14 @@ async function run() {
   }
 
   const previouslyPublished = getPreviouslyPublishedSet(db, chicagoDate);
-  console.log(`Loaded ${previouslyPublished.size / 2} historical story keys for deduplication.`);
+  const recentEventHistory = getRecentEventHistory(db, chicagoDate, 4);
+  console.log(`Loaded ${previouslyPublished.size / 2} historical story keys and ${recentEventHistory.recentTitles.length} recent event titles for deduplication.`);
 
   const [localBuckets, regionalBuckets, nationalBuckets, geminiEvents] = await Promise.all([
     fetchRawBuckets(FEEDS.local, previouslyPublished, 5),
     fetchRawBuckets(FEEDS.regional, previouslyPublished, 5),
     fetchRawBuckets(FEEDS.national, previouslyPublished, 5),
-    fetchUpcomingEvents(displayDate)
+    fetchUpcomingEvents(displayDate, recentEventHistory)
   ]);
 
   const todaySeen = new Set();
