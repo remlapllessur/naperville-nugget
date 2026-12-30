@@ -1,6 +1,199 @@
 {
   "editions": [
     {
+      "id": "2026-12-30",
+      "dateLabel": "Wednesday, December 30, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Naperville police reflect on first year of Blue Envelope Program",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/naperville-police-reflect-on-first-year-of-blue-envelope-program/",
+          "summary": "The Naperville Police Department is reflecting on its first year of the Blue Envelope Program ahead of its statewide rollout\nThe post Naperville police reflect ..."
+        },
+        {
+          "title": "KidsMatter and Park District Host Free Community Job Fair Jan. 2",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/29/naperville-community-job-fair-jan-2-2027/164135",
+          "summary": "Meet local employers and get free resume and interview help at the KidsMatter and Naperville Park District Community Job Fair, 10AM to 1PM Sat., Jan. 2, at the ..."
+        },
+        {
+          "title": "Wedding Showcase To Spotlight Dressmakers, Bakers, Florists, More At Naper Settlement",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/wedding-showcase-spotlight-dressmakers-bakers-florists-more-naper-settlement?utm_source=article-mostrecent&utm_medium=rss&utm_term=arts%20%26%20entertainment&utm_campaign=recirc&utm_content=aol",
+          "summary": "The 2027 Naper Settlement Wedding Showcase is slated for Jan. 16. See what's in store...."
+        },
+        {
+          "title": "New state e-bike laws similar to Naperville ordinance",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/new-state-e-bike-laws-similar-to-naperville-ordinance/",
+          "summary": "Illinois safety laws for e-bikes and e-scooters will soon be catching up with Naperville’s municipal code. On Jan. 1, the\nThe post New state e-bike laws similar..."
+        },
+        {
+          "title": "Ryan Coogler's 'X-Files' Reboot Set To Film In Chicago In 2027",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/chicago/ryan-cooglers-x-files-reboot-set-film-chicago-2027?utm_source=article-mostrecent&utm_medium=rss&utm_term=arts%20%26%20entertainment&utm_campaign=recirc&utm_content=aol",
+          "summary": "The reboot of the iconic television show \"The X-Files\" is setting up shop in Chicago to film its first season in 2027...."
+        },
+        {
+          "title": "Act, lead, and change with CAWA",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/spotlight/act-lead-and-change-with-cawa/",
+          "summary": "Founded in 2022, Chinese American Women in Action celebrates its fifth year of empowering Chinese American women and youth across\nThe post Act, lead, and change..."
+        },
+        {
+          "title": "Award-Winning Chicago Steakhouse Expanding To Western Suburbs",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/award-winning-chicago-steakhouse-expanding-western-suburbs?utm_source=article-mostrecent&utm_medium=rss&utm_term=restaurants%20%26%20bars&utm_campaign=recirc&utm_content=aol",
+          "summary": "The West Loop-based steakhouse will offer patio seating and views of the DuPage River...."
+        },
+        {
+          "title": "Overnight Parking Rules Temporarily Lifted In Naperville Ahead Of New Year",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/overnight-parking-rules-temporarily-lifted-naperville-ahead-new-year?utm_source=article-mostrecent&utm_medium=rss&utm_term=traffic%20%26%20transit&utm_campaign=recirc&utm_content=aol",
+          "summary": "Drivers will be able to park overnight on streets throughout Naperville during days leading up to and following New Year's Eve...."
+        }
+      ],
+      "regional": [
+        {
+          "title": "How my morning walk with my dog led me to question whether the city boots cars fairly",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/year-in-review/2026/12/30/booting-city-department-of-finance-ticketing-equality-south-shore-investigation-data-reporting-journalism",
+          "summary": "If you’ve got a bunch of unpaid tickets, getting a boot is akin to death finally catching up with you — and the booters are the Grim Reaper.\nYou don’t know when..."
+        },
+        {
+          "title": "How a state-funded grant program uses AI to screen for colorectal cancer",
+          "source": "Capitol News Illinois",
+          "url": "https://capitolnewsillinois.com/news/how-a-state-funded-grant-program-uses-ai-to-screen-for-colorectal-cancer/",
+          "summary": "The program is funded through a grant from the Illinois Department of Public Health...."
+        },
+        {
+          "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/another-jaguar-spotted-arizona-raising-hope-species-us/20208068/\n      ",
+          "summary": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish a presence in the U.S. So..."
+        },
+        {
+          "title": "Chicago prepares for New Year's Eve celebration",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/chicago-prepares-for-new-years-eve-celebration/",
+          "summary": "The City of Chicago is preparing for New Year's Eve festivities featuring fireworks, a televised celebration at Navy Pier headlined by The Smashing Pumpkins, an..."
+        },
+        {
+          "title": "What Sean Harden learned serving as Chicago’s last appointed school board president",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/30/what-sean-harden-learned-serving-as-chicagos-last-appointed-school-board-president",
+          "summary": "Sean Harden led the Chicago Board of Education through tumultuous times.\nMayor Brandon Johnson appointed Harden to serve as president two years ago, after the e..."
+        },
+        {
+          "title": "'MoveMakers Philly' inspires the next generation of talented dancers",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7.com/videoClip/movemakers-philly-dance-street-youth-program/20202215/\n      ",
+          "summary": "At MoveMakers Philly, youth develop their skills in dance, while creating their own style...."
+        },
+        {
+          "title": "Sick? Northwestern Medicine doctor dispels rumors of new mystery virus",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/medical-watch/sick-northwestern-medicine-doctor-dispels-rumors-of-new-mystery-virus/",
+          "summary": "According to the Centers for Disease Control and Prevention (CDC), respiratory illness levels in Illinois are currently moderate...."
+        },
+        {
+          "title": "2026 was the year of America 250. What did it all mean?",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/arts/2026/12/30/america-250-art-artists-green-room-podcast",
+          "summary": "This year, the United States of America celebrated its 250th birthday. In Chicago, we saw readings of the Declaration of Independence, celebrations of American ..."
+        }
+      ],
+      "national": [
+        {
+          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C...."
+        },
+        {
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"...."
+        },
+        {
+          "title": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/",
+          "summary": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers...."
+        },
+        {
+          "title": "Storm expected to drench California; Yosemite to temporarily close",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+          "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday...."
+        },
+        {
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strike..."
+        },
+        {
+          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+          "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland...."
+        },
+        {
+          "title": "Exclusive discounts from CBS Mornings Deals",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/cbs-mornings-deals-123026/",
+          "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals t..."
+        },
+        {
+          "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+          "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"..."
+        }
+      ],
+      "events": [
+        {
+          "title": "Things To Do in Naperville Christmas Weekend: Dec. 25–27",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnhuU2tiNE1pTk9MVTBydFhOdlhoRVk3QUd5dE9xMlY1alRoOGI3VmVDQ0NwdmRmZzJMTXl0V24zNDhSUk13QWtJT2VGeWlqZmRmeWJHZEdKcDFENmdWSTN4aG1YOHV3UzJWeTkwaXE1eGRzRzRxbk9OSnI5bV9iTllTN1BsX0FSZUtTOEhXa2hleThmZW9CNVM4RGlGZ3dEc3VfWG9XZVRqV0xFQ0E?oc=5",
+          "summary": "Things To Do in Naperville Christmas Weekend: Dec. 25–27  Positively Naperville"
+        },
+        {
+          "title": "What’s happening in the Naperville area this week",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYVlueUVERE5WSy1hRnBRS0pYdTNweGdhMHVxUGZDY0ZlcW83bzd0eV9PZUMxLVRLeWdyZXBDX2dFRmdRY2l0X25tbXgzTklpUlRoMW91Wl9WTHFfWGdZM015WnlOZ9IBa0FVX3lxTFB0NXNRZUFqLTBaX0J5Vk44U1hXZXNHSG1MTThqNUxDbmliS1BIdC13VTMtdmt0UjhDWFJjbXhWZjVJeGoyUU1xcHppOVpUSUR6ajd5REZJTTZEUFJJMVJEVEZ4TnA2c3JXbzVF?oc=5",
+          "summary": "What’s happening in the Naperville area this week  NCTV17"
+        },
+        {
+          "title": "Family-Friendly 2027 New Year's Events Around Naperville",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSU11Q3R5THMzRGhsdm5GWnR0Q240SlRVOTBPRkpOc2lYR2dyV2ZqU1ZzYXBTaS1lczU3Z3U3SDNycnNpLXNTZnZKRkJNbkppRjM2NXkwWkJNSXBxOFB3ajlMVnNoWi0tMl90a282ZjZrbDg1X0VGR1Vvb0FYb0kyN1BvUXdCVzNZT2oydUF0bnFCT3hzYnFkdQ?oc=5",
+          "summary": "Family-Friendly 2027 New Year's Events Around Naperville  Patch"
+        },
+        {
+          "title": "Naperville youth art exhibition returns to 95th Street Library in May",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVFoSF9sTVBDQlJMOUh4cGtqS3pYdHdybTU2R1Jxc3RhX0s0SFdJOGFvYnRYbTNWYkFxSG1UcmxIOUs1cEVGaEpTWUNaTzF0aEdaWkZGcG9qSjVTMGJnelB4dEV6X0EyYUdwc20tXzAtc2Z4dmF4LWhoaWR6aDNvampoUkJ5SDBSVk9aaDBzNFRzSUZsYzl2RnNRQnVQUnExdzJSWThPX3RvQ3dKNWRJ?oc=5",
+          "summary": "Naperville youth art exhibition returns to 95th Street Library in May  napertoday.com"
+        },
+        {
+          "title": "New Year’s Eve in Naperville: Your 2026 Guide",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYk5KdHBIRkx0U0habjl5LWVaTzJLU1QyMF9aUmhMN3JuTnlqRE9NSURpYWtWWTlrWWx0cVlzdWYwbXltbFpJc0piaTFHckdxRS1XbldKQ1ZKUUxNSlgzcF9VeUpaaVlpWXo0UUh6dWFfbFNGTDczYUdnZWNVU2VVSHN1OERNaklZcVhMal80Z0xtdTlV?oc=5",
+          "summary": "New Year’s Eve in Naperville: Your 2026 Guide  Positively Naperville"
+        },
+        {
+          "title": "Naperville’s top stories of 2026: Data center shot down, Beidelman Furniture closes, new swimming pools/center approved, more",
+          "source": "Naperville Events",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVElYb2REbWJyMlgxSHAzZEcxSTdtZjFGekpMb0VpT19Pa3V4UFpXRldWd1FFei1mYTFZNFhrNmUycEdlelpibTU5eUZqNU9TNlNzbWg2QWRIaTdVM2xxWVdYR2lsb0VVcmJkQ2w4cnlzejZkZlpxZWlFaURpZGZLS0JYTE50S1BHOXE2NDZLckxnMjg?oc=5",
+          "summary": "Naperville’s top stories of 2026: Data center shot down, Beidelman Furniture closes, new swimming pools/center approved, more  Chicago Tribu"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29",
       "dateLabel": "Tuesday, December 29, 2026",
       "publishedAt": "6:00 AM CT",
@@ -5273,7 +5466,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-29T19:58:20.272Z",
+  "lastUpdated": "2026-12-30T15:11:25.143Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
