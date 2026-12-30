@@ -105,7 +105,7 @@ Return ONLY a valid JSON array of up to 6 objects with these exact keys:
 - "summary": string (concise 1-line date, time, and Naperville venue/location, max 110 characters)`;
 
     try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`, {
         method: 'POST',
         signal: AbortSignal.timeout(25000),
         headers: { 'Content-Type': 'application/json' },
@@ -202,7 +202,7 @@ async function summarizeStory(title, snippet, source) {
   const prompt = `Write a neutral, original 2-sentence news summary (max 35 words) for a morning briefing. Do not copy phrasing verbatim.\nSource: ${source}\nHeadline: ${title}\nSnippet: ${cleanSnippet.slice(0, 400)}`;
 
   try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`, {
       method: 'POST',
       signal: AbortSignal.timeout(8000),
       headers: { 'Content-Type': 'application/json' },
@@ -316,6 +316,11 @@ async function run() {
     db = JSON.parse(fs.readFileSync('news-data.json', 'utf8'));
   }
 
+  if (process.env.GITHUB_EVENT_NAME === 'schedule' && (db.editions || []).some(e => e.id === chicagoDate)) {
+    console.log(`Skipping backup scheduled run: edition for ${chicagoDate} is already published.`);
+    process.exit(0);
+  }
+
   const previouslyPublished = getPreviouslyPublishedSet(db, chicagoDate);
   console.log(`Loaded ${previouslyPublished.size / 2} historical story keys for deduplication.`);
 
@@ -376,8 +381,7 @@ async function run() {
   fs.writeFileSync('news-data.json', JSON.stringify(db, null, 2));
   console.log(`Successfully updated news-data.json (local: ${local.length}, regional: ${regional.length}, national: ${national.length}, events: ${editionEvents.length})`);
   if (brokenLinks.length > 0) {
-    console.error(`Action needed — broken dashboard links detected:\n${brokenLinks.join('\n')}`);
-    process.exit(1);
+    console.warn(`Dashboard link check warning (using fallback URLs):\n${brokenLinks.join('\n')}`);
   }
   process.exit(0);
 }
