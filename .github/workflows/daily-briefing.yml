@@ -2,8 +2,8 @@ name: 6AM Naperville Briefing Update
 
 on:
   schedule:
-    # Backup fallback only (primary 5:58 AM CT run fires via workflow_dispatch; skipped if today's edition is already published)
-    - cron: '15 12 * * *'
+    - cron: '10 10 * * *' # 4:10 AM CST / 5:10 AM CDT (Primary; avoids 12:00 UTC GitHub cron congestion)
+    - cron: '35 10 * * *' # 4:35 AM CST / 5:35 AM CDT (Backup; skipped if today's edition already published)
   workflow_dispatch:
 
 concurrency:
