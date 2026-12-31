@@ -1,6 +1,181 @@
 {
   "editions": [
     {
+      "id": "2026-12-31",
+      "dateLabel": "Thursday, December 31, 2026",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "In Memoriam: Remembering those we’ve lost in Naperville in 2026",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/in-memoriam-remembering-those-weve-lost-in-naperville-in-2026/",
+          "summary": "As the year concludes, the Naperville community reflects on residents who passed away in 2026. NCTV17's annual tribute honors these local lives and figures."
+        },
+        {
+          "title": "Man Drove Over Spike Strips, Led Police On High-Speed Chase Through Naperville: Cops",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/man-drove-over-spike-strips-led-police-high-speed-chase-through-naperville-cops?utm_source=article-mostrecent&utm_medium=rss&utm_term=crime%20%26%20safety&utm_campaign=recirc&utm_content=aol",
+          "summary": "Tyren Windell, 38, faces charges following a high-speed vehicle pursuit through Naperville. Authorities report the suspect drove over spike strips, ran traffic lights, and entered oncoming lanes."
+        },
+        {
+          "title": "Wheaton Residents, Neighbors Speak Out After Jake Lang Burns Quran In Memorial Park",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/wheaton/wheaton-residents-neighbors-speak-out-after-jake-lang-burns-quran-memorial-park?utm_source=article-mostrecent&utm_medium=rss&utm_term=politics%20%26%20government&utm_campaign=recirc&utm_content=aol",
+          "summary": "Following a December Quran burning incident in a local park, Wheaton community members voiced their concerns at the recent city council meeting."
+        },
+        {
+          "title": "Wedding Showcase To Spotlight Dressmakers, Bakers, Florists, More At Naper Settlement",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/wedding-showcase-spotlight-dressmakers-bakers-florists-more-naper-settlement?utm_source=article-mostrecent&utm_medium=rss&utm_term=arts%20%26%20entertainment&utm_campaign=recirc&utm_content=aol",
+          "summary": "Naper Settlement will host a wedding showcase on January 16, 2027, featuring local dressmakers, bakers, and florists. The upcoming event highlights various local bridal vendors."
+        },
+        {
+          "title": "Award-Winning Chicago Steakhouse Expanding To Western Suburbs",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/award-winning-chicago-steakhouse-expanding-western-suburbs?utm_source=article-mostrecent&utm_medium=rss&utm_term=restaurants%20%26%20bars&utm_campaign=recirc&utm_content=aol",
+          "summary": "A renowned Chicago steakhouse is bringing its acclaimed cuisine to the western suburbs, featuring patio views overlooking the DuPage River."
+        }
+      ],
+      "regional": [
+        {
+          "title": "Residents warn Illinois has a literal hole in a plan to bury 90 million tons of CO2",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/environment/2026/12/31/illinois-co2-carbon-capture-plan",
+          "summary": "Illinois residents are raising concerns regarding a proposed initiative to store millions of tons of carbon dioxide underground, citing potential gaps in the state's regulatory framework."
+        },
+        {
+          "title": "1 killed, 4 injured in Mag Mile rollover crash, Chicago police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-police-investigating-magnificent-mile-rollover-crash-ontario-street-michigan-avenue/20212136/\n      ",
+          "summary": "A Thursday morning rollover collision along Chicago's Magnificent Mile left one individual dead and four others injured, according to local law enforcement."
+        },
+        {
+          "title": "1 dead, 4 injured after rollover crash along Magnificent Mile",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/several-hospitalized-after-rollover-crash-along-magnificent-mile/",
+          "summary": "An early morning two-car rollover collision near Chicago's Magnificent Mile left one person dead and four others hospitalized, according to local police."
+        },
+        {
+          "title": "The Art Institute of Chicago added 1,000 works to collection in 2026, including Cubs-inspired Norman Rockwell",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/museums/2026/12/31/art-institute-museum-acquisitions-norman-rockwell-cubs-robert-earl-paige-lavinia-fontana-paintings",
+          "summary": "The Art Institute of Chicago expanded its holdings by over 1,000 items in 2026. The additions feature the institution's inaugural Norman Rockwell painting, a 1948 Chicago Cubs-themed artwork donated by former state leaders."
+        },
+        {
+          "title": "Two-thirds of US states reporting high flu activity, CDC data shows",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/thirds-us-states-reporting-high-flu-activity-cdc-data-shows/20212774/\n      ",
+          "summary": "Flu activity is elevated across the United States and is expected to be for several more weeks, according to newly updated data from the CDC...."
+        },
+        {
+          "title": "Man killed, teen boy injured in overnight shooting in Ashburn",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/man-killed-teen-boy-injured-in-overnight-shooting-in-ashburn/",
+          "summary": "CHICAGO — A man is dead, and a teen boy is recovering in the hospital after a gunman opened fire into a car on the city's South Side overnight. According to Chi..."
+        },
+        {
+          "title": "2026 was the year of America 250. What did it all mean?",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/arts/2026/12/30/america-250-art-artists-green-room-podcast",
+          "summary": "As the nation marks its 250th anniversary with cultural events, Chicago celebrates the milestone through local arts programming. Meanwhile, federal funding for the creative sector faces scrutiny under the Trump administration."
+        },
+        {
+          "title": "New Year's Eve: South Pacific islands first to welcome 2027, as fireworks light up Auckland and Sydney",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/story/new-years-eve-south-pacific-islands-first-welcome-2027-fireworks-light-auckland/20212444/\n      ",
+          "summary": "Auckland and Sydney kicked off global New Year festivities as the South Pacific nations became the earliest to ring in 2027 with fireworks."
+        }
+      ],
+      "national": [
+        {
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "summary": "A severe storm is disrupting holiday celebrations throughout California. Meanwhile, newly released findings from New Mexico highlight missed opportunities to investigate Jeffrey Epstein's prolonged abuse."
+        },
+        {
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "summary": "Cuban President Miguel Díaz-Canel issued a defiant statement following a United States military strike on a Havana shipyard earlier this week."
+        },
+        {
+          "title": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/video/judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial/",
+          "summary": "A Massachusetts judge decided that Lindsay Clancy will not undergo a fresh mental health evaluation before her upcoming retrial. The legal proceedings continue to move forward in the high-profile case."
+        },
+        {
+          "title": "Southern California braces for storm and potentially life-threatening flooding",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282",
+          "summary": "California officials are deploying state resources as Southern California prepares for an incoming"
+        },
+        {
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday...."
+        },
+        {
+          "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+          "summary": "A Massachusetts judge rejected prosecutors' requests to sequester the jury and restrict courtroom attire for the upcoming retrial of Lindsay Clancy."
+        },
+        {
+          "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+          "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday...."
+        },
+        {
+          "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Entertainment/wireStory/girlfriend-rapper-future-files-lawsuit-accusing-rape-assault-139276080",
+          "summary": "An ex-girlfriend has filed a civil complaint against rapper Future, alleging he subjected her to sexual assault and physical abuse over a multi-year period."
+        }
+      ],
+      "events": [
+        {
+          "title": "KidsMatter and Park District Host Free Community Job Fair Jan. 2",
+          "source": "Positively Naperville",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2ljVTRaLVJDNFJOS3VNdFNlYWhqbVpYTS1WZjFjak42aEZKTmJ3WmM2Ul81MUh2YmVqM1hsSFBIYzVIRlV1QVhrazVMaFo1ZVlMQW1tTmtNYVJpWC16NjlCeTc1SEVDWTYzYVg5LXNTUlR5TkxvQy1SR1JGNTBOSWZVZHhVUktuV1ZYR3ZzOW1FWXFfVy1uV1dGNA?oc=5",
+          "summary": "KidsMatter and Park District Host Free Community Job Fair Jan. 2  Positively Naperville"
+        },
+        {
+          "title": "Naperville suspends overnight parking rules through Jan. 3",
+          "source": "napertoday.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWRyZU9mZkgxdEZYc0lodnJmdnJveHNOQjM1WW0wSFhIMDlPS01saXJxQUlsQTZkMUhQMWFUdjZ3d0s4Q2tPYXk4Wmp2WUxaUFNRSDRiNkhDQ19mdUdZdW5maHE4WjBmdm5ELWFkcko2MkdMcy0tZnVEZUNxdnViVFFvWUp4ak9rZE4yVERheG9kNGc4RE9zUVdQYzNuam8?oc=5",
+          "summary": "Naperville suspends overnight parking rules through Jan. 3  napertoday.com"
+        },
+        {
+          "title": "Bubble Bash To Welcome 2027 With Kid-Friendly Fun",
+          "source": "Patch",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb0VDUXRKNHJGaF9Fb0R6QWNmRW5WaVBsX3J1Z3RjeGVqcGVzNm1iOWhSTFF2dlBPRUFQN1RWMndRcHJRN2xweUpfcUNibm1YRTlya2JQQkplSkxYd2dETTdacDY2cWlCS1h3VU9xdk51Z0d3N3ZhS3RYdUZfYjkxeG5uY3I2Z9IBogFBVV95cUxOa2RQOUpNSkhHc2JDWFVuVXViYks3XzF1NDQ5SU5DaHFManRPa3FfbUpTVzRXcjVrWGtqcEk2MWFvTENqWDdNSnJaR2F0QktCMjNEX184alpwWW1uLXZmRFJQdWdfQXowYnM1NnBYQ0U4NTJXXzVQNzllU2NsbnRZOTBZYlREZk9ac1EtckR0cElqUTRCSVRUUXFUanRxQWJTbFE?oc=5",
+          "summary": "Bubble Bash To Welcome 2027 With Kid-Friendly Fun  Patch"
+        },
+        {
+          "title": "From UWO to Wrigley Field: Sydney Szalinski builds a future in athletic training",
+          "source": "University of Wisconsin–Oshkosh",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFRmNWpOdlhNenFEeXNCd3VLNzVtRmp6S0NQTHJ3c2NLcHRmWFBUU2NuVk5lbVh6ZUNsRHhseHg2UjZfMlFDaXF4UUY5c1V3Unl4am56aGpUMWpEMTh4LXJXUkhjRnFJb1NpU2xwLTdYaWFMWGxNTjVBbk94UkhWb0NQQzhJWUhNRDVialZveDg2UWwyWkpZc1cyOEk3dVZacVRaNWNGeDdfMnpObkU0WkhidTkyUQ?oc=5",
+          "summary": "From UWO to Wrigley Field: Sydney Szalinski builds a future in athletic training  University of Wisconsin–Oshkosh"
+        },
+        {
+          "title": "Cheers to 100 years: Forest Preserve plans yearlong Centennial Celebration",
+          "source": "Forest Preserve District of Will County",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbENpZU5HZUlWWHZ4OTBUdGNwOHdOUGZZOEwwRmVTU081R3FyN2E4d2kwYjZicXFzVjY2QUJHU2Zxb21aYTFOOWVyU0phU3hnQ2VfSl9uY0dHUG1Wc1BDb0gtdm1EeWZCUXpUU1VzMVJTOUpVbmx6N1NsN0JOOXM3NnZCQzE0SS15VUhCLWp5WGFVZXlJUURnaFhB?oc=5",
+          "summary": "Cheers to 100 years: Forest Preserve plans yearlong Centennial Celebration  Forest Preserve District of Will County"
+        },
+        {
+          "title": "Naperville News Digest: Community job fair Saturday at activity center; Nicor awards $5,000 to forest district for restoration",
+          "source": "Chicago Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2NhVk5rX1FxRVBHZTA1R2x2X2lyVjZJRE01Q3Z4TWd0bEJxVnJmd1ppQ1pBWGNXeDQtcW1wX0JRX3NtcFhXRXZwQ3FIeUhqUlItZ3BNdVpkd1Jmc0xTLS1rcmZFMWVjMmVvbERpQTNfcm1UdnNKTVFTZ1M3UTZIcjA0QmxqODN0OGRB?oc=5",
+          "summary": "Naperville News Digest: Community job fair Saturday at activity center; Nicor awards $5,000 to forest district for restoration  Chicago Trib"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30",
       "dateLabel": "Wednesday, December 30, 2026",
       "publishedAt": "6:00 AM CT",
@@ -5466,7 +5641,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-30T22:02:59.261Z",
+  "lastUpdated": "2026-12-31T14:39:46.686Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
