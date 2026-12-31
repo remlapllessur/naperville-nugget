@@ -93,10 +93,91 @@ async function parseFeedSafe(url) {
   return parser.parseString(xml);
 }
 
-const NON_EVENT_PATTERN = /\b(shooting|shot|killed|killing|murder|homicide|arrest|arrested|charged|crash|collision|fatal|obituary|dies|dead|suspect|police say|sentenced|lawsuit|indicted)\b/i;
+const NON_EVENT_PATTERN = /\b(shooting|shot|killed|killing|murder|homicide|arrest|arrested|charged|crash|collision|fatal|obituary|dies|dead|suspect|police say|sentenced|lawsuit|indicted|closed|closing)\b/i;
+const PROMO_EVENT_PATTERN = /\b(black friday|gift card|holiday specials?|bonus|order by \d|delivered to your door|pick up .* pizza)\b/i;
+
+function decodeHtmlEntities(str = '') {
+  return String(str)
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)))
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;|&#039;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 
 function normalizeSource(source = '') {
-  return source.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  return source
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function addDaysToIsoDate(isoDate, days) {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d + days));
+  return dt.toISOString().slice(0, 10);
+}
+
+function formatShortDate(isoDate) {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+  return new Intl.DateTimeFormat('en-US', {
+    timeZone: 'UTC',
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric'
+  }).format(dt);
+}
+
+function format12HourTime(hhmm) {
+  if (!hhmm) return '';
+  const [hStr, mStr] = hhmm.split(':');
+  const h = Number(hStr);
+  const m = Number(mStr);
+  if (Number.isNaN(h) || Number.isNaN(m)) return '';
+  const suffix = h >= 12 ? 'PM' : 'AM';
+  const hour12 = h % 12 === 0 ? 12 : h % 12;
+  return `${hour12}:${String(m).padStart(2, '0')} ${suffix}`;
+}
+
+function toChicagoDateAndTime(isoTimestamp) {
+  const dt = new Date(isoTimestamp);
+  if (Number.isNaN(dt.getTime())) return null;
+  const dateStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(dt);
+  const timeStr = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Chicago',
+    hour: 'numeric',
+    minute: '2-digit',
+    hour12: true
+  }).format(dt);
+  return { dateStr, timeStr };
+}
+
+const MONTH_INDEX = {
+  jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6,
+  jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12
+};
+
+function resolveMonthDayToIso(monthDayText, todayIso) {
+  const match = String(monthDayText || '').match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})\b/i);
+  if (!match) return null;
+  const month = MONTH_INDEX[match[1].slice(0, 3).toLowerCase()];
+  const day = Number(match[2]);
+  if (!month || !day) return null;
+
+  const [todayY, todayM] = todayIso.split('-').map(Number);
+  let year = todayY;
+  // Handle year boundaries (e.g. Dec looking at Jan, or Jan looking back at Nov/Dec)
+  if (todayM >= 10 && month <= 3) year = todayY + 1;
+  else if (todayM <= 2 && month >= 10) year = todayY - 1;
+
+  return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
 }
 
 // Build a lookup of events published in the last N editions to reduce day-to-day repetition
@@ -128,12 +209,12 @@ function selectDiverseEvents(candidates = [], recentEventSeen = new Set(), maxIt
 
   for (const ev of candidates) {
     if (!ev || !ev.title) continue;
-    const title = String(ev.title).trim();
-    const summary = String(ev.summary || '').trim();
-    if (!title || NON_EVENT_PATTERN.test(`${title} ${summary}`)) continue;
+    const title = decodeHtmlEntities(ev.title);
+    const summary = decodeHtmlEntities(ev.summary || '');
+    if (!title || NON_EVENT_PATTERN.test(title) || PROMO_EVENT_PATTERN.test(title)) continue;
 
     const url = String(ev.url || 'https://events.positivelynaperville.com/').trim();
-    const source = String(ev.source || 'Naperville Community Calendar').trim();
+    const source = decodeHtmlEntities(ev.source || 'Naperville Community Calendar');
     const titleKey = `title:${normalizeTitle(title)}`;
     const urlKey = `url:${normalizeUrl(url)}`;
     if (batchSeen.has(titleKey) || batchSeen.has(urlKey)) continue;
@@ -180,37 +261,259 @@ function selectDiverseEvents(candidates = [], recentEventSeen = new Set(), maxIt
   return picked;
 }
 
-const EVENT_RSS_QUERIES = [
-  '"Naperville" (concert OR "live music" OR theater OR symphony OR "North Central College" OR Wentz OR exhibit) when:7d',
-  '"Naperville" ("Naperville Public Library" OR "Park District" OR "Naper Settlement" OR "DuPage Children\'s Museum" OR workshop OR storytime) when:7d',
-  '"Naperville" (festival OR market OR "Downtown Naperville" OR Riverwalk OR fundraiser OR 5K OR parade OR "things to do") when:7d',
-  '"Naperville" ("this weekend" OR "upcoming events" OR "family-friendly" OR trivia OR "open house") when:7d'
-];
+async function fetchLibraryCalendarEvents(todayIso, endIso) {
+  try {
+    const res = await fetch('https://napervillepl.librarycalendar.com/events/feed/json', {
+      signal: AbortSignal.timeout(9000),
+      headers: { 'User-Agent': BROWSER_UA }
+    });
+    if (!res.ok) throw new Error(`Status ${res.status}`);
+    const data = await res.json();
+    if (!Array.isArray(data)) return [];
 
-async function fetchEventsRssFallback(recentEventSeen) {
-  const buckets = await Promise.all(EVENT_RSS_QUERIES.map(async (q) => {
-    try {
-      const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
-      const feed = await parseFeedSafe(rssUrl);
-      return (feed.items || []).slice(0, 8).map(item => {
-        const rawTitle = (item.title || '').trim();
-        const pubMatch = rawTitle.match(/\s+-\s+([^-]+)$/);
-        const extractedSource = pubMatch ? pubMatch[1].trim() : '';
-        const cleanTitle = rawTitle.replace(/\s+-\s+[^-]+$/, '').trim();
-        return {
-          title: cleanTitle,
-          source: extractedSource || item.creator || item.source || 'Naperville Community',
-          url: item.link || 'https://events.positivelynaperville.com/',
-          summary: (item.contentSnippet || item.content || 'Click headline for event details.').replace(/<[^>]*>/g, '').trim().slice(0, 140)
-        };
-      }).filter(ev => ev.title);
-    } catch (err) {
-      console.warn('fetchEventsRssFallback query error:', err.message);
-      return [];
+    const events = [];
+    for (const ev of data) {
+      if (ev.type !== 'lc_event' || !ev.public || !ev.published || !ev.start_date || !ev.title) continue;
+      const dateStr = String(ev.start_date).slice(0, 10);
+      if (dateStr < todayIso || dateStr > endIso) continue;
+      if (NON_EVENT_PATTERN.test(ev.title)) continue;
+
+      const timeStr = format12HourTime(String(ev.start_date).slice(11, 16));
+      const branch = ev.branch && typeof ev.branch === 'object'
+        ? Object.values(ev.branch)[0]
+        : 'Naperville Public Library';
+      const parts = [formatShortDate(dateStr), timeStr, branch].filter(Boolean);
+
+      events.push({
+        startDate: dateStr,
+        title: decodeHtmlEntities(ev.title),
+        source: 'Naperville Public Library',
+        url: ev.url || 'https://napervillepl.librarycalendar.com/events/upcoming',
+        summary: parts.join(' • ')
+      });
     }
-  }));
 
-  // Interleave across the 4 topic buckets before applying diversity selection
+    events.sort((a, b) => a.startDate.localeCompare(b.startDate));
+    console.log(`Calendar [Naperville Public Library]: ${events.length} upcoming events.`);
+    return events;
+  } catch (err) {
+    console.warn('Calendar [Naperville Public Library] error:', err.message);
+    return [];
+  }
+}
+
+async function fetchParkDistrictCalendarEvents(todayIso, endIso) {
+  try {
+    const [startY, startM] = todayIso.split('-').map(Number);
+    const [endY, endM] = endIso.split('-').map(Number);
+    const monthsToFetch = [{ year: startY, month: startM }];
+    if (endY !== startY || endM !== startM) {
+      monthsToFetch.push({ year: endY, month: endM });
+    }
+
+    const pages = await Promise.all(monthsToFetch.map(async ({ year, month }) => {
+      const url = `https://www.napervilleparks.org/calendar/month/${month}/${year}/`;
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(9000),
+        headers: { 'User-Agent': BROWSER_UA }
+      });
+      if (!res.ok) throw new Error(`Status ${res.status}`);
+      return { year, month, html: await res.text() };
+    }));
+
+    const events = [];
+    for (const { year, month, html } of pages) {
+      const chunks = html.split(/<div class="event-box">/i).slice(1);
+      for (const chunk of chunks) {
+        const td = chunk.split(/<\/td>/i)[0];
+        const dayMatch = td.match(/<span class="cal_num">(\d+)<\/span>/i);
+        if (!dayMatch) continue;
+        const day = Number(dayMatch[1]);
+        const dateStr = `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+        if (dateStr < todayIso || dateStr > endIso) continue;
+
+        for (const a of td.matchAll(/<a[^>]+href="(\/calendar\/events\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+          const timeMatch = a[2].match(/<strong>([\s\S]*?)<\/strong>/i);
+          const timeStr = timeMatch ? decodeHtmlEntities(timeMatch[1].replace(/:\s*$/, '')) : '';
+          const title = decodeHtmlEntities(
+            a[2].replace(/<strong>[\s\S]*?<\/strong>/i, '').replace(/<[^>]+>/g, ' ')
+          );
+          if (!title || NON_EVENT_PATTERN.test(title)) continue;
+
+          const parts = [formatShortDate(dateStr), timeStr, 'Naperville Park District'].filter(Boolean);
+          events.push({
+            startDate: dateStr,
+            title,
+            source: 'Naperville Park District',
+            url: `https://www.napervilleparks.org${a[1]}`,
+            summary: parts.join(' • ')
+          });
+        }
+      }
+    }
+
+    events.sort((a, b) => a.startDate.localeCompare(b.startDate));
+    console.log(`Calendar [Naperville Park District]: ${events.length} upcoming events.`);
+    return events;
+  } catch (err) {
+    console.warn('Calendar [Naperville Park District] error:', err.message);
+    return [];
+  }
+}
+
+async function fetchDowntownNapervilleEvents(todayIso, endIso) {
+  try {
+    const res = await fetch('https://downtownnaperville.com/events/', {
+      signal: AbortSignal.timeout(9000),
+      headers: { 'User-Agent': BROWSER_UA }
+    });
+    if (!res.ok) throw new Error(`Status ${res.status}`);
+    const html = await res.text();
+
+    const events = [];
+    for (const m of html.matchAll(/<a[^>]+href="(https:\/\/downtownnaperville\.com\/events\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+      const startMatch = m[2].match(/<span class="date-start">([^<]+)<\/span>/i);
+      const endMatch = m[2].match(/<span class="date-end">([^<]+)<\/span>/i);
+      const nameMatch = m[2].match(/<span class="name[^"]*">([\s\S]*?)<\/span>/i);
+      if (!nameMatch || !startMatch) continue;
+
+      const title = decodeHtmlEntities(nameMatch[1].replace(/<[^>]+>/g, ''));
+      if (!title || NON_EVENT_PATTERN.test(title) || PROMO_EVENT_PATTERN.test(title)) continue;
+
+      const startRaw = decodeHtmlEntities(startMatch[1]);
+      const endRaw = endMatch ? decodeHtmlEntities(endMatch[1]).replace(/^[-–—]\s*/, '') : '';
+      const evStart = resolveMonthDayToIso(startRaw, todayIso);
+      const evEnd = endRaw ? (resolveMonthDayToIso(endRaw, todayIso) || evStart) : evStart;
+      if (!evStart || !evEnd) continue;
+      if (evEnd < todayIso || evStart > endIso) continue;
+
+      const dateLabel = endRaw && evEnd !== evStart
+        ? `${startRaw} – ${endRaw}`
+        : formatShortDate(evStart);
+
+      events.push({
+        startDate: evStart < todayIso ? todayIso : evStart,
+        isOngoing: evStart < todayIso,
+        title,
+        source: 'Downtown Naperville',
+        url: m[1],
+        summary: `${dateLabel} • Downtown Naperville`
+      });
+    }
+
+    events.sort((a, b) => Number(a.isOngoing) - Number(b.isOngoing) || a.startDate.localeCompare(b.startDate));
+    console.log(`Calendar [Downtown Naperville]: ${events.length} upcoming events.`);
+    return events;
+  } catch (err) {
+    console.warn('Calendar [Downtown Naperville] error:', err.message);
+    return [];
+  }
+}
+
+async function fetchPatchCalendarEvents(todayIso, endIso) {
+  try {
+    const res = await fetch('https://patch.com/illinois/naperville/calendar', {
+      signal: AbortSignal.timeout(9000),
+      headers: { 'User-Agent': BROWSER_UA }
+    });
+    if (!res.ok) throw new Error(`Status ${res.status}`);
+    const html = await res.text();
+    const nextMatch = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+    if (!nextMatch) return [];
+
+    const nextData = JSON.parse(nextMatch[1]);
+    const buckets = nextData?.props?.pageProps?.mainContent?.nativeEvents?.events || {};
+    const rawEvents = Object.values(buckets).flat();
+
+    const events = [];
+    for (const ev of rawEvents) {
+      if (!ev || !ev.title || ev.promoted) continue;
+      const city = String(ev.address?.city || '').trim();
+      if (!/^naperville$/i.test(city)) continue;
+
+      const title = decodeHtmlEntities(ev.title);
+      if (!title || NON_EVENT_PATTERN.test(title) || PROMO_EVENT_PATTERN.test(title)) continue;
+
+      const localDt = toChicagoDateAndTime(ev.displayDate);
+      if (!localDt) continue;
+      if (localDt.dateStr < todayIso || localDt.dateStr > endIso) continue;
+
+      const venue = decodeHtmlEntities(ev.address?.name || '').trim() || 'Naperville Community';
+      const url = ev.canonicalUrl
+        ? (ev.canonicalUrl.startsWith('http') ? ev.canonicalUrl : `https://patch.com${ev.canonicalUrl}`)
+        : 'https://patch.com/illinois/naperville/calendar';
+      const parts = [formatShortDate(localDt.dateStr), localDt.timeStr, venue].filter(Boolean);
+
+      events.push({
+        startDate: localDt.dateStr,
+        title,
+        source: venue,
+        url,
+        summary: parts.join(' • ')
+      });
+    }
+
+    events.sort((a, b) => a.startDate.localeCompare(b.startDate));
+    console.log(`Calendar [Naperville Patch]: ${events.length} upcoming events.`);
+    return events;
+  } catch (err) {
+    console.warn('Calendar [Naperville Patch] error:', err.message);
+    return [];
+  }
+}
+
+async function fetchDuPageChildrensMuseumEvents(todayIso, endIso) {
+  try {
+    const url = `https://dupagechildrens.org/wp-json/tribe/events/v1/events?per_page=10&start_date=${todayIso}`;
+    const res = await fetch(url, {
+      signal: AbortSignal.timeout(8000),
+      headers: { 'User-Agent': BROWSER_UA }
+    });
+    if (!res.ok) throw new Error(`Status ${res.status}`);
+    const data = await res.json();
+    const rawEvents = Array.isArray(data?.events) ? data.events : [];
+
+    const events = [];
+    for (const ev of rawEvents) {
+      if (!ev || !ev.title || !ev.start_date) continue;
+      const dateStr = String(ev.start_date).slice(0, 10);
+      if (dateStr < todayIso || dateStr > endIso) continue;
+
+      const title = decodeHtmlEntities(ev.title);
+      if (!title || NON_EVENT_PATTERN.test(title)) continue;
+      const timeStr = format12HourTime(String(ev.start_date).slice(11, 16));
+      const parts = [formatShortDate(dateStr), timeStr, "DuPage Children's Museum"].filter(Boolean);
+
+      events.push({
+        startDate: dateStr,
+        title,
+        source: "DuPage Children's Museum",
+        url: ev.url || 'https://dupagechildrens.org/events/',
+        summary: parts.join(' • ')
+      });
+    }
+
+    console.log(`Calendar [DuPage Children's Museum]: ${events.length} upcoming events.`);
+    return events;
+  } catch (err) {
+    console.warn("Calendar [DuPage Children's Museum] error:", err.message);
+    return [];
+  }
+}
+
+async function fetchUpcomingEvents(todayIso, recentEventHistory = { seen: new Set(), recentTitles: [] }) {
+  const { seen: recentEventSeen } = recentEventHistory;
+  const endIso = addDaysToIsoDate(todayIso, 10);
+
+  const buckets = await Promise.all([
+    fetchPatchCalendarEvents(todayIso, endIso),
+    fetchParkDistrictCalendarEvents(todayIso, endIso),
+    fetchDowntownNapervilleEvents(todayIso, endIso),
+    fetchLibraryCalendarEvents(todayIso, endIso),
+    fetchDuPageChildrensMuseumEvents(todayIso, endIso)
+  ]);
+
+  // Interleave across calendars so no single venue dominates the shortlist
   const interleaved = [];
   const maxLen = Math.max(0, ...buckets.map(b => b.length));
   for (let i = 0; i < maxLen; i++) {
@@ -220,77 +523,8 @@ async function fetchEventsRssFallback(recentEventSeen) {
   }
 
   const selected = selectDiverseEvents(interleaved, recentEventSeen, 6);
-  console.log(`fetchUpcomingEvents RSS fallback returned ${selected.length} diverse items.`);
+  console.log(`fetchUpcomingEvents selected ${selected.length} verified Naperville calendar events.`);
   return selected;
-}
-
-async function fetchUpcomingEvents(displayDate, recentEventHistory = { seen: new Set(), recentTitles: [] }) {
-  const { seen: recentEventSeen, recentTitles } = recentEventHistory;
-  const avoidBlock = recentTitles.length > 0
-    ? `\nDo NOT repeat these recently featured events unless an event is happening today or tomorrow:\n- ${recentTitles.join('\n- ')}\n`
-    : '';
-
-  // 1. Try Gemini + Google Search grounding first
-  if (GEMINI_API_KEY) {
-    const prompt = `Today is ${displayDate}. Find 9 real, verified upcoming public events happening in Naperville, Illinois over the next 7 days.
-Diversity requirements:
-- Include a varied mix of categories (concerts/live music, library programs, park district/outdoors, theater/North Central College, Naper Settlement or DuPage Children's Museum, Downtown Naperville/Riverwalk, markets, or community fundraisers).
-- Use at most 1 event per venue or organizer so the list comes from distinct Naperville sources.
-- Do NOT include news stories, crime reports, or past events.${avoidBlock}
-Return ONLY a valid JSON array of up to 9 objects with these exact keys:
-- "title": string (official event name)
-- "source": string (specific organizer or venue name, e.g. "Naperville Public Library", "Wentz Concert Hall", "Naper Settlement")
-- "url": string (direct event or organizer URL in Naperville, or "https://events.positivelynaperville.com/")
-- "summary": string (concise 1-line date, time, and Naperville venue/location, max 110 characters)`;
-
-    try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`, {
-        method: 'POST',
-        signal: AbortSignal.timeout(25000),
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          tools: [{ google_search: {} }],
-          generationConfig: { temperature: 0.4 }
-        })
-      });
-      if (!res.ok) {
-        const errBody = await res.text().catch(() => '');
-        console.warn(`fetchUpcomingEvents Gemini HTTP ${res.status}: ${errBody.slice(0, 200)}`);
-      } else {
-        const data = await res.json();
-        const rawText = data?.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('') || '';
-        const cleaned = rawText.replace(/```json\s*/gi, '').replace(/```\s*/g, '').trim();
-        const match = cleaned.match(/\[[\s\S]*\]/);
-        if (match) {
-          const parsed = JSON.parse(match[0]);
-          if (Array.isArray(parsed) && parsed.length > 0) {
-            const diverse = selectDiverseEvents(
-              parsed.filter(ev => ev && ev.title && ev.summary),
-              recentEventSeen,
-              6
-            );
-            if (diverse.length >= 4) {
-              console.log(`fetchUpcomingEvents Gemini returned ${diverse.length} diverse items.`);
-              return diverse;
-            }
-            // Top up with RSS fallback if Gemini returned too few fresh/diverse events
-            const fallback = await fetchEventsRssFallback(recentEventSeen);
-            return selectDiverseEvents([...diverse, ...fallback], recentEventSeen, 6);
-          }
-        } else {
-          console.warn('fetchUpcomingEvents: Gemini returned no JSON array.');
-        }
-      }
-    } catch (err) {
-      console.warn('fetchUpcomingEvents Gemini error:', err.message);
-    }
-  } else {
-    console.warn('fetchUpcomingEvents: GEMINI_API_KEY is missing.');
-  }
-
-  // 2. Fallback: multi-query Google News RSS search for diverse Naperville events
-  return fetchEventsRssFallback(recentEventSeen);
 }
 
 function buildEventsSection(eventFeedItems = [], localItems = [], maxItems = 6) {
@@ -452,11 +686,11 @@ async function run() {
   const recentEventHistory = getRecentEventHistory(db, chicagoDate, 4);
   console.log(`Loaded ${previouslyPublished.size / 2} historical story keys and ${recentEventHistory.recentTitles.length} recent event titles for deduplication.`);
 
-  const [localBuckets, regionalBuckets, nationalBuckets, geminiEvents] = await Promise.all([
+  const [localBuckets, regionalBuckets, nationalBuckets, calendarEvents] = await Promise.all([
     fetchRawBuckets(FEEDS.local, previouslyPublished, 5),
     fetchRawBuckets(FEEDS.regional, previouslyPublished, 5),
     fetchRawBuckets(FEEDS.national, previouslyPublished, 5),
-    fetchUpcomingEvents(displayDate, recentEventHistory)
+    fetchUpcomingEvents(chicagoDate, recentEventHistory)
   ]);
 
   const todaySeen = new Set();
@@ -470,8 +704,8 @@ async function run() {
     summarizeList(rawNational)
   ]);
 
-  const editionEvents = geminiEvents.length > 0
-    ? geminiEvents.slice(0, 6)
+  const editionEvents = calendarEvents.length > 0
+    ? calendarEvents.slice(0, 6)
     : buildEventsSection([], local, 6);
 
   db.editions = db.editions.filter(e => e.id !== chicagoDate);
