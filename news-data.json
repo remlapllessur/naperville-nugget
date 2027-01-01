@@ -1,6 +1,187 @@
 {
   "editions": [
     {
+      "id": "2027-01-01",
+      "dateLabel": "Friday, January 1, 2027",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Ring in the New Year with the 72-bell Millennium Carillon in Moser Tower",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/31/ring-in-the-new-year-with-the-72-bell-millennium-carillon-in-moser-tower/164178",
+          "summary": "Naperville’s Moser Tower will host a public New Year’s Eve concert starting at 11:30 p.m. City Carillonneur Tim Sleep will perform festive music on the 72-bell instrument, culminating in midnight tolls."
+        },
+        {
+          "title": "Deadly Train Crash, Record Tornadoes, Historic Election: Illinois' Biggest News Stories Of 2026",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/across-il/historic-election-record-tornadoes-deadly-train-crash-illinois-biggest-news?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "Illinois experienced a tumultuous 2026, marked by a fatal train collision, unprecedented tornado activity, and a historic election. The state also debated local controversies involving surveillance technology and e-bike safety."
+        },
+        {
+          "title": "What’s Open and Closed in Naperville on New Year’s Day 2027",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2026/12/31/whats-open-closed-naperville-new-years-day-2027/164167",
+          "summary": "Municipal offices, public libraries, and financial institutions in Naperville will be closed on New Year’s Day 2027. Local residents should also expect adjusted schedules for waste collection and commuter rail services."
+        },
+        {
+          "title": "Wedding Showcase To Spotlight Dressmakers, Bakers, Florists, More At Naper Settlement",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/wedding-showcase-spotlight-dressmakers-bakers-florists-more-naper-settlement?utm_source=article-mostrecent&utm_medium=rss&utm_term=arts%20%26%20entertainment&utm_campaign=recirc&utm_content=aol",
+          "summary": "Naper Settlement will host a wedding showcase on January 16, 2027. The upcoming event features local dressmakers, bakers, and florists."
+        },
+        {
+          "title": "New Year’s Resolutions 2027: How To Make Them Stick",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/new-year-s-resolutions-2027-how-make-them-stick?utm_source=article-mostrecent&utm_medium=rss&utm_term=seasonal%20%26%20holidays&utm_campaign=recirc&utm_content=aol",
+          "summary": "As individuals look ahead to 2027, unique perspectives from various community members provide practical guidance for successfully maintaining personal goals and lifestyle changes."
+        },
+        {
+          "title": "Award-Winning Chicago Steakhouse Expanding To Western Suburbs",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/naperville/award-winning-chicago-steakhouse-expanding-western-suburbs?utm_source=article-mostrecent&utm_medium=rss&utm_term=restaurants%20%26%20bars&utm_campaign=recirc&utm_content=aol",
+          "summary": "A celebrated Chicago steakhouse is opening a new western suburban location featuring outdoor dining and scenic river views."
+        }
+      ],
+      "regional": [
+        {
+          "title": "City Council and incoming school board president face criticism over deal that could cost CPS $50 million",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/education/2026/12/31/city-council-and-incoming-school-board-president-face-criticism-over-deal-that-could-cost-cps-50-million",
+          "summary": "Chicago aldermen and the incoming school board president face backlash over a contentious funding agreement. Critics warn the undisclosed arrangement could negatively impact the city's credit rating and bypass board oversight."
+        },
+        {
+          "title": "Man killed, teen wounded in Ashburn, Chicago police say",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/chicago-shooting-man-killed-teen-wounded-ashburn-police-say/20212017/\n      ",
+          "summary": "A Wednesday evening shooting in Chicago's Ashburn neighborhood left one man dead and a teenager injured, according to local authorities."
+        },
+        {
+          "title": "Man fatally shot inside West Side business early New Year's Day",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/man-fatally-shot-inside-west-side-business-early-new-years-day/",
+          "summary": "Early New Year's Day, a 32-year-old man was killed in a shooting inside an Austin neighborhood business. Chicago authorities are currently investigating the incident."
+        },
+        {
+          "title": "The Rundown: Chicago chefs’ New Year’s Eve recipes",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/31/the-rundown-chicago-chefs-new-years-eve-recipes",
+          "summary": "Local Chicago chefs are sharing their favorite homemade dishes for New Year’s Eve celebrations. The curated menu features traditional holiday staples like savory noodles and lucky"
+        },
+        {
+          "title": "Alicia Keys to host 2027 Grammys as awards show returns to ABC after more than 50 years",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7.com/post/alicia-keys-announced-2027-grammy-awards-host-third-time/20217543/\n      ",
+          "summary": "Alicia Keys will return for her third time hosting the Grammy Awards in 2027. The ceremony is also scheduled to broadcast on ABC for the first time in over five decades."
+        },
+        {
+          "title": "Events that shaped Chicago: 2026 Year in Review",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicago-news/chicago-year-in-review-2026/",
+          "summary": "Chicago’s 2026 was defined by major electoral decisions, cultural celebrations, and surprising revivals. Many of these defining local storylines are expected to persist throughout the coming year."
+        },
+        {
+          "title": "Why some Illinois immigrants end up in prolonged ICE detention amid ‘inhumane’ conditions",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/immigration/2026/12/30/illinois-immigrants-prolonged-ice-detention",
+          "summary": "Dmitrii Kramer, a 36-year-old Russian man detained in Indiana, got fed up.\nHe has endured prolonged lockdowns, frequent isolation and severe staffing shortages ..."
+        },
+        {
+          "title": "Illinois safety inspectors close attractions at Astro Fun World in Aurora",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/illinois-safety-inspectors-close-attractions-astro-fun-world-aurora/20217516/\n      ",
+          "summary": "State officials have closed multiple attractions at an Aurora amusement center following the discovery of various safety hazards."
+        }
+      ],
+      "national": [
+        {
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "summary": "As diplomatic resolution stalls, President Trump considers fresh strikes against Iran. Meanwhile, international journalists"
+        },
+        {
+          "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "summary": "Federal officials approved Donald Trump’s proposal to transform a Washington, D.C. public park into a professional-grade golf facility, despite facing local legal opposition from residents attempting to block the decision."
+        },
+        {
+          "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
+          "summary": "Kering, the parent company of Gucci and Balenciaga, discarded thousands of high-end products last year. The luxury conglomerate disposed of the multi-million-dollar inventory as part of its ongoing operational adjustments."
+        },
+        {
+          "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+          "summary": "A persistent storm system over Southern California has saturated the soil, threatening millions of residents with severe flooding and mudslides."
+        },
+        {
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+          "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progr..."
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs...."
+        },
+        {
+          "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+          "summary": "Tehran rejected American claims that it supplied weaponry to Cuba, calling the allegations completely false. Meanwhile, the White House asserted that Havana is hosting foreign hostile operations."
+        },
+        {
+          "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
+          "source": "ABC News",
+          "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979",
+          "summary": "Numerous children across multiple states will be excluded from the proposed federal education tax credit. Several state leaders object to the initiative, citing"
+        }
+      ],
+      "events": [
+        {
+          "title": "Moodboards & Martinis",
+          "source": "Downtown Naperville",
+          "url": "https://downtownnaperville.com/events/moodboards-martinis/",
+          "summary": "Thu, Jan 7 • Downtown Naperville"
+        },
+        {
+          "title": "BrightSide Theatre presents THE SECRET GARDEN in CONCERT",
+          "source": "Madden Theatre",
+          "url": "https://patch.com/illinois/naperville/calendar/event/20270108/8f0339cd-e3bf-4047-b76a-986a4a11f4e8/brightside-theatre-presents-the-secret-garden-in-concert",
+          "summary": "Fri, Jan 8 • 6:30 PM • Madden Theatre"
+        },
+        {
+          "title": "Community Job Fair",
+          "source": "Naperville Park District",
+          "url": "https://www.napervilleparks.org/calendar/events/community-job-fair-0741238956",
+          "summary": "Sat, Jan 2 • 10:00 AM - 1:00 PM • Naperville Park District"
+        },
+        {
+          "title": "Family Storytime",
+          "source": "Naperville Public Library",
+          "url": "https://napervillepl.librarycalendar.com/event/family-storytime-88858",
+          "summary": "Sat, Jan 2 • 10:30 AM • 95th Street Library"
+        },
+        {
+          "title": "2027 Vision Board Workshop - LIVE YOUR VISION, LOVE YOUR LIFE",
+          "source": "Naperville Community",
+          "url": "https://patch.com/illinois/naperville/calendar/event/20270109/aa82e194-6dd1-4847-adfd-4d8eba727313/2027-vision-board-workshop-live-your-vision-love-your-life",
+          "summary": "Sat, Jan 9 • 8:30 AM • Naperville Community"
+        },
+        {
+          "title": "Naperville Art League Classes with Jonnette Maslowski",
+          "source": "Downtown Naperville",
+          "url": "https://downtownnaperville.com/events/naperville-art-league-classes-with-jonnette-maslowski/",
+          "summary": "Jan 8 – Mar 26 • Downtown Naperville"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31",
       "dateLabel": "Thursday, December 31, 2026",
       "publishedAt": "6:00 AM CT",
@@ -5659,7 +5840,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-31T21:51:01.933Z",
+  "lastUpdated": "2027-01-01T12:56:56.454Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
