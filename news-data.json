@@ -1,6 +1,199 @@
 {
   "editions": [
     {
+      "id": "2027-01-02",
+      "dateLabel": "Saturday, January 2, 2027",
+      "publishedAt": "6:00 AM CT",
+      "local": [
+        {
+          "title": "Five ways to brave the cold with the Naperville Park District",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/five-ways-to-brave-the-cold-with-the-naperville-park-district/",
+          "summary": "The Naperville Park District has released a guide featuring five seasonal activities to help residents stay active outdoors during the winter months."
+        },
+        {
+          "title": "Things To Do in Naperville New Year’s Weekend: Jan. 1–3",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2027/01/01/things-to-do-naperville-new-years-weekend-jan-1-3-2027/164189",
+          "summary": "Naperville residents can enjoy several local events this holiday weekend. Activities include holiday light displays, the final evening of the Illumination exhibit, and a community job fair."
+        },
+        {
+          "title": "Things You Should Never Lend To Or Borrow From A Neighbor: Block Talk",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/things-you-should-never-lend-or-borrow-neighbor-block-talk?utm_source=article-mostrecent&utm_medium=rss&utm_term=community%20corner&utm_campaign=recirc&utm_content=aol",
+          "summary": "Financial loans and expensive power tools can strain even strong community relationships. Experts recommend avoiding certain property exchanges to maintain neighborhood harmony."
+        },
+        {
+          "title": "Naperville’s AURA Club breaks Guinness World Record for simultaneous pours",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/napervilles-aura-club-breaks-guinness-world-record-for-simultaneous-pours/",
+          "summary": "Naperville's AURA Club set a new Guinness World Record by hosting the largest simultaneous beverage pour during its New Year’s Eve event."
+        },
+        {
+          "title": "New Illinois E-Bike Rules Start Jan. 1: What Naperville Riders Should Know",
+          "source": "Positively Naperville",
+          "url": "https://www.positivelynaperville.com/2027/01/01/new-illinois-e-bike-rules-start-jan-1-naperville/164174",
+          "summary": "Statewide e-bike standards begin Friday, Jan. 1, and the state lets 15-year-olds ride Class 1 and 2 e-bikes. Here is what we know about how that fits with Naper..."
+        },
+        {
+          "title": "Some Familiar Stores Disappeared In 2026, But Others Are Betting Big On 2027",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/us/across-america/major-retail-store-closures-2026-shopping-trends-shaping-2027?utm_source=article-mostrecent&utm_medium=rss&utm_term=business&utm_campaign=recirc&utm_content=aol",
+          "summary": "Discount retailers are poised for growth in 2027, and Gen Z could help breathe new life into brick-and-mortar shopping...."
+        },
+        {
+          "title": "First baby born in 2027 at Naperville’s Edward Hospital",
+          "source": "NCTV17",
+          "url": "https://www.nctv17.org/news/first-baby-born-in-2027-at-napervilles-edward-hospital/",
+          "summary": "Edward Hospital in Naperville welcomed its first newborn of 2027 early Tuesday. The infant was born to a family from Plainfield."
+        },
+        {
+          "title": "Illinois Bars, Restaurants That Permanently Closed During 2026: We Lost A Lot Of Them",
+          "source": "Naperville Patch",
+          "url": "http://patch.com/illinois/joliet/illinois-bars-restaurants-permanently-closed-during-2026-we-lost-lot-them?utm_source=article-mostrecent&utm_medium=rss&utm_term=restaurants%20%26%20bars&utm_campaign=recirc&utm_content=aol",
+          "summary": "A new local roundup highlights several Illinois bars and restaurants that permanently closed across Joliet, Plainfield, and Lockport throughout 2026. The retrospective honors the community's many departed hospitality venues."
+        }
+      ],
+      "regional": [
+        {
+          "title": "The Rundown: City Council passes 2027 budget",
+          "source": "WBEZ Chicago",
+          "url": "https://www.wbez.org/wbez-newsletter/2026/12/29/the-rundown-city-council-passes-2027-budget",
+          "summary": "Chicago’s City Council narrowly approved a $17.6 billion budget for 2027 just before a deadline, successfully preventing a municipal government shutdown."
+        },
+        {
+          "title": "Nearly 100 people killed, 389 hurt, in US and Israeli strikes in Iran, Iran's health ministry says",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/us-iran-news-today-embassy-doha-damaged-drone-attack-conflict-spreads-gulf-region/20222028/\n      ",
+          "summary": "Iranian health authorities report nearly 100 fatalities and hundreds of injuries resulting from joint American and Israeli aerial attacks."
+        },
+        {
+          "title": "US, Israel launch major new strikes against Iran",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/hill-politics/us-resumes-major-attacks-against-iran/",
+          "summary": "The U.S. and Israel initiated a multi-day military campaign against Iran on Friday. Explosions were reported in Tehran and other areas as operations commenced."
+        },
+        {
+          "title": "Man throws red paint onto van Gogh's 'The Starry Night' painting at New York City museum",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/man-throws-red-paint-vincent-van-goghs-starry-night-painting-museum-modern-art-new-york-city/20220648/\n      ",
+          "summary": "A man was arrested in New York City after splashing red paint on Vincent van Gogh’s \"The Starry Night\" at the Museum of Modern Art."
+        },
+        {
+          "title": "At least 10 shot, including 2 fatally, in violent start to New Year in Chicago",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/chicagocrime/chicago-new-years-day-violence/",
+          "summary": "Chicago began 2027 with a wave of gun violence that left two individuals dead and at least eight others wounded across the city."
+        },
+        {
+          "title": "Police investigating after graffiti including swastika found painted on bus stop benches in Oak Lawn",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/oak-lawn-police-investigating-graffiti-including-swastika-found-painted-2-pace-bus-stop-benches/20220931/\n      ",
+          "summary": "Suburban Chicago authorities are investigating the appearance of hate symbols after a swastika and other offensive graffiti were discovered on two municipal bus benches."
+        },
+        {
+          "title": "1 dead, 2 injured after pedestrians struck by car following crash in Streamwood",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/northwest-suburbs/infiniti-hits-pedestrians-streamwood/",
+          "summary": "Friday afternoon in Streamwood, a multi-vehicle collision led to a car striking pedestrians, resulting in one fatality and two injuries."
+        },
+        {
+          "title": "Exiting Wisconsin governor commutes life sentence of 'Making a Murderer' subject Brendan Dassey",
+          "source": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/brendan-dassey-commutation-news-wisconsin-governor-tony-evers-commutes-life-sentence-netflixs-making-murderer-subject/20219320/\n      ",
+          "summary": "Outgoing Wisconsin Governor Tony Evers commuted the life sentence of Brendan Dassey, whose conviction for a teenage murder was featured in a popular Netflix documentary."
+        }
+      ],
+      "national": [
+        {
+          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+          "summary": "Despite regulatory claims that menopause treatments are accessible, female patients report ongoing shortages of estrogen patches driven by manufacturing constraints and surging demand."
+        },
+        {
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "summary": "President Trump initiated significant military strikes in Iran and Cuba shortly before Democrats assume legislative control, setting the stage for a potential showdown with Congress."
+        },
+        {
+          "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "summary": "American and Israeli forces launched major airstrikes against Tehran and Mashhad following ten months of conflict. President Trump stated that soon-to-be-released intelligence will justify the military escalation."
+        },
+        {
+          "title": "Iran live updates: US strikes Iran, Israel says supreme leader is targeted",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+          "summary": "The United States launched military strikes against Iran, while Israeli authorities indicated their operations focused on the nation's supreme leader."
+        },
+        {
+          "title": "What to do if you're having trouble getting your estrogen patch",
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+          "summary": "Patients facing shortages of estrogen patches should consult healthcare providers for guidance rather than altering the medication themselves. Pharmacists can also assist in navigating supply issues safely."
+        },
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "summary": "The US and Israel launched fresh military strikes against Iran, with Washington deploying its largest conventional bomb during the operation."
+        },
+        {
+          "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+          "summary": "Severe winter storms struck California on New Year's Day, triggering flash floods, tornadoes, and blizzard conditions. The extreme weather prompted the cancellation of the Rose Bowl Game."
+        },
+        {
+          "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+          "summary": "A JetBlue aircraft experienced a nose gear collapse upon landing on Friday at Fort Lauderdale-Hollywood International Airport, prompting a temporary airfield closure. No immediate injuries were reported."
+        }
+      ],
+      "events": [
+        {
+          "title": "IVME Wellness + Aesthetics",
+          "source": "Downtown Naperville",
+          "url": "https://downtownnaperville.com/events/ivme-2/",
+          "summary": "Dec 26 – Jan 5 • Downtown Naperville"
+        },
+        {
+          "title": "Dual Language Storytime: Spanish",
+          "source": "Naperville Public Library",
+          "url": "https://napervillepl.librarycalendar.com/event/dual-language-storytime-83641",
+          "summary": "Sat, Jan 2 • 11:30 AM • 95th Street Library"
+        },
+        {
+          "title": "Family Hike with a Naturalist",
+          "source": "Naperville Park District",
+          "url": "https://www.napervilleparks.org/calendar/events/family-hike-with-a-naturalist-2027a",
+          "summary": "Sat, Jan 9 • 10:00 AM - 11:30 AM • Naperville Park District"
+        },
+        {
+          "title": "Green Screen and Sound Recording Studio Orientation",
+          "source": "Naperville Public Library",
+          "url": "https://napervillepl.librarycalendar.com/event/green-screen-and-sound-recording-studio-orientation-87684",
+          "summary": "Mon, Jan 4 • 9:30 AM • 95th Street Library"
+        },
+        {
+          "title": "KidsMatter & Naperville Park District Community Job Fair!",
+          "source": "Naperville Park District - Fort Hill Activity Center",
+          "url": "https://patch.com/illinois/naperville/calendar/event/20270102/2a1e1eb8-b8e2-488c-840f-66789bbff206/kidsmatter-naperville-park-district-community-job-fair",
+          "summary": "Sat, Jan 2 • 9:00 AM • Naperville Park District - Fort Hill Activity Center"
+        },
+        {
+          "title": "Swirling Snowflakes - Free Nature Discovery Days",
+          "source": "Naperville Park District",
+          "url": "https://www.napervilleparks.org/calendar/events/swirling-snowflakes-free-nature-discovery-days-2027",
+          "summary": "Sat, Jan 2 • 9:00 AM - 2:30 PM • Naperville Park District"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01",
       "dateLabel": "Friday, January 1, 2027",
       "publishedAt": "6:00 AM CT",
@@ -5840,7 +6033,7 @@
       ]
     }
   ],
-  "lastUpdated": "2027-01-01T12:56:56.454Z",
+  "lastUpdated": "2027-01-02T11:55:32.927Z",
   "links": {
     "Metra BNSF": "https://metra.com/train-lines/bnsf",
     "Metra Tracker": "https://metra.com/train-tracker"
